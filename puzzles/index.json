@@ -2,17 +2,78 @@
  {
   "id": "midi-1",
   "title": "Midi Nr. 1",
+  "size": "11 × 11",
+  "color": "night",
+  "grid": [
+   "..KŪČIOS..V",
+   "..A.......A",
+   "EGLĖ.D.L..R",
+   "..E..A.A..P",
+   "S.N..I.I..A",
+   "VIDURNAKTIS",
+   "E.O..A.R...",
+   "Č.R....O..S",
+   "I.I.PRADŽIA",
+   "A.U....I..L",
+   "I.SAUSIS..A"
+  ],
   "theme": "Per slenkstį",
-  "size": "11 × 11"
+  "tint": {
+   "2": "o",
+   "3": "o",
+   "4": "o",
+   "5": "o",
+   "6": "o",
+   "7": "o",
+   "55": "m",
+   "56": "m",
+   "57": "m",
+   "58": "m",
+   "59": "m",
+   "60": "m",
+   "61": "m",
+   "62": "m",
+   "63": "m",
+   "64": "m",
+   "65": "m",
+   "112": "n",
+   "113": "n",
+   "114": "n",
+   "115": "n",
+   "116": "n",
+   "117": "n"
+  }
  },
  {
   "id": "mini-2",
   "title": "Mini Nr. 2",
-  "size": "8 × 8"
+  "size": "8 × 8",
+  "color": "leaf",
+  "grid": [
+   "BAMBUKAS",
+   "A.Ė...N.",
+   "I.NEONAS",
+   "K.U.D.N.",
+   "AVOKADAS",
+   "L..A..S.",
+   "AITVARAS",
+   "S..A..S."
+  ]
  },
  {
   "id": "mini-1",
   "title": "Mini Nr. 1",
-  "size": "8 × 8"
+  "size": "8 × 8",
+  "color": "plum",
+  "grid": [
+   "KARDAS..",
+   "A.A.I...",
+   "M.K.D..K",
+   "PIENAS.L",
+   "A.T..ERA",
+   "STALAS.I",
+   ".....U.D",
+   "...SKOLA"
+  ]
  }
 ]

@@ -24,7 +24,10 @@ export function parse(p) {
   }
   if (Object.keys(p.clues).length !== words.length) throw new Error(`${p.id}: per daug klausimų`);
   words.sort((a, b) => (a.dir === b.dir ? a.n - b.n : a.dir < b.dir ? -1 : 1));
-  return { id: p.id, title: p.title, theme: p.theme, color: p.color || 'night', w, h, cells, words, numbers };
+  // Temos spalvą gauna tik nurodytų žodžių langeliai.
+  const tint = {};
+  for (const [key, c] of Object.entries(p.theme?.colors ?? {})) for (const i of words.find(k => k.key === key).cells) tint[i] = c;
+  return { id: p.id, tint, title: p.title, theme: p.theme, color: p.color || 'night', w, h, cells, words, numbers };
 }
 
 export const wordAt = (z, i, dir) => z.words.find(k => k.dir === dir && k.cells.includes(i));

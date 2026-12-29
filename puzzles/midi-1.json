@@ -3,8 +3,12 @@
  "title": "Midi Nr. 1",
  "theme": {
   "title": "Per slenkstį",
-  "text": "Vidurnaktis dalija kryžiažodį pusiau. Virš jo horizontaliai guli senieji metai: eglė ir Kūčios. Po juo – naujieji: pradžia ir sausis. Kalendorius, laikrodis, daina ir svečiai kerta vidurnaktį, o varpas baigiasi tiesiai ties juo. Pačiame kampe laukia sala, kuri naujuosius sutinka viena pirmųjų.",
-  "rows": "ooooomnnnnn"
+  "text": "Vidurnaktis dalija kryžiažodį pusiau. Virš jo horizontaliai guli senieji metai: Kūčios ir eglė. Po juo – naujieji: pradžia ir sausis. Kalendorius, laikrodis, daina ir svečiai pereina iš vienų metų į kitus, o varpas baigiasi tiesiai ties vidurnakčiu. Pačiame kampe laukia sala, kuri naujuosius sutinka viena pirmųjų.",
+  "colors": {
+   "H1": "o",
+   "H7": "m",
+   "H10": "n"
+  }
  },
  "grid": [
   "..KŪČIOS..V",
@@ -35,9 +39,9 @@
    "why": "Tai temos raktas. Pažiūrėk į eilutes virš šio žodžio ir po juo."
   },
   "H9": {
-   "t": "Ją globojo romėnų dievas Janas, žiūrintis į abi puses",
-   "why": "Janas buvo pradžių, durų ir perėjimų dievas. Vienu veidu jis žiūrėjo atgal, kitu – pirmyn, o jo vardu pavadintas sausis lotyniškai ir angliškai: „January“.",
-   "src": "https://en.wikipedia.org/wiki/Janus"
+   "t": "Jei ji gera, tai jau pusė darbo",
+   "why": "Šią patarlę žinojo jau senovės graikai: Aristotelis ją cituoja „Politikoje“ kaip seną posakį. Naujųjų metų pradžią romėnai siejo su dievu Janu, kuris saugojo duris ir visokias pradžias.",
+   "src": "https://wist.info/aristotle/1339/"
   },
   "H10": {
    "t": "Mėnuo, kadaise vadintas ragučiu",
@@ -55,9 +59,9 @@
    "src": "https://en.wikipedia.org/wiki/Joya_no_Kane"
   },
   "V4": {
-   "t": "„Auld Lang Syne“, kurią per Naujuosius traukia škotai",
-   "why": "Žodžius 1788 m. užrašė poetas Robertas Burnsas. Pavadinimas reiškia maždaug „seni seni laikai“.",
-   "src": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+   "t": "Ja, o ne ginklais, Baltijos šalys 1988-aisiais priešinosi sovietams",
+   "why": "Todėl šis laikas vadinamas Dainuojančia revoliucija. Pavadinimą sugalvojo estų dailininkas Heinzas Valkas, 1988 m. birželį matęs, kaip Taline naktimis dainuoja minios.",
+   "src": "https://en.wikipedia.org/wiki/Singing_Revolution"
   },
   "V5": {
    "t": "Jo rodyklės sukasi taip, kaip slinko saulės šešėlis",
@@ -65,12 +69,12 @@
    "src": "https://en.wikipedia.org/wiki/Clockwise"
   },
   "V6": {
-   "t": "Pasak škotų, pirmasis iš jų po vidurnakčio lemia metų sėkmę",
-   "why": "Pirmas per slenkstį įžengęs žmogus lemia visų metų sėkmę. Anglys reiškia šilumą, druska – sotumą, o ateiti tuščiomis rankomis yra blogas ženklas.",
-   "src": "https://en.wikipedia.org/wiki/First-foot"
+   "t": "Pasak Franklino, jie, kaip ir žuvis, po trijų dienų ima dvokti",
+   "why": "Benjaminas Franklinas tai išspausdino savo 1736 m. kalendoriuje „Poor Richard“, pilname patarimų ir juokelių.",
+   "src": "https://founders.archives.gov/documents/Franklin/01-02-02-0019"
   },
   "V8": {
-   "t": "Kiritimatis, viena pirmųjų pasaulyje sutinkanti Naujuosius",
+   "t": "Kiritimatis – ___, kuri viena pirmųjų pasaulyje sutinka Naujuosius",
    "why": "Čia galioja laiko juosta UTC+14, tad metai pasikeičia 12 valandų anksčiau nei Lietuvoje. „Kiritimati“ yra vietine kalba užrašytas angliškas žodis „Christmas“.",
    "src": "https://en.wikipedia.org/wiki/Kiritimati"
   }

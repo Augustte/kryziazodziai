@@ -45,25 +45,37 @@ async function home() {
   let list;
   try { list = await getJSON('puzzles/index.json'); }
   catch { app.replaceChildren(el('p', { className: 'fail' }, 'Nepavyko įkelti kryžiažodžių. Prisijunk prie interneto ir atidaryk iš naujo.')); return; }
-  const items = (await Promise.all(list.map(async p => {
-    try {
-      const q = parse(await getJSON(`puzzles/${p.id}.json`)), s = { ...blank(), ...load(stateKey(q), {}) }, pr = progress(q, s.v);
-      return { q, s, size: p.size, note: s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr} %` : 'Dar nepradėtas', go: s.done ? 'Peržiūrėti' : pr ? 'Tęsti' : 'Spręsti' };
-    } catch { return null; }
-  }))).filter(Boolean);
   if (location.hash.length > 1) return;
-  if (!items.length) { app.replaceChildren(el('p', { className: 'fail' }, 'Nepavyko įkelti kryžiažodžių. Prisijunk prie interneto ir atidaryk iš naujo.')); return; }
+  const items = list.map(p => {
+    const cells = p.grid.flatMap(r => [...r].map(ch => (ch === '.' ? null : ch)));
+    const q = { ...p, cells, w: [...p.grid[0]].length, h: p.grid.length, tint: p.tint ?? {} };
+    const s = { ...blank(), ...load(stateKey(q), {}) }, pr = progress(q, s.v);
+    return { q, s, pr, begun: pr > 0 && !s.done, note: s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr} %` : 'Dar nepradėtas', go: s.done ? 'Peržiūrėti' : pr ? 'Tęsti' : 'Spręsti' };
+  });
+  if (!items.length) { app.replaceChildren(el('p', { className: 'fail' }, 'Kryžiažodžių dar nėra.')); return; }
   // Viršuje – pradėtas, o jei tokio nėra, naujausias neišspręstas.
-  const top = items.find(x => !x.s.done && Object.keys(x.s.v).length) ?? items.find(x => !x.s.done) ?? items[0];
-  const rest = items.filter(x => x !== top);
-  const name = x => x.q.theme?.title ?? x.q.title, kind = x => (x.q.theme ? `${x.q.title}, ` : '') + x.size;
+  const top = items.find(x => x.begun) ?? items.find(x => !x.s.done) ?? items[0], rest = items.filter(x => x !== top);
+  const name = x => x.q.theme ?? x.q.title, kind = x => (x.q.theme ? `${x.q.title}, ` : '') + x.q.size;
   const card = (x, big) => el('a', { className: `card c-${x.q.color}${big ? ' big' : ''}`, href: `#${x.q.id}` },
-    el('div', { className: 'info' }, el('strong', {}, name(x)), el('span', {}, kind(x)), el('span', { className: 'note' }, x.note), big && el('span', { className: 'cta' }, x.go)), thumb(x));
-  paint(top.q.color, true);
+    el('div', { className: 'pic' }, thumb(x)),
+    el('div', { className: 'info' }, el('strong', {}, name(x)), el('span', {}, kind(x)), el('span', { className: 'note' }, x.note), big && el('span', { className: 'cta' }, x.go)));
+  const kinds = { Visi: () => true, Mini: x => x.q.title.startsWith('Mini'), Midi: x => x.q.title.startsWith('Midi'), Maxi: x => x.q.title.startsWith('Maxi'), Teminiai: x => !!x.q.theme };
+  const tabs = Object.keys(kinds).filter(k => k === 'Visi' || rest.some(kinds[k]));
+  const out = el('div', { className: 'groups' }), nav = el('div', { className: 'tabs', role: 'group', 'aria-label': 'Rodyti' });
+  const fill = () => {
+    if (!tabs.includes(shelf)) shelf = 'Visi';
+    for (const b of nav.children) b.setAttribute('aria-pressed', b.textContent === shelf);
+    const now = rest.filter(kinds[shelf]);
+    out.replaceChildren(...[['Pradėti', now.filter(x => x.begun)], ['Neišspręsti', now.filter(x => !x.begun && !x.s.done)], ['Išspręsti', now.filter(x => x.s.done)]]
+      .filter(([, l]) => l.length).map(([t, l]) => el('section', {}, el('h2', {}, t, el('small', {}, l.length)), el('div', { className: 'rows' }, ...l.map(x => card(x))))));
+  };
+  nav.append(...tabs.map(k => el('button', { type: 'button', on: { click: () => { shelf = k; fill(); } } }, k)));
+  fill(); paint(top.q.color, true);
   app.replaceChildren(el('div', { className: 'home' },
     el('div', { className: `hero c-${top.q.color}` }, el('div', { className: 'wrap' }, el('h1', {}, 'Kryžiažodžiai'), card(top, true))),
-    el('div', { className: 'wrap more' }, el('div', { className: 'tiles' }, ...rest.map(x => card(x))), installCard())));
+    el('div', { className: 'wrap more' }, installCard(), rest.length > 7 && nav, out)));
 }
+let shelf = 'Visi';
 // Miniatiūra rodo tikrą tinklelį ir jau įrašytas raides.
 function thumb({ q, s }) {
   const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
@@ -72,13 +84,13 @@ function thumb({ q, s }) {
   q.cells.forEach((ch, i) => {
     if (ch === null) return;
     const x = i % q.w * 10, y = Math.floor(i / q.w) * 10, v = s.v[i];
-    add('rect', { x: x + .4, y: y + .4, width: 9.2, height: 9.2, rx: 1.1, class: s.done && q.theme ? `t-${q.theme.rows[y / 10]}` : v ? 'has' : '' });
+    add('rect', { x: x + .4, y: y + .4, width: 9.2, height: 9.2, rx: 1.1, class: s.done && q.tint[i] ? `t-${q.tint[i]}` : v ? 'has' : '' });
     if (v) add('text', { x: x + 5, y: y + 7.7, 'text-anchor': 'middle' }, v);
   });
   return svg;
 }
 // Statuso juostos spalva sutampa su viršutiniu lauku.
-const FIELD = { night: '#1d2c80', leaf: '#0c5a45', plum: '#6c1d57' };
+const FIELD = { night: '#1d2c80', leaf: '#0c5a45', plum: '#6c1d57', sea: '#075a78', brick: '#8a3214', slate: '#3a3f4d' };
 const paint = (color, isHome) => {
   document.body.className = `${isHome ? '' : 'solving '}c-${color}`;
   document.querySelectorAll('meta[name=theme-color]').forEach(m => (m.content = FIELD[color] ?? FIELD.night));
@@ -109,13 +121,13 @@ async function open(id) {
   const lists = el('div', { className: 'lists' }, ...['H', 'V'].map(d => el('section', {},
     el('h2', {}, d === 'H' ? 'Horizontaliai' : 'Vertikaliai'),
     ...z.words.filter(k => k.dir === d).map(k => (ui.items[k.key] = el('button', { type: 'button', on: { click: () => go(k) } },
-      el('b', {}, k.n), el('span', {}, clueNode(k), ` (${k.cells.length})`)))))));
+      el('b', {}, k.n), el('span', {}, clueNode(k), ` (${k.cells.length})`, el('span', { className: 'inwhy' }, k.why))))))));
   const kb = el('div', { className: 'kb' }, ...['ĄČĘĖĮŠŲŪŽ', 'ERTYUIOP', 'ASDFGHJKL', 'ZCVBNM⌫'].map(r => el('div', {}, ...[...r].map(k =>
     el('button', { type: 'button', className: k === '⌫' ? 'wide' : '', 'aria-label': k === '⌫' ? 'Ištrinti' : k, on: { click: () => (k === '⌫' ? erase() : type(k)) } }, k)))));
   app.replaceChildren(
     el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, z.title, z.theme && el('small', {}, z.theme.title)),
       el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), el('button', { type: 'button', on: { click: rate } }, 'Vertinti'), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
-    el('div', { className: 'play-area' }, el('div', { className: 'board' }, grid, bar), lists), kb);
+    el('div', { className: 'play-area' }, el('div', { className: 'board' }, grid, bar), lists), kb, (ui.fact = el('section', { className: 'fact', 'aria-live': 'polite' })));
   draw();
 }
 
@@ -124,10 +136,13 @@ function draw() {
   for (const [i, b] of Object.entries(ui.cells)) {
     const n = +i, v = st.v[n] || '';
     b.lastChild.textContent = v;
-    b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] && 'shown', st.done && z.theme && `t-${z.theme.rows[Math.floor(n / z.w)]}`].filter(Boolean).join(' ');
+    b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] && 'shown', st.done && z.tint[n] && `t-${z.tint[n]}`].filter(Boolean).join(' ');
     b.setAttribute('aria-label', `${Math.floor(n / z.w) + 1} eilutė, ${n % z.w + 1} stulpelis, ${v || 'tuščia'}${st.bad[n] ? ', klaida' : ''}`);
   }
   ui.why.hidden = !st.done;
+  // Išsprendus klaviatūros vietoje rodomas pasirinkto klausimo paaiškinimas, o plačiame ekrane – prie kiekvieno klausimo sąraše.
+  app.classList.toggle('done', st.done);
+  if (st.done) ui.fact.replaceChildren(...whyNodes(word));
   ui.clue.replaceChildren(el('b', {}, `${word.n} ${word.dir === 'H' ? '→' : '↓'} `), clueNode(word), ` (${word.cells.length})`);
   for (const k of z.words) {
     const b = ui.items[k.key], on = k === word;
@@ -240,11 +255,12 @@ function win() {
     el('button', { type: 'button', className: 'second', on: { click: rate } }, 'Vertinti klausimus'));
 }
 // Paaiškinimai atskleidžia atsakymus, todėl rodomi tik išsprendus.
+const whyNodes = k => [el('h3', {}, k.cells.map(i => z.cells[i]).join('')), el('p', {}, k.why),
+  k.src && el('a', { href: k.src, target: '_blank', rel: 'noopener' }, 'Šaltinis')].filter(Boolean);
 function explain() {
   show('Paaiškinimai', themeNote(), ...z.words.map(k => el('article', { className: 'why' },
     el('h3', {}, k.cells.map(i => z.cells[i]).join('')),
-    el('p', { className: 'q' }, `${k.n} ${k.dir === 'H' ? '→' : '↓'} `, clueNode(k)), el('p', {}, k.why),
-    k.src && el('a', { href: k.src, target: '_blank', rel: 'noopener' }, 'Šaltinis'))));
+    el('p', { className: 'q' }, `${k.n} ${k.dir === 'H' ? '→' : '↓'} `, clueNode(k)), ...whyNodes(k).slice(1))));
 }
 
 const route = () => { if (dlg.open) dlg.close(); const id = location.hash.slice(1); /^[a-z0-9-]+$/.test(id) ? open(id) : home(); };

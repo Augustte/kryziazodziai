@@ -1,0 +1,105 @@
+{
+ "id": "mini-4",
+ "title": "Mini Nr. 4",
+ "color": "slate",
+ "grid": [
+  "KOMETA.T",
+  ".L.RATAI",
+  "PAVARA.E",
+  "L.A.AKIS",
+  "AVIS.O.O",
+  "U.KOKSAS",
+  "KOALA.R.",
+  "O.SOSTAS"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Jos uodega visada krypsta nuo Saulės",
+   "why": "Uodegą pučia Saulės šviesa ir dalelių srautas. Todėl toldama nuo Saulės kometa skrenda uodega į priekį.",
+   "src": "https://en.wikipedia.org/wiki/Comet_tail"
+  },
+  "V2": {
+   "t": "Hobito namai po žeme",
+   "why": "Tolkienas taisė egzaminų darbus, rado tuščią lapą ir užrašė: „Oloje po žeme gyveno hobitas.“ Taip prasidėjo visa knyga.",
+   "src": "https://en.wikipedia.org/wiki/The_Hobbit"
+  },
+  "V3": {
+   "t": "Mūsų ___ prasidėjo iškart nuo 1 metų, nulinių nebuvo",
+   "why": "Po 1 metų prieš mūsų erą iškart ėjo 1 mūsų eros metai. Todėl XXI amžius prasidėjo 2001-aisiais, o ne 2000-aisiais.",
+   "src": "https://en.wikipedia.org/wiki/Year_zero"
+  },
+  "V4": {
+   "t": "Tuščias butelis ar skardinė, už kuriuos grąžina pinigus",
+   "why": "Lietuvoje užstato sistema veikia nuo 2016 m. Anksčiau į parduotuves nešdavome tik stiklinius butelius."
+  },
+  "V5": {
+   "t": "Krepšinyje jos gali trukti iki 24 sekundžių",
+   "why": "Skaičių pasiūlė NBA klubo savininkas Danny Biasone. Rungtynės truko 2880 sekundžių, gerose komandos kartu mesdavo apie 120 kartų, o padalijus išeina 24.",
+   "src": "https://en.wikipedia.org/wiki/Shot_clock"
+  },
+  "V6": {
+   "t": "Jos ieško ir teisėjas, ir melo detektorius",
+   "why": "Melo detektorius matuoja tik pulsą, kvėpavimą ir prakaitavimą. Nervingas, bet sąžiningas žmogus gali atrodyti kaip melagis, todėl dauguma psichologų juo nepasitiki.",
+   "src": "https://www.apa.org/topics/cognitive-neuroscience/polygraph"
+  },
+  "H7": {
+   "t": "Lagaminams jie prigijo tik po to, kai žmonės pabuvojo Mėnulyje",
+   "why": "Žmonės Mėnulyje nusileido 1969 m., o Bernardas Sadow lagaminą su ratukais sugalvojo 1970 m. Parduotuvės jo nenorėjo: manė, kad vyrams toks atrodys nevyriškas.",
+   "src": "https://en.wikipedia.org/wiki/Suitcase"
+  },
+  "H8": {
+   "t": "Ją perjungi mindamas dviratį prieš kalną",
+   "why": "Krumpliaračius turi ir gamta. Vienos Europos soduose gyvenančios cikados jaunikliai jų turi kojose, kad šokdami abiem atsispirtų vienu metu.",
+   "src": "https://www.cam.ac.uk/research/news/functioning-mechanical-gears-seen-in-nature-for-the-first-time"
+  },
+  "V8": {
+   "t": "Dešimtoji milimetro dalis – maždaug toks žmogaus ___ storis",
+   "why": "Skirtumai dideli: nuo 0,02 iki 0,18 mm. Ploniausi paprastai būna šviesūs plaukai, storiausi – juodi.",
+   "src": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106856"
+  },
+  "V9": {
+   "t": "Kaulų turi daugiau nei jo tėvai",
+   "why": "Naujagimis turi maždaug 275–300 kaulų, suaugęs žmogus – 206. Augant daug mažų kaulų suauga į didesnius.",
+   "src": "https://health.clevelandclinic.org/how-many-bones-does-a-baby-have"
+  },
+  "H10": {
+   "t": "Stručio ji didesnė už jo smegenis",
+   "why": "Ji yra maždaug 5 cm skersmens, penkis kartus didesnė už žmogaus. Tai didžiausios akys tarp sausumos gyvūnų.",
+   "src": "https://www.iflscience.com/the-largest-bird-on-earth-also-has-the-largest-eyes-of-any-land-animal-73982"
+  },
+  "H11": {
+   "t": "Ūkio gyvūnas, išmokęs nuotraukose atpažinti Baracką Obamą",
+   "why": "Kembridžo mokslininkai aštuonias avis išmokė atpažinti keturias įžymybes. Teisingą veidą jos rinkosi aštuonis kartus iš dešimties.",
+   "src": "https://www.cam.ac.uk/research/news/sheep-are-able-to-recognise-human-faces-from-photographs"
+  },
+  "V12": {
+   "t": "„Žvaigždžių karų“ kontrabandininko Hano pavardė",
+   "why": "2018 m. filme ją sugalvoja karininkas, nes Hanas neturi šeimos ir yra vienas. Muzikoje šis žodis irgi reiškia, kad atliekama vienam.",
+   "src": "https://en.wikipedia.org/wiki/Han_Solo"
+  },
+  "H13": {
+   "t": "Iš akmens anglių gaminamas kuras geležiai lydyti",
+   "why": "Anglis kaitinama be oro maždaug 1000 °C temperatūroje, kol lieka beveik gryna anglis. Kinijoje juo kadaise ir šildydavosi, ir gamindavo maistą.",
+   "src": "https://en.wikipedia.org/wiki/Coke_(fuel)"
+  },
+  "V14": {
+   "t": "Svarbiausias detektyvo klausimas: „___ tai padarė?“",
+   "why": "Angliškai toks detektyvas ir vadinamas „whodunit“, tai yra „kas tai padarė“, tik užrašyta taip, kaip girdisi šnekant."
+  },
+  "V15": {
+   "t": "Ilgiausia pasaulio papūga – hiacintinė ___",
+   "why": "Nuo galvos iki uodegos galo ji siekia apie metrą. Tai ir didžiausia iš skraidančių papūgų.",
+   "src": "https://en.wikipedia.org/wiki/Hyacinth_macaw"
+  },
+  "H16": {
+   "t": "Graužia eukaliptus ir miega apie 20 valandų per parą",
+   "why": "Eukaliptų lapai duoda mažai energijos, todėl ją tenka taupyti miegant.",
+   "src": "https://en.wikipedia.org/wiki/Koala"
+  },
+  "H17": {
+   "t": "Karaliaus kėdė, o juokais – ir tualetas",
+   "why": "Britų karaliui Jurgiui II šis juokas netiktų: 1760 m. jis mirė ką tik pasinaudojęs tualetu.",
+   "src": "https://royalsociety.org/blog/2020/02/dissecting-a-king/"
+  }
+ }
+}

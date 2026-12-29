@@ -1,5 +1,21 @@
 [
  {
+  "id": "mini-4",
+  "title": "Mini Nr. 4",
+  "size": "8 × 8",
+  "color": "slate",
+  "grid": [
+   "KOMETA.T",
+   ".L.RATAI",
+   "PAVARA.E",
+   "L.A.AKIS",
+   "AVIS.O.O",
+   "U.KOKSAS",
+   "KOALA.R.",
+   "O.SOSTAS"
+  ]
+ },
+ {
   "id": "mini-3",
   "title": "Mini Nr. 3",
   "size": "7 × 7",

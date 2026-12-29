@@ -1,5 +1,39 @@
 [
  {
+  "id": "midi-2",
+  "title": "Midi Nr. 2",
+  "size": "8 × 9",
+  "color": "sea",
+  "grid": [
+   "STIMULAS",
+   "P......E",
+   "UŽTVANKA",
+   "R.O..E.N",
+   "GARVEŽYS",
+   "A.P..I.A",
+   "SMEGENYS",
+   "..D..I..",
+   "GRAIKAS."
+  ],
+  "theme": "Pažvelk į uodegą",
+  "tint": {
+   "3": "m",
+   "4": "m",
+   "5": "m",
+   "6": "m",
+   "7": "m",
+   "36": "m",
+   "37": "m",
+   "38": "m",
+   "39": "m",
+   "51": "m",
+   "52": "m",
+   "53": "m",
+   "54": "m",
+   "55": "m"
+  }
+ },
+ {
   "id": "midi-1",
   "title": "Midi Nr. 1",
   "size": "11 × 11",

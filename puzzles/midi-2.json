@@ -1,0 +1,81 @@
+{
+ "id": "midi-2",
+ "title": "Midi Nr. 2",
+ "color": "sea",
+ "theme": {
+  "title": "Pažvelk į uodegą",
+  "text": "Trijų žodžių gale tupi po gyvūną: stimule – mulas, garvežyje – ežys, o smegenyse – genys. Gyvūnų rasi ir kitur: užtvanką stato bebrai, o torpeda pavadinta žuvies vardu.",
+  "colors": {
+   "H1": [
+    "m",
+    3
+   ],
+   "H6": [
+    "m",
+    4
+   ],
+   "H7": [
+    "m",
+    3
+   ]
+  }
+ },
+ "grid": [
+  "STIMULAS",
+  "P......E",
+  "UŽTVANKA",
+  "R.O..E.N",
+  "GARVEŽYS",
+  "A.P..I.A",
+  "SMEGENYS",
+  "..D..I..",
+  "GRAIKAS."
+ ],
+ "clues": {
+  "H1": {
+   "t": "Paskata, kurios vardas lotyniškai reiškė lazdą galvijams ginti",
+   "why": "Senovės Romoje taip vadinta smaili lazda, kuria badydavo gyvulius, kad šie eitų greičiau. Vėliau žodis ėmė reikšti viską, kas skatina veikti.",
+   "src": "https://dictionary.obspm.fr/terms/stimulus/"
+  },
+  "H3": {
+   "t": "Ilgiausia bebrų pastatyta matoma net palydovo nuotraukose",
+   "why": "Ji yra Kanadoje, Vud Bafalo nacionaliniame parke, ir driekiasi 775 metrus. 1975 m. palydovo nuotraukose jos dar nebuvo.",
+   "src": "https://en.wikipedia.org/wiki/Beaver_dam"
+  },
+  "H6": {
+   "t": "Greičiausias pasaulyje 1938 m. lėkė 203 km/h",
+   "why": "Tai britų garvežys „Mallard“, angliškai – didžioji antis. Jo pasiektas garo traukos rekordas nepagerintas iki šiol.",
+   "src": "https://en.wikipedia.org/wiki/LNER_Class_A4_4468_Mallard"
+  },
+  "H7": {
+   "t": "Sveria apie 2 % kūno, bet suvartoja apie 20 % jo energijos",
+   "why": "Daug energijos jos naudoja net tada, kai ilsimės ir apie nieką ypatingo negalvojame.",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC124895"
+  },
+  "H8": {
+   "t": "Eratostenas, pirmasis apskaičiavęs Žemės dydį, pagal tautybę",
+   "why": "Jis palygino vidurdienio šešėlius dviejuose Egipto miestuose. Vienur saulė švietė tiesiai iš viršaus, kitur šešėlis krito 7,2° kampu, tai yra 1/50 apskritimo. Iš to ir atstumo tarp miestų gavo Žemės apimtį.",
+   "src": "https://en.wikipedia.org/wiki/Eratosthenes"
+  },
+  "V1": {
+   "t": "Kepinys, daug kur Vokietijoje vadinamas berlyniečiu",
+   "why": "Pačiame Berlyne taip nesakoma: ten jis vadinamas „Pfannkuchen“, nors kitur Vokietijoje šis žodis reiškia blyną.",
+   "src": "https://en.wikipedia.org/wiki/Berliner_(doughnut)"
+  },
+  "V2": {
+   "t": "Kino rodymas, prancūziškai pažodžiui – sėdėjimas",
+   "why": "Prancūzų „séance“ kilo iš senojo veiksmažodžio „seoir“, sėdėti. Tas pats žodis tinka ir posėdžiui, ir susitikimui su hipnotizuotoju.",
+   "src": "https://www.etymonline.com/word/seance"
+  },
+  "V4": {
+   "t": "Povandeninis ginklas, pavadintas elektrinės žuvies vardu",
+   "why": "Lotyniškai „torpedo“ reiškia sustingimą. Taip vadinta elektrinė raja, kurios smūgis apsvaigina, o vėliau vardas atiteko ginklui.",
+   "src": "https://en.wikipedia.org/wiki/Torpedo"
+  },
+  "V5": {
+   "t": "Pasak mokslininkų, ji kelia daugiau streso nei neišvengiamas skausmas",
+   "why": "Londono universiteto koledžo tyrime dalyviai kartais gaudavo silpną elektros smūgį. Labiausiai jie įsitempdavo tada, kai smūgio tikimybė buvo 50 %, o ne tada, kai jis buvo tikras.",
+   "src": "https://www.ucl.ac.uk/news/2016/mar/uncertainty-can-cause-more-stress-inevitable-pain"
+  }
+ }
+}

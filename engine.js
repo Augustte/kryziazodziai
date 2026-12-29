@@ -24,9 +24,9 @@ export function parse(p) {
   }
   if (Object.keys(p.clues).length !== words.length) throw new Error(`${p.id}: per daug klausimų`);
   words.sort((a, b) => (a.dir === b.dir ? a.n - b.n : a.dir < b.dir ? -1 : 1));
-  // Temos spalvą gauna tik nurodytų žodžių langeliai.
+  // Temos spalvą gauna tik nurodyti žodžiai. [spalva, nuo] nuspalvina žodžio dalį nuo tos raidės.
   const tint = {};
-  for (const [key, c] of Object.entries(p.theme?.colors ?? {})) for (const i of words.find(k => k.key === key).cells) tint[i] = c;
+  for (const [key, c] of Object.entries(p.theme?.colors ?? {})) for (const i of words.find(k => k.key === key).cells.slice(c[1] ?? 0)) tint[i] = c[0];
   return { id: p.id, tint, title: p.title, theme: p.theme, color: p.color || 'night', w, h, cells, words, numbers };
 }
 

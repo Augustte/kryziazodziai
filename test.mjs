@@ -9,6 +9,7 @@ for (const p of read('puzzles/index.json')) test(`${p.id}: tinklelis ir klausima
   const words = z.words.map(k => k.cells.map(i => z.cells[i]).join(''));
   assert.equal(new Set(words).size, words.length);
   for (const k of z.words) for (const w of words) assert.ok(!k.text.toUpperCase().split(/[^\p{L}]+/u).includes(w), `${k.key} klausime yra atsakymas ${w}`);
+  for (const k of z.words) { assert.ok(k.why?.length > 20, `${k.key} be paaiškinimo`); if (k.src) assert.match(k.src, /^https:\/\//); }
   assert.ok(isSolved(z, z.cells)); assert.ok(!isFull(z, {}));
 });
 test('abėcėlė', () => assert.equal(new Set(LETTERS).size, 32));

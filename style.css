@@ -55,3 +55,6 @@ input,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid 
 #toast{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 56px);transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:9px;opacity:0;pointer-events:none;transition:opacity .15s;width:max-content;max-width:90vw}
 #toast.on{opacity:1}
 @media (prefers-reduced-motion:reduce){#toast{transition:none}}
+.second{width:100%;min-height:46px;margin-top:8px;color:var(--accent);font-weight:600}
+.why{padding:14px 0;border-bottom:1px solid var(--line)}.why h3{margin:0;font-size:19px;letter-spacing:.04em}.why .q{color:var(--soft);font-size:15px;margin:2px 0 6px}.why a{display:inline-block;color:var(--accent);padding:8px 0}
+[hidden]{display:none!important}

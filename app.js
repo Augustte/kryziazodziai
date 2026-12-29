@@ -88,7 +88,7 @@ async function open(id) {
     el('button', { type: 'button', className: k === '⌫' ? 'wide' : '', 'aria-label': k === '⌫' ? 'Ištrinti' : k, on: { click: () => (k === '⌫' ? erase() : type(k)) } }, k)))));
   app.replaceChildren(
     el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, z.title),
-      el('div', {}, el('button', { type: 'button', on: { click: rate } }, 'Vertinti'), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
+      el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), el('button', { type: 'button', on: { click: rate } }, 'Vertinti'), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
     el('div', { className: 'play-area' }, el('div', { className: 'board' }, grid, bar), lists), kb);
   draw();
 }
@@ -101,6 +101,7 @@ function draw() {
     b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] && 'shown'].filter(Boolean).join(' ');
     b.setAttribute('aria-label', `${Math.floor(n / z.w) + 1} eilutė, ${n % z.w + 1} stulpelis, ${v || 'tuščia'}${st.bad[n] ? ', klaida' : ''}`);
   }
+  ui.why.hidden = !st.done;
   ui.clue.replaceChildren(el('b', {}, `${word.n} ${word.dir === 'H' ? '→' : '↓'} `), clueNode(word), ` (${word.cells.length})`);
   for (const k of z.words) {
     const b = ui.items[k.key], on = k === word;
@@ -207,7 +208,15 @@ function rate() {
 function win() {
   const helped = Object.keys(st.shown).length;
   show('Išspręsta!', el('p', {}, helped ? `Atskleistų raidžių: ${helped}.` : 'Be jokios atskleistos raidės.'),
-    el('button', { type: 'button', className: 'primary', on: { click: rate } }, 'Įvertinti klausimus'));
+    el('button', { type: 'button', className: 'primary', on: { click: explain } }, 'Skaityti paaiškinimus'),
+    el('button', { type: 'button', className: 'second', on: { click: rate } }, 'Vertinti klausimus'));
+}
+// Paaiškinimai atskleidžia atsakymus, todėl rodomi tik išsprendus.
+function explain() {
+  show('Paaiškinimai', ...z.words.map(k => el('article', { className: 'why' },
+    el('h3', {}, k.cells.map(i => z.cells[i]).join('')),
+    el('p', { className: 'q' }, `${k.n} ${k.dir === 'H' ? '→' : '↓'} `, clueNode(k)), el('p', {}, k.why),
+    k.src && el('a', { href: k.src, target: '_blank', rel: 'noopener' }, 'Šaltinis'))));
 }
 
 const route = () => { if (dlg.open) dlg.close(); const id = location.hash.slice(1); /^[a-z0-9-]+$/.test(id) ? open(id) : home(); };

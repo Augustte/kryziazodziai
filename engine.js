@@ -19,7 +19,7 @@ export function parse(p) {
       for (let y = r, x = c; at(y, x); y += dr, x += dc) list.push(y * w + x);
       const clue = p.clues[dir + n];
       if (!clue) throw new Error(`${p.id}: nėra klausimo ${dir + n}`);
-      words.push({ key: dir + n, n, dir, cells: list, text: clue.t, play: !!clue.play });
+      words.push({ key: dir + n, n, dir, cells: list, text: clue.t, play: !!clue.play, why: clue.why, src: clue.src });
     }
   }
   if (Object.keys(p.clues).length !== words.length) throw new Error(`${p.id}: per daug klausimų`);

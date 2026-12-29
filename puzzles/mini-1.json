@@ -1,17 +1,68 @@
 {
-  "id": "mini-1",
-  "title": "Mini Nr. 1",
-  "grid": ["KARDAS..", "A.A.I...", "M.K.D..K", "PIENAS.L", "A.T..ERA", "STALAS.I", ".....U.D", "...SKOLA"],
-  "clues": {
-    "H1": {"t": "Pakabinamas Damoklo puotos „šviestuvas“", "play": true},
-    "H5": {"t": "Pabėgėlis, kuris laukia, kol nusisuksi nuo viryklės", "play": true},
-    "H7": {"t": "Dinozaurams ji baigėsi labai staiga"},
-    "H8": {"t": "Ant jo – vakarienė, po juo – kyšiai"},
-    "H9": {"t": "Auga, nors niekas jos nelaisto", "play": true},
-    "V1": {"t": "Bukas, bet dėl to neįsižeidžia", "play": true},
-    "V2": {"t": "Keliautoja, kuriai prieš kelionę skaičiuojama atbulai"},
-    "V3": {"t": "Etiopijos princesė, kurią Verdi privertė dainuoti itališkai"},
-    "V4": {"t": "Mokytoja, kurią visi stengiasi aplenkti", "play": true},
-    "V6": {"t": "Tikrai „nieko neėmė“ iš tavo spintos"}
+ "id": "mini-1",
+ "title": "Mini Nr. 1",
+ "grid": [
+  "KARDAS..",
+  "A.A.I...",
+  "M.K.D..K",
+  "PIENAS.L",
+  "A.T..ERA",
+  "STALAS.I",
+  ".....U.D",
+  "...SKOLA"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Pakabinamas Damoklo puotos „šviestuvas“",
+   "play": true,
+   "why": "Damoklas pavydėjo Sirakūzų valdovui Dionisijui. Šis pasodino jį į sostą, o virš galvos pakabino kardą ant vieno arklio ašuto, kad parodytų, kaip jaučiasi valdovas.",
+   "src": "https://en.wikipedia.org/wiki/Damocles"
+  },
+  "H5": {
+   "t": "Nuo jo graikiško pavadinimo kilo žodis „galaktika“",
+   "why": "Graikiškai „gala“ reiškia pieną. Todėl ir angliškas Paukščių Tako pavadinimas „Milky Way“ reiškia pieno kelią.",
+   "src": "https://www.merriam-webster.com/words-at-play/word-history-of-galaxy"
+  },
+  "H7": {
+   "t": "Dinozaurų laikai – mezozojaus ___",
+   "why": "Mezozojaus era prasidėjo maždaug prieš 252 mln. metų, o baigėsi prieš 66 mln. metų didžiuoju išmirimu. Tada išnyko apie 70 % augalų ir gyvūnų rūšių.",
+   "src": "https://australian.museum/learn/dinosaurs/mesozoic-era/"
+  },
+  "H8": {
+   "t": "Karaliaus Artūro riteriams – apvalus, kad visi būtų lygūs",
+   "why": "Apvalus stalas neturi galo, todėl niekas nesėdi garbingesnėje vietoje. Pirmasis jį aprašė poetas Wace’as 1155 m.",
+   "src": "https://en.wikipedia.org/wiki/Round_Table"
+  },
+  "H9": {
+   "t": "Vokiškai ji beveik sutampa su kalte: „Schulden“ ir „Schuld“",
+   "why": "Vokiškai „Schuld“ yra kaltė, o daugiskaita „Schulden“ reiškia skolas. Senoji žodžio reikšmė buvo įsipareigojimas kitam.",
+   "src": "https://yourdailygerman.com/schuld-schulden-meaning/"
+  },
+  "V1": {
+   "t": "Bukas, bet dėl to neįsižeidžia",
+   "play": true,
+   "why": "Bukasis kampas yra didesnis už statųjį (90°), bet mažesnis už ištiestinį (180°)."
+  },
+  "V2": {
+   "t": "Atgalinis skaičiavimas prieš jos startą išgarsėjo 1929 m. filme",
+   "why": "Fritzo Lango filme „Moteris Mėnulyje“ sekundės skaičiuojamos nuo šešių iki „dabar“. Jis dažnai laikomas pirmuoju tokiu skaičiavimu prieš raketos startą.",
+   "src": "https://en.wikipedia.org/wiki/Woman_in_the_Moon"
+  },
+  "V3": {
+   "t": "Verdi opera, pirmąkart parodyta Kaire",
+   "why": "Premjera įvyko 1871 m. gruodžio 24 d. Aida yra Etiopijos princesė, patekusi į egiptiečių nelaisvę.",
+   "src": "https://en.wikipedia.org/wiki/Aida"
+  },
+  "V4": {
+   "t": "Kolumbas ją padarė skaičiuodamas Žemės dydį ir išplaukė į Aziją",
+   "why": "Kolumbas supainiojo arabišką mylią su trumpesne romėniška, todėl Žemę laikė maždaug 25 % mažesne, nei ji yra. Dėl to Azija atrodė pasiekiama, o kelyje pasitaikė Amerika.",
+   "src": "https://spectrum.ieee.org/columbuss-geographical-miscalculations"
+  },
+  "V6": {
+   "t": "Tikrai „nieko neėmė“ iš tavo spintos",
+   "play": true,
+   "why": "Žodis labai senas: lietuvių „sesuo“, sanskrito „svasar“ ir anglų „sister“ kilo iš to paties indoeuropiečių žodžio.",
+   "src": "https://www.etymonline.com/de/word/sister"
   }
+ }
 }

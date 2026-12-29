@@ -1,0 +1,61 @@
+{
+ "id": "mini-2",
+ "title": "Mini Nr. 2",
+ "grid": [
+  "BAMBUKAS",
+  "A.Ė...N.",
+  "I.NEONAS",
+  "K.U.D.N.",
+  "AVOKADAS",
+  "L..A..S.",
+  "AITVARAS",
+  "S..A..S."
+ ],
+ "clues": {
+  "H1": {
+   "t": "Pandų maistas, kuris yra ne medis, o žolė",
+   "why": "Bambukai priklauso miglinių šeimai, kaip ir kviečiai. Kai kurie per parą paauga iki 90 cm.",
+   "src": "https://en.wikipedia.org/wiki/Bamboo"
+  },
+  "H4": {
+   "t": "Dujos, kurių vardas graikiškai reiškia „naujas“",
+   "why": "Neonas atrastas 1898 m. Londone. Tekant elektros srovei jis šviečia ryškia raudonai oranžine spalva.",
+   "src": "https://en.wikipedia.org/wiki/Neon"
+  },
+  "H6": {
+   "t": "Uoga, kurią dažniausiai tepame ant skrebučio",
+   "why": "Botanikai avokadą laiko uoga su viena sėkla. Žodis kilo iš actekų kalbos „āhuacatl“.",
+   "src": "https://en.wikipedia.org/wiki/Avocado"
+  },
+  "H8": {
+   "t": "Namų dvasia, nešanti turtus, arba žaislas ant virvutės vėjyje",
+   "why": "Sakmėse aitvaras šeimininkui neša turtus, paimtus iš kitų žmonių. Skrisdamas jis primena ugnies kamuolį, o šiaip įsivaizduotas kaip gaidys, juodas katinas ar rupūžė.",
+   "src": "https://www.vle.lt/straipsnis/aitvaras/"
+  },
+  "V1": {
+   "t": "Ežeras, kuriame telpa daugiau nei penktadalis pasaulio gėlo paviršinio vandens",
+   "why": "Baikalo gylis siekia 1642 m. Jis laikomas ir seniausiu pasaulio ežeru: jam 25–30 mln. metų.",
+   "src": "https://en.wikipedia.org/wiki/Lake_Baikal"
+  },
+  "V2": {
+   "t": "Lietuvių mite jis paliko Saulę dėl Aušrinės",
+   "why": "Už neištikimybę mėnuo gavo bausmę iš Perkūno. Aušrinė yra ryto žvaigždė.",
+   "src": "https://en.wikipedia.org/wiki/Au%C5%A1rin%C4%97"
+  },
+  "V3": {
+   "t": "Vaisius, susidarantis iš daugybės suaugusių uogų",
+   "why": "Ananaso žiedų mezginės virsta uogomis, o jos suauga į vieną didelį vaisių.",
+   "src": "https://en.wikipedia.org/wiki/Pineapple"
+  },
+  "V5": {
+   "t": "Plona po akimis, stora ant padų",
+   "why": "Po akimis oda yra apie 0,5 mm storio, o ant delnų ir padų – apie 4 mm.",
+   "src": "https://en.wikipedia.org/wiki/Skin"
+  },
+  "V7": {
+   "t": "Pasak legendos, jos poveikį pirmos pajuto ožkos",
+   "why": "Legendoje kavą atrado Etiopijos piemuo Kaldis, pastebėjęs neįprastai žvalias savo ožkas. Istorija užrašyta tik 1671 m., todėl tai greičiausiai tik graži legenda.",
+   "src": "https://en.wikipedia.org/wiki/Kaldi"
+  }
+ }
+}

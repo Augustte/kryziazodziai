@@ -7,7 +7,7 @@ const el = (tag, props = {}, ...kids) => {
     if (k === 'on') for (const [n, f] of Object.entries(v)) e.addEventListener(n, f);
     else if (k in e && k !== 'list') e[k] = v; else e.setAttribute(k, v);
   }
-  e.append(...kids.filter(k => k != null));
+  e.append(...kids.filter(k => k != null && k !== false));
   return e;
 };
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
@@ -42,21 +42,47 @@ function installCard() {
 
 async function home() {
   z = null; ui = {};
-  document.body.className = '';
   let list;
   try { list = await getJSON('puzzles/index.json'); }
   catch { app.replaceChildren(el('p', { className: 'fail' }, 'Nepavyko įkelti kryžiažodžių. Prisijunk prie interneto ir atidaryk iš naujo.')); return; }
-  const cards = await Promise.all(list.map(async p => {
-    let note = 'Dar nepradėtas';
+  const items = (await Promise.all(list.map(async p => {
     try {
-      const q = parse(await getJSON(`puzzles/${p.id}.json`)), s = load(stateKey(q), blank()), pr = progress(q, s.v);
-      note = s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr} %` : note;
-    } catch { note = 'Nepavyko įkelti'; }
-    return el('a', { className: 'card', href: `#${p.id}` }, el('strong', {}, p.title), el('span', {}, p.size), p.theme && el('span', { className: 'theme' }, `Tema: ${p.theme}`), el('span', { className: 'note' }, note));
-  }));
+      const q = parse(await getJSON(`puzzles/${p.id}.json`)), s = { ...blank(), ...load(stateKey(q), {}) }, pr = progress(q, s.v);
+      return { q, s, size: p.size, note: s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr} %` : 'Dar nepradėtas', go: s.done ? 'Peržiūrėti' : pr ? 'Tęsti' : 'Spręsti' };
+    } catch { return null; }
+  }))).filter(Boolean);
   if (location.hash.length > 1) return;
-  app.replaceChildren(el('div', { className: 'home' }, el('h1', {}, 'Kryžiažodžiai'), ...cards, installCard()));
+  if (!items.length) { app.replaceChildren(el('p', { className: 'fail' }, 'Nepavyko įkelti kryžiažodžių. Prisijunk prie interneto ir atidaryk iš naujo.')); return; }
+  // Viršuje – pradėtas, o jei tokio nėra, naujausias neišspręstas.
+  const top = items.find(x => !x.s.done && Object.keys(x.s.v).length) ?? items.find(x => !x.s.done) ?? items[0];
+  const rest = items.filter(x => x !== top);
+  const name = x => x.q.theme?.title ?? x.q.title, kind = x => (x.q.theme ? `${x.q.title}, ` : '') + x.size;
+  const card = (x, big) => el('a', { className: `card c-${x.q.color}${big ? ' big' : ''}`, href: `#${x.q.id}` },
+    el('div', { className: 'info' }, el('strong', {}, name(x)), el('span', {}, kind(x)), el('span', { className: 'note' }, x.note), big && el('span', { className: 'cta' }, x.go)), thumb(x));
+  paint(top.q.color, true);
+  app.replaceChildren(el('div', { className: 'home' },
+    el('div', { className: `hero c-${top.q.color}` }, el('div', { className: 'wrap' }, el('h1', {}, 'Kryžiažodžiai'), card(top, true))),
+    el('div', { className: 'wrap more' }, el('div', { className: 'tiles' }, ...rest.map(x => card(x))), installCard())));
 }
+// Miniatiūra rodo tikrą tinklelį ir jau įrašytas raides.
+function thumb({ q, s }) {
+  const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${q.w * 10} ${q.h * 10}`); svg.setAttribute('aria-hidden', 'true');
+  const add = (tag, at, text) => { const n = document.createElementNS(ns, tag); for (const k in at) n.setAttribute(k, at[k]); if (text) n.textContent = text; svg.append(n); };
+  q.cells.forEach((ch, i) => {
+    if (ch === null) return;
+    const x = i % q.w * 10, y = Math.floor(i / q.w) * 10, v = s.v[i];
+    add('rect', { x: x + .4, y: y + .4, width: 9.2, height: 9.2, rx: 1.1, class: s.done && q.theme ? `t-${q.theme.rows[y / 10]}` : v ? 'has' : '' });
+    if (v) add('text', { x: x + 5, y: y + 7.7, 'text-anchor': 'middle' }, v);
+  });
+  return svg;
+}
+// Statuso juostos spalva sutampa su viršutiniu lauku.
+const FIELD = { night: '#1d2c80', leaf: '#0c5a45', plum: '#6c1d57' };
+const paint = (color, isHome) => {
+  document.body.className = `${isHome ? '' : 'solving '}c-${color}`;
+  document.querySelectorAll('meta[name=theme-color]').forEach(m => (m.content = FIELD[color] ?? FIELD.night));
+};
 
 /* ---------- Sprendimas ---------- */
 async function open(id) {
@@ -65,7 +91,7 @@ async function open(id) {
   st = { ...blank(), ...load(stateKey(z), {}) };
   const first = z.words[0];
   dir = first.dir; cur = first.cells.find(i => !st.v[i]) ?? first.cells[0];
-  document.body.className = 'solving';
+  paint(z.color);
   ui.cells = {};
   const grid = el('div', { className: 'grid', role: 'group', 'aria-label': 'Tinklelis' });
   grid.style.setProperty('--w', z.w); grid.style.setProperty('--h', z.h);

@@ -86,7 +86,7 @@ function thumb({ q, s }) {
   q.cells.forEach((ch, i) => {
     if (ch === null) return;
     const x = i % q.w * 10, y = Math.floor(i / q.w) * 10, v = s.v[i];
-    add('rect', { x: x + .4, y: y + .4, width: 9.2, height: 9.2, rx: 1.1, class: s.done && q.tint[i] ? `t-${q.tint[i]}` : v ? 'has' : '' });
+    add('rect', { x: x + .4, y: y + .4, width: 9.2, height: 9.2, rx: 1.1, class: (s.done || q.show) && q.tint[i] ? `t-${q.tint[i]}` : v ? 'has' : '' });
     if (v) add('text', { x: x + 5, y: y + 7.7, 'text-anchor': 'middle' }, v);
   });
   return svg;
@@ -138,7 +138,7 @@ function draw() {
   for (const [i, b] of Object.entries(ui.cells)) {
     const n = +i, v = st.v[n] || '';
     b.lastChild.textContent = v;
-    b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] ? 'shown' : st.ok[n] && 'ok', st.done && z.tint[n] && `t-${z.tint[n]}`].filter(Boolean).join(' ');
+    b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] ? 'shown' : st.ok[n] && 'ok', (st.done || z.theme?.show) && z.tint[n] && `t-${z.tint[n]}`].filter(Boolean).join(' ');
     b.setAttribute('aria-label', `${Math.floor(n / z.w) + 1} eilutė, ${n % z.w + 1} stulpelis, ${v || 'tuščia'}${st.bad[n] ? ', klaida' : st.ok[n] ? ', patikrinta' : ''}`);
   }
   ui.why.hidden = !st.done;
@@ -225,7 +225,7 @@ function help() {
   const b = (t, f) => el('button', { type: 'button', on: { click: f } }, t);
   let armed = false;
   const clear = b('Pradėti iš naujo', () => { if (!armed) { armed = true; clear.textContent = 'Tikrai ištrinti visas raides?'; return; } st = blank(); keep(); dlg.close(); });
-  show('Pagalba', el('p', {}, '✱ ir pasviras tekstas reiškia žaismą: klausimo nereikia suprasti pažodžiui.'), el('p', {}, 'Patikrintos teisingos raidės tampa žalios ir užsirakina.'),
+  show('Pagalba', z.theme?.show && el('p', {}, `Rausvi langeliai yra temos „${z.theme.title}“ užuomina.`), el('p', {}, '✱ ir pasviras tekstas reiškia žaismą: klausimo nereikia suprasti pažodžiui.'), el('p', {}, 'Patikrintos teisingos raidės tampa žalios ir užsirakina.'),
     el('div', { className: 'acts' }, b('Tikrinti žodį', () => check(word())), b('Tikrinti viską', () => check(all)),
       b('Atskleisti raidę', () => reveal([cur])), b('Atskleisti žodį', () => reveal(word())), b('Atskleisti viską', () => reveal(all)), clear));
 }

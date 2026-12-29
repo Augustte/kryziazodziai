@@ -1,0 +1,60 @@
+{
+ "id": "mini-3",
+ "title": "Mini Nr. 3",
+ "color": "brick",
+ "theme": {
+  "title": "Negali būti!",
+  "text": "Kiekviename klausime slypi keistas, bet tikras faktas. Įsimink bent vieną ir nustebink ką nors per vakarienę."
+ },
+ "grid": [
+  "PARAKAS",
+  "R.A.L.T",
+  "IŠKROVA",
+  "E.E.U.T",
+  "KATINAI",
+  "I.O.A.N",
+  "SOSTINĖ"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Kinų alchemikai ieškojo ilgo gyvenimo vaistų, o rado jį",
+   "why": "Taip vaistų paieškos netikėtai davė sprogstamąjį mišinį. Seniausias patikimas parako receptas užrašytas IX amžiuje.",
+   "src": "https://en.wikipedia.org/wiki/History_of_gunpowder"
+  },
+  "H5": {
+   "t": "Žaibas – tai milžiniška elektros ___",
+   "why": "Ji įkaitina orą maždaug iki 28 000 °C. Tai apie penkis kartus karščiau nei Saulės paviršiuje.",
+   "src": "https://weather.gov/safety/lightning-temperature"
+  },
+  "H6": {
+   "t": "Saldumynai jiems neįdomūs, nes saldaus skonio jie nejaučia",
+   "why": "Kačių saldumo receptoriaus genas neveikia, todėl tortas joms nesaldus. Tą patį mokslininkai nustatė ir tirdami tigrus bei gepardus.",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522"
+  },
+  "H7": {
+   "t": "Reikjavikas – šiauriausia nepriklausomos valstybės ___",
+   "why": "Centre žiemą neslidu, nes šaligatviai šildomi karštu požeminiu vandeniu. Miesto vardas reiškia maždaug „dūmų įlanka“: taip atrodė karštųjų versmių garai.",
+   "src": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk"
+  },
+  "V1": {
+   "t": "Kengūros greitai šuoliuoja tik į jį, o atgal nemoka",
+   "why": "Abi galinės kojos juda kartu, o stipri uodega stumia priekin. Atgal besimušantys patinai gali tik trumpai strykčioti.",
+   "src": "https://www.discoverwildlife.com/animal-facts/can-kangaroos-walk-backwards"
+  },
+  "V2": {
+   "t": "Viena jų 1963 m. į kosmosą pakėlė katę",
+   "why": "Prancūzė Félicette skrido 13 minučių ir grįžo gyva. Ji iki šiol vienintelė katė, sėkmingai pabuvojusi kosmose.",
+   "src": "https://en.wikipedia.org/wiki/F%C3%A9licette"
+  },
+  "V3": {
+   "t": "Jų grimas registruojamas nupieštas ant kiaušinio",
+   "why": "Londone saugoma tokių kiaušinių kolekcija. Kiekvienas vaizduoja vieno artisto veidą, kad niekas nenukopijuotų jo grimo.",
+   "src": "https://www.smithsonianmag.com/travel/gallery-london-houses-dozens-clown-egg-portraits-180968914/"
+  },
+  "V4": {
+   "t": "Joje 1901 m. mokytoja nusileido Niagaros kriokliu",
+   "why": "Annie Edson Taylor tai padarė per savo 63-iąjį gimtadienį ir liko gyva. Prieš tai statinę ji išbandė su kate, kuri irgi išgyveno.",
+   "src": "https://en.wikipedia.org/wiki/Annie_Edson_Taylor"
+  }
+ }
+}

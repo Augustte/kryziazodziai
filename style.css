@@ -57,7 +57,7 @@ header div{display:flex;justify-content:flex-end}
 .t-o{background:#93a7f5;fill:#93a7f5!important}.cell.t-o:not(.cur){background:#93a7f5}
 .t-m{fill:#ffcb3d!important}.cell.t-m:not(.cur){background:#ffcb3d}
 .t-n{fill:#ffdcc6!important}.cell.t-n:not(.cur){background:#ffdcc6}
-.cell[class*=t-]{transition:background .8s}.cell[class*=t-] small,.cell[class*=t-].shown b{color:inherit}
+.done .cell[class*=t-]{transition:background .8s}.cell[class*=t-] small,.cell[class*=t-].shown b{color:inherit}
 .cluebar{width:100%;display:grid;grid-template-columns:48px 1fr 48px;background:var(--tint);color:var(--ink);min-height:70px}
 .cluebar>button{font-size:28px}.cluebar .cluetext{font-size:17px;line-height:1.3;text-align:left;padding:7px 0}
 .lists{display:none}
@@ -99,3 +99,5 @@ input,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid 
 .done .cell.word:not([class*=t-]),.done .cell.cur:not([class*=t-]){background:#fff}
 .done .cell.t-o{background:#93a7f5}.done .cell.t-m{background:#ffcb3d}.done .cell.t-n{background:#ffdcc6}
 .done .cell.word{outline:3px solid #ff8a3d;outline-offset:-1px;z-index:1}
+/* Temos langeliai, nuspalvinti iš anksto kaip užuomina. */
+.t-p{fill:#ffbcd2!important}.cell.t-p:not(.cur),.done .cell.t-p{background:#ffbcd2}.cell.word.t-p:not(.cur){background:#f58db0}.done .cell.word.t-p{background:#ffbcd2}

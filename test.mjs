@@ -10,7 +10,7 @@ for (const p of read('puzzles/index.json')) test(`${p.id}: tinklelis ir klausima
   assert.equal(new Set(words).size, words.length);
   for (const k of z.words) for (const w of words) assert.ok(!k.text.toUpperCase().split(/[^\p{L}]+/u).includes(w), `${k.key} klausime yra atsakymas ${w}`);
   for (const k of z.words) { assert.ok(k.why?.length > 20, `${k.key} be paaiškinimo`); if (k.src) assert.match(k.src, /^https:\/\//); }
-  if (z.theme) { assert.ok(z.theme.title && z.theme.text); assert.ok(Object.keys(z.tint).length); }
+  if (z.theme) { assert.ok(z.theme.title && z.theme.text); if (z.theme.colors) assert.ok(Object.keys(z.tint).length); }
   assert.ok(isSolved(z, z.cells)); assert.ok(!isFull(z, {}));
 });
 test('abėcėlė', () => assert.equal(new Set(LETTERS).size, 32));

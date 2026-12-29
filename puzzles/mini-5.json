@@ -1,0 +1,110 @@
+{
+ "id": "mini-5",
+ "title": "Mini Nr. 5",
+ "color": "leaf",
+ "theme": {
+  "title": "Kas čia gyvena?",
+  "text": "Viršuje stovi kaimelis, o rausvuose langeliuose gyvena šeši gyvūnai: gaidys, avys, vilkai, lašiša, šuo ir asilai. Asilai eina skersai per avis ir vilkus. Taip ir gyvenime: kai kuriuose ūkiuose jie saugo avis nuo vilkų.",
+  "colors": {
+   "V6": "p",
+   "V2": "p",
+   "V7": "p",
+   "V4": "p",
+   "H8": "p",
+   "H9": "p"
+  },
+  "show": true
+ },
+ "grid": [
+  "KAIMELIS",
+  ".V.E.A.R",
+  "GYVI.ŠUO",
+  "ASILAI.V",
+  "I.LĖKŠTĖ",
+  "DEK.TAIS",
+  "Y.A.A.N.",
+  "SVIESTAS"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Maža gyvenvietė švelniai. Jos gyventojai šiame kryžiažodyje – rausvi",
+   "why": "Žodis „kaimas“ yra angliško „home“ (namai) giminaitis. Senovės gotų kalboje „haims“ taip pat reiškė kaimą.",
+   "src": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/haimaz"
+  },
+  "H6": {
+   "t": "Dinozaurai išnyko ne visi: jų palikuonys paukščiai tebėra ___",
+   "why": "Mokslininkai paukščius laiko tikrais dinozaurais, vieninteliais išlikusiais. Tad višta kieme yra tolima tiranozauro giminaitė.",
+   "src": "https://www.nhm.ac.uk/discover/why-are-birds-the-only-surviving-dinosaurs.html"
+  },
+  "H8": {
+   "t": "Augintinis, kurio nosies raštas nepakartojamas kaip žmogaus piršto antspaudas",
+   "why": "Raštas susiformuoja maždaug iki dviejų mėnesių amžiaus, o tyrime augant nebesikeitė. Vis dėlto pasiklydusius augintinius kol kas patikimiau atpažinti pagal mikroschemą.",
+   "src": "https://vcahospitals.com/resources/lifestyle/true-or-false-dog-and-cat-nose-prints-are-as-unique-as-a-fingerprint"
+  },
+  "H9": {
+   "t": "Ilgaausiai, kurie kai kuriuose ūkiuose dirba bandos sargais",
+   "why": "Jie saugo avis nuo vilkų: garsiai bliauna, vejasi plėšrūną, o prireikus trypia jį priekinėmis kojomis. Vieno paprastai užtenka mažesnei nei šimto avių bandai.",
+   "src": "https://www.ontario.ca/page/guidelines-using-donkeys-guard-animals-sheep"
+  },
+  "H11": {
+   "t": "Skraidanti ___ – taip nuo 1947 m. vadinamas ateivių laivas",
+   "why": "Pilotas Kennethas Arnoldas aiškino, kad keisti objektai judėjo kaip per vandenį šokinėjanti lėkštelė. Laikraščiai palyginimą suprato kaip formą, ir pavadinimas prigijo.",
+   "src": "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting"
+  },
+  "H13": {
+   "t": "„Žvakele, ___ ir neužgesk!“",
+   "why": "Kosminėje stotyje žvakė degtų kitaip: nesvarumo sąlygomis liepsna apvali ir mėlyna. Žemėje ją į viršų ištempia kylantis karštas oras.",
+   "src": "https://science.nasa.gov/image-detail/candle-flames-3"
+  },
+  "H14": {
+   "t": "Ne šiais, o ___ laikais, kai egiptiečiai statė Gizos piramides, dar gyveno mamutai",
+   "why": "Paskutiniai mamutai išnyko maždaug prieš 4000 metų Vrangelio saloje, į šiaurę nuo Sibiro. Didžiosios piramidės tada jau stovėjo kelis šimtmečius.",
+   "src": "https://worldatlas.com/articles/did-woolly-mammoths-still-roam-parts-of-earth-when-the-great-pyramids-were-built.html"
+  },
+  "H15": {
+   "t": "Jis tepamas ant duonos, o Airijos pelkėse randamas net 3500 metų senumo",
+   "why": "Pelkėje vėsu, rūgštu ir mažai deguonies, todėl ji veikė kaip šaldytuvas. Kodėl jis ten užkastas, tiksliai nežinoma: gal saugotas, o gal aukotas.",
+   "src": "https://www.ucd.ie/newsandopinion/news/2019/march/14/irishbogbutterproventobe3500yearspastitsbestbeforedate"
+  },
+  "V2": {
+   "t": "Vilnonės ūkio gyventojos, kurių vyzdžiai – gulsti stačiakampiai",
+   "why": "Tokie vyzdžiai padeda matyti plačiai aplink ir laiku pastebėti plėšrūną. Nuleidus galvą prie žolės, akys pasisuka taip, kad vyzdžiai liktų lygiagretūs žemei.",
+   "src": "https://news.berkeley.edu/2015/08/07/pupil-shape-and-ecological-niche/"
+  },
+  "V3": {
+   "t": "Jausmas, kurio angliškas pavadinimas tenise reiškia nulį",
+   "why": "Labiausiai tikėtina, kad „love“ kilo iš posakio „žaisti iš meilės“: taškų neturi, bet žaidi, nes patinka. Pasakojimas apie prancūzišką kiaušinį (l’œuf) įrodymų neturi.",
+   "src": "https://www.merriam-webster.com/wordplay/word-origin-of-love-in-tennis"
+  },
+  "V4": {
+   "t": "Žuvis, kuri gimtąją upę atpažįsta iš kvapo",
+   "why": "Vandenyne ji, manoma, orientuojasi pagal Žemės magnetinį lauką. Priplaukusi upes pasikliauja kvapu, kurį įsiminė dar būdama jauniklė.",
+   "src": "https://usgs.gov/faqs/how-do-salmon-know-where-their-home-when-they-return-ocean"
+  },
+  "V5": {
+   "t": "Vandenynų ___ po pasaulį išnešiojo tūkstančius žaislinių ančiukų",
+   "why": "1992 m. per audrą iš laivo iškrito konteineris su 28 800 vonios žaislų. Pagal tai, kur jie išplaukdavo į krantą, mokslininkai tyrė vandens judėjimą.",
+   "src": "https://en.wikipedia.org/wiki/Friendly_Floatees_spill"
+  },
+  "V6": {
+   "t": "Paukštis, kuris giedodamas pats užsikemša ausis",
+   "why": "Plačiai pražiojus snapą, jo ausies landa visiškai užsidaro. Prie pat ausies giesmė gali viršyti 140 decibelų, tad be tokių kamščių jis apkurstų.",
+   "src": "https://phys.org/news/2018-01-roosters-dont-deaf-loud-crowing.html"
+  },
+  "V7": {
+   "t": "Miško žvėrys, artimiausi čihuahua giminaičiai laukinėje gamtoje",
+   "why": "Šunys, tikėtina, kilo iš senovinės vilkų populiacijos, kuri pati jau išnykusi. Dabartiniai vilkai jiems veikiau pusbroliai nei seneliai.",
+   "src": "https://www.crick.ac.uk/research/research-reports/prehistoric-dog-dna-sheds-light-on-11000-years-of-canine-evolution"
+  },
+  "V10": {
+   "t": "Vienas žodis trims dalykams: nuogo kūno piešiniui, pjesės daliai ir oficialiam dokumentui",
+   "why": "Visos reikšmės siekia lotynišką „actus“, tai yra veiksmą. Dailėje taip pirmiausia vadinta pozuojančio modelio padėtis.",
+   "src": "https://www.wissen.de/wortherkunft/akt"
+  },
+  "V12": {
+   "t": "Skrendant ilgai sėdint, kojos dažnai ___",
+   "why": "Sėdint kraujas ir skysčiai kaupiasi kojose. Dažniausiai tai nepavojinga ir praeina, kai vėl pradedi vaikščioti.",
+   "src": "https://www.mayoclinic.org/diseases-conditions/edema/expert-answers/foot-swelling/faq-20057828"
+  }
+ }
+}

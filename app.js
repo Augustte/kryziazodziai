@@ -30,7 +30,7 @@ const standalone = () => matchMedia('(display-mode: standalone)').matches || nav
 const isIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 function installCard() {
-  if (standalone()) return null;
+  if (standalone() || self !== top) return null;
   if (installEvt) return el('section', { className: 'install' }, el('h2', {}, 'Įsirašyk kaip appsą'),
     el('button', { className: 'primary', on: { click: async () => { installEvt.prompt(); await installEvt.userChoice; installEvt = null; home(); } } }, 'Įsirašyti'));
   if (isIOS()) return el('section', { className: 'install' }, el('h2', {}, 'Įsirašyk kaip appsą'),
@@ -213,4 +213,4 @@ function win() {
 const route = () => { if (dlg.open) dlg.close(); const id = location.hash.slice(1); /^[a-z0-9-]+$/.test(id) ? open(id) : home(); };
 addEventListener('hashchange', route); route();
 navigator.storage?.persist?.();
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

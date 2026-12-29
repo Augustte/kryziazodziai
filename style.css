@@ -52,7 +52,7 @@ header div{display:flex;justify-content:flex-end}
 .cell small{position:absolute;top:calc(var(--s)*.05);left:calc(var(--s)*.09);font:600 max(10px,calc(var(--s)*.27))/1 var(--disp);color:#555b70}
 .cell b{font:700 calc(var(--s)*.74)/1 var(--disp);padding-top:calc(var(--s)*.14)}
 .cell.word{background:var(--cell)}.cell.cur{background:var(--gold)}.cell.cur small{color:inherit}
-.cell.shown b{color:var(--shown)}.cell.cur.shown b{color:inherit}
+.cell.ok b{color:#0a7440}.done .cell.ok b{color:inherit}.cell.shown b{color:var(--shown)}.cell.cur.shown b{color:inherit}
 .cell.bad::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(to top right,transparent calc(50% - 1.5px),var(--bad) calc(50% - 1.5px),var(--bad) calc(50% + 1.5px),transparent calc(50% + 1.5px))}
 .t-o{background:#93a7f5;fill:#93a7f5!important}.cell.t-o:not(.cur){background:#93a7f5}
 .t-m{fill:#ffcb3d!important}.cell.t-m:not(.cur){background:#ffcb3d}

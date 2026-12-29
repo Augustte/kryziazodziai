@@ -18,7 +18,9 @@ const toast = m => { const t = $('#toast'); t.textContent = m; t.className = 'on
 
 // Eiga susieta su tinkleliu: pataisius klausimą ji lieka, pakeitus žodžius prasideda iš naujo.
 const stateKey = z => `kz:${z.id}:${z.cells.map(c => c ?? '.').join('')}`;
-const blank = () => ({ v: {}, bad: {}, shown: {}, done: false });
+const blank = () => ({ v: {}, bad: {}, shown: {}, ok: {}, done: false });
+// Atskleistos ir patikrintos teisingos raidės užrakintos: jų nei ištrinsi, nei perrašysi.
+const locked = i => st.shown[i] || st.ok[i];
 const clueNode = k => el('span', { className: k.play ? 'play' : '' }, k.play ? '✱ ' : '', k.play ? el('em', {}, k.text) : k.text);
 
 let z, st, cur, dir, ui = {};
@@ -136,8 +138,8 @@ function draw() {
   for (const [i, b] of Object.entries(ui.cells)) {
     const n = +i, v = st.v[n] || '';
     b.lastChild.textContent = v;
-    b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] && 'shown', st.done && z.tint[n] && `t-${z.tint[n]}`].filter(Boolean).join(' ');
-    b.setAttribute('aria-label', `${Math.floor(n / z.w) + 1} eilutė, ${n % z.w + 1} stulpelis, ${v || 'tuščia'}${st.bad[n] ? ', klaida' : ''}`);
+    b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] ? 'shown' : st.ok[n] && 'ok', st.done && z.tint[n] && `t-${z.tint[n]}`].filter(Boolean).join(' ');
+    b.setAttribute('aria-label', `${Math.floor(n / z.w) + 1} eilutė, ${n % z.w + 1} stulpelis, ${v || 'tuščia'}${st.bad[n] ? ', klaida' : st.ok[n] ? ', patikrinta' : ''}`);
   }
   ui.why.hidden = !st.done;
   // Išsprendus klaviatūros vietoje rodomas pasirinkto klausimo paaiškinimas, o plačiame ekrane – prie kiekvieno klausimo sąraše.
@@ -160,10 +162,10 @@ function tap(i) {
 }
 function type(ch) {
   const word = wordAt(z, cur, dir), wasFull = word.cells.every(i => st.v[i]);
-  if (!st.shown[cur]) { st.v[cur] = ch; delete st.bad[cur]; }
+  if (!locked(cur)) { st.v[cur] = ch; delete st.bad[cur]; }
   const at = word.cells.indexOf(cur), rest = word.cells.slice(at + 1);
   const nextEmpty = rest.find(i => !st.v[i]) ?? word.cells.find(i => !st.v[i]);
-  if (wasFull) cur = rest[0] ?? cur;
+  if (wasFull) cur = rest.find(i => !locked(i)) ?? cur;
   else if (nextEmpty !== undefined) cur = nextEmpty;
   else {
     const n = z.words.length, s = z.words.indexOf(word);
@@ -173,8 +175,8 @@ function type(ch) {
 }
 function erase() {
   const c = wordAt(z, cur, dir).cells, at = c.indexOf(cur);
-  if ((!st.v[cur] || st.shown[cur]) && at > 0) cur = c[at - 1];
-  if (!st.shown[cur]) { delete st.v[cur]; delete st.bad[cur]; }
+  if (!st.v[cur] || locked(cur)) cur = c.slice(0, at).reverse().find(i => !locked(i)) ?? cur;
+  if (!locked(cur)) { delete st.v[cur]; delete st.bad[cur]; }
   st.done = false; keep();
 }
 function finish() {
@@ -210,7 +212,8 @@ dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 
 function check(list) {
   const wrong = list.filter(i => st.v[i] && st.v[i] !== z.cells[i]);
-  wrong.forEach(i => (st.bad[i] = 1)); keep(); dlg.close();
+  wrong.forEach(i => (st.bad[i] = 1));
+  list.forEach(i => { if (st.v[i] === z.cells[i]) st.ok[i] = 1; }); keep(); dlg.close();
   toast(wrong.length ? `Neteisingų raidžių: ${wrong.length}` : list.some(i => st.v[i]) ? 'Klaidų nėra' : 'Dar nėra ką tikrinti');
 }
 function reveal(list) {
@@ -222,7 +225,7 @@ function help() {
   const b = (t, f) => el('button', { type: 'button', on: { click: f } }, t);
   let armed = false;
   const clear = b('Pradėti iš naujo', () => { if (!armed) { armed = true; clear.textContent = 'Tikrai ištrinti visas raides?'; return; } st = blank(); keep(); dlg.close(); });
-  show('Pagalba', el('p', {}, '✱ ir pasviras tekstas reiškia žaismą: klausimo nereikia suprasti pažodžiui.'),
+  show('Pagalba', el('p', {}, '✱ ir pasviras tekstas reiškia žaismą: klausimo nereikia suprasti pažodžiui.'), el('p', {}, 'Patikrintos teisingos raidės tampa žalios ir užsirakina.'),
     el('div', { className: 'acts' }, b('Tikrinti žodį', () => check(word())), b('Tikrinti viską', () => check(all)),
       b('Atskleisti raidę', () => reveal([cur])), b('Atskleisti žodį', () => reveal(word())), b('Atskleisti viską', () => reveal(all)), clear));
 }

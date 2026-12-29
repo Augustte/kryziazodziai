@@ -28,9 +28,9 @@
    "src": "https://en.wikipedia.org/wiki/Avocado"
   },
   "H8": {
-   "t": "Namų dvasia, nešanti turtus, arba žaislas ant virvutės vėjyje",
-   "why": "Sakmėse aitvaras šeimininkui neša turtus, paimtus iš kitų žmonių. Skrisdamas jis primena ugnies kamuolį, o šiaip įsivaizduotas kaip gaidys, juodas katinas ar rupūžė.",
-   "src": "https://www.vle.lt/straipsnis/aitvaras/"
+   "t": "Žaislas vėjyje, 1901 m. pakėlęs Marconi radijo anteną",
+   "why": "Gruodžio 12 d. Niufaundlande Guglielmo Marconi pranešė išgirdęs per Atlantą atsklidusią Morzės abėcėlės raidę S. Anteną ore laikė aitvaras. Kai kas iki šiol abejoja, ar signalas tikrai buvo girdimas.",
+   "src": "https://www.heritage.nf.ca/society/marconi.html"
   },
   "V1": {
    "t": "Ežeras, kuriame telpa daugiau nei penktadalis pasaulio gėlo paviršinio vandens",
@@ -38,9 +38,9 @@
    "src": "https://en.wikipedia.org/wiki/Lake_Baikal"
   },
   "V2": {
-   "t": "Lietuvių mite jis paliko Saulę dėl Aušrinės",
-   "why": "Už neištikimybę mėnuo gavo bausmę iš Perkūno. Aušrinė yra ryto žvaigždė.",
-   "src": "https://en.wikipedia.org/wiki/Au%C5%A1rin%C4%97"
+   "t": "Kasmet nuo Žemės nutolsta beveik keturiais centimetrais",
+   "why": "Tiksliau, apie 3,8 cm. Tai matuojama lazeriu: spindulys atsispindi nuo Mėnulyje paliktų veidrodinių atšvaitų ir grįžta maždaug per 2,5 sekundės. „Mėnuo“ yra senesnis Mėnulio vardas.",
+   "src": "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments"
   },
   "V3": {
    "t": "Vaisius, susidarantis iš daugybės suaugusių uogų",
@@ -53,9 +53,9 @@
    "src": "https://en.wikipedia.org/wiki/Skin"
   },
   "V7": {
-   "t": "Pasak legendos, jos poveikį pirmos pajuto ožkos",
-   "why": "Legendoje kavą atrado Etiopijos piemuo Kaldis, pastebėjęs neįprastai žvalias savo ožkas. Istorija užrašyta tik 1671 m., todėl tai greičiausiai tik graži legenda.",
-   "src": "https://en.wikipedia.org/wiki/Kaldi"
+   "t": "Bachas parašė kantatą apie merginą, kuri negali be jos gyventi",
+   "why": "Tėvas grasina neleisti dukrai tekėti, jei ji neatsisakys kavos. Ji slapta nusprendžia tekėti tik už to, kas leis ją gerti. Kantata skambėjo Leipcigo kavinėje apie 1735 m.",
+   "src": "https://en.wikipedia.org/wiki/Schweigt_stille,_plaudert_nicht,_BWV_211"
   }
  },
  "color": "leaf"

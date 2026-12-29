@@ -1,0 +1,216 @@
+import { LETTERS, parse, wordAt, isFull, isSolved, progress } from './engine.js';
+
+const $ = s => document.querySelector(s), app = $('#app'), dlg = $('#dlg');
+const el = (tag, props = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === 'on') for (const [n, f] of Object.entries(v)) e.addEventListener(n, f);
+    else if (k in e && k !== 'list') e[k] = v; else e.setAttribute(k, v);
+  }
+  e.append(...kids.filter(k => k != null));
+  return e;
+};
+const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { toast('Nepavyko išsaugoti eigos'); } };
+const getJSON = async u => { const r = await fetch(u); if (!r.ok) throw new Error(u); return r.json(); };
+let toastT;
+const toast = m => { const t = $('#toast'); t.textContent = m; t.className = 'on'; clearTimeout(toastT); toastT = setTimeout(() => (t.className = ''), 2600); };
+
+// Eiga susieta su tinkleliu: pataisius klausimą ji lieka, pakeitus žodžius prasideda iš naujo.
+const stateKey = z => `kz:${z.id}:${z.cells.map(c => c ?? '.').join('')}`;
+const blank = () => ({ v: {}, bad: {}, shown: {}, done: false });
+const clueNode = k => el('span', { className: k.play ? 'play' : '' }, k.play ? '✱ ' : '', k.play ? el('em', {}, k.text) : k.text);
+
+let z, st, cur, dir, ui = {};
+
+/* ---------- Sąrašas ---------- */
+let installEvt = null;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if (!z) home(); });
+const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+const isIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+function installCard() {
+  if (standalone()) return null;
+  if (installEvt) return el('section', { className: 'install' }, el('h2', {}, 'Įsirašyk kaip appsą'),
+    el('button', { className: 'primary', on: { click: async () => { installEvt.prompt(); await installEvt.userChoice; installEvt = null; home(); } } }, 'Įsirašyti'));
+  if (isIOS()) return el('section', { className: 'install' }, el('h2', {}, 'Įsirašyk kaip appsą'),
+    el('ol', {}, el('li', {}, 'Atidaryk šį puslapį per Safari.'),
+      el('li', {}, 'Paspausk „Bendrinti“ (kvadratas su rodykle). Jei nematai, pirma paspausk „···“.'),
+      el('li', {}, 'Pasirink „Pridėti prie pradžios ekrano“ ir patvirtink.')));
+  return null;
+}
+
+async function home() {
+  z = null; ui = {};
+  document.body.className = '';
+  let list;
+  try { list = await getJSON('puzzles/index.json'); }
+  catch { app.replaceChildren(el('p', { className: 'fail' }, 'Nepavyko įkelti kryžiažodžių. Prisijunk prie interneto ir atidaryk iš naujo.')); return; }
+  const cards = await Promise.all(list.map(async p => {
+    let note = 'Dar nepradėtas';
+    try {
+      const q = parse(await getJSON(`puzzles/${p.id}.json`)), s = load(stateKey(q), blank()), pr = progress(q, s.v);
+      note = s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr} %` : note;
+    } catch { note = 'Nepavyko įkelti'; }
+    return el('a', { className: 'card', href: `#${p.id}` }, el('strong', {}, p.title), el('span', {}, p.size), el('span', { className: 'note' }, note));
+  }));
+  if (location.hash.length > 1) return;
+  app.replaceChildren(el('div', { className: 'home' }, el('h1', {}, 'Kryžiažodžiai'), ...cards, installCard()));
+}
+
+/* ---------- Sprendimas ---------- */
+async function open(id) {
+  try { z = parse(await getJSON(`puzzles/${id}.json`)); }
+  catch { location.hash = ''; toast('Nepavyko atidaryti kryžiažodžio'); return; }
+  st = { ...blank(), ...load(stateKey(z), {}) };
+  const first = z.words[0];
+  dir = first.dir; cur = first.cells.find(i => !st.v[i]) ?? first.cells[0];
+  document.body.className = 'solving';
+  ui.cells = {};
+  const grid = el('div', { className: 'grid', role: 'group', 'aria-label': 'Tinklelis' });
+  grid.style.setProperty('--w', z.w); grid.style.setProperty('--h', z.h);
+  z.cells.forEach((ch, i) => {
+    if (ch === null) return grid.append(el('span', { className: 'void' }));
+    const b = el('button', { type: 'button', className: 'cell', on: { click: () => tap(i) } },
+      el('small', {}, z.numbers[i] ?? ''), el('b', {}));
+    ui.cells[i] = b; grid.append(b);
+  });
+  ui.clue = el('button', { type: 'button', className: 'cluetext', on: { click: () => tap(cur) } });
+  const bar = el('div', { className: 'cluebar' },
+    el('button', { type: 'button', 'aria-label': 'Ankstesnis klausimas', on: { click: () => step(-1) } }, '‹'), ui.clue,
+    el('button', { type: 'button', 'aria-label': 'Kitas klausimas', on: { click: () => step(1) } }, '›'));
+  ui.items = {};
+  const lists = el('div', { className: 'lists' }, ...['H', 'V'].map(d => el('section', {},
+    el('h2', {}, d === 'H' ? 'Horizontaliai' : 'Vertikaliai'),
+    ...z.words.filter(k => k.dir === d).map(k => (ui.items[k.key] = el('button', { type: 'button', on: { click: () => go(k) } },
+      el('b', {}, k.n), el('span', {}, clueNode(k), ` (${k.cells.length})`)))))));
+  const kb = el('div', { className: 'kb' }, ...['ĄČĘĖĮŠŲŪŽ', 'ERTYUIOP', 'ASDFGHJKL', 'ZCVBNM⌫'].map(r => el('div', {}, ...[...r].map(k =>
+    el('button', { type: 'button', className: k === '⌫' ? 'wide' : '', 'aria-label': k === '⌫' ? 'Ištrinti' : k, on: { click: () => (k === '⌫' ? erase() : type(k)) } }, k)))));
+  app.replaceChildren(
+    el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, z.title),
+      el('div', {}, el('button', { type: 'button', on: { click: rate } }, 'Vertinti'), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
+    el('div', { className: 'play-area' }, el('div', { className: 'board' }, grid, bar), lists), kb);
+  draw();
+}
+
+function draw() {
+  const word = wordAt(z, cur, dir);
+  for (const [i, b] of Object.entries(ui.cells)) {
+    const n = +i, v = st.v[n] || '';
+    b.lastChild.textContent = v;
+    b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] && 'shown'].filter(Boolean).join(' ');
+    b.setAttribute('aria-label', `${Math.floor(n / z.w) + 1} eilutė, ${n % z.w + 1} stulpelis, ${v || 'tuščia'}${st.bad[n] ? ', klaida' : ''}`);
+  }
+  ui.clue.replaceChildren(el('b', {}, `${word.n} ${word.dir === 'H' ? '→' : '↓'} `), clueNode(word), ` (${word.cells.length})`);
+  for (const k of z.words) {
+    const b = ui.items[k.key], on = k === word;
+    b.className = [on && 'on', k.cells.every(i => st.v[i]) && 'full'].filter(Boolean).join(' ');
+    if (on && b.offsetParent) { const p = b.closest('.lists'), y = b.offsetTop - p.offsetTop; if (y < p.scrollTop || y + b.offsetHeight > p.scrollTop + p.clientHeight) p.scrollTop = y - 40; }
+  }
+}
+const keep = () => { save(stateKey(z), st); draw(); };
+const go = k => { dir = k.dir; cur = k.cells.find(i => !st.v[i]) ?? k.cells[0]; draw(); };
+const step = d => { const n = z.words.length; go(z.words[(z.words.indexOf(wordAt(z, cur, dir)) + d + n) % n]); };
+function tap(i) {
+  const other = dir === 'H' ? 'V' : 'H';
+  if ((i === cur && wordAt(z, i, other)) || !wordAt(z, i, dir)) dir = other;
+  cur = i; draw();
+}
+function type(ch) {
+  const word = wordAt(z, cur, dir), wasFull = word.cells.every(i => st.v[i]);
+  if (!st.shown[cur]) { st.v[cur] = ch; delete st.bad[cur]; }
+  const at = word.cells.indexOf(cur), rest = word.cells.slice(at + 1);
+  const nextEmpty = rest.find(i => !st.v[i]) ?? word.cells.find(i => !st.v[i]);
+  if (wasFull) cur = rest[0] ?? cur;
+  else if (nextEmpty !== undefined) cur = nextEmpty;
+  else {
+    const n = z.words.length, s = z.words.indexOf(word);
+    for (let j = 1; j < n; j++) { const k = z.words[(s + j) % n], e = k.cells.find(i => !st.v[i]); if (e !== undefined) { dir = k.dir; cur = e; break; } }
+  }
+  finish();
+}
+function erase() {
+  const c = wordAt(z, cur, dir).cells, at = c.indexOf(cur);
+  if ((!st.v[cur] || st.shown[cur]) && at > 0) cur = c[at - 1];
+  if (!st.shown[cur]) { delete st.v[cur]; delete st.bad[cur]; }
+  st.done = false; keep();
+}
+function finish() {
+  const before = st.done; st.done = isSolved(z, st.v); keep();
+  if (st.done && !before) win(); else if (!st.done && isFull(z, st.v)) toast('Viskas užpildyta, bet dar yra klaidų');
+}
+function move(dr, dc) {
+  const d = dc ? 'H' : 'V';
+  if (d !== dir && wordAt(z, cur, d)) { dir = d; return draw(); }
+  let r = Math.floor(cur / z.w) + dr, c = cur % z.w + dc;
+  for (; r >= 0 && c >= 0 && r < z.h && c < z.w; r += dr, c += dc) if (z.cells[r * z.w + c] !== null) {
+    cur = r * z.w + c; if (!wordAt(z, cur, dir)) dir = dir === 'H' ? 'V' : 'H'; return draw();
+  }
+}
+addEventListener('keydown', e => {
+  if (!z || dlg.open || e.ctrlKey || e.metaKey || e.altKey) return;
+  const k = e.key.toUpperCase(), arrows = { ARROWUP: [-1, 0], ARROWDOWN: [1, 0], ARROWLEFT: [0, -1], ARROWRIGHT: [0, 1] };
+  if (k.length === 1 && LETTERS.includes(k)) type(k);
+  else if (k === 'BACKSPACE') erase();
+  else if (arrows[k]) move(...arrows[k]);
+  else if (k === ' ' && !e.target.closest('header,.lists,.kb')) tap(cur);
+  else return;
+  e.preventDefault();
+});
+
+/* ---------- Langai ---------- */
+function show(title, ...body) {
+  dlg.replaceChildren(el('div', { className: 'dlg-head' }, el('h2', { id: 'dlg-title' }, title),
+    el('button', { type: 'button', on: { click: () => dlg.close() } }, 'Uždaryti')), ...body);
+  if (!dlg.open) dlg.showModal();
+}
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+function check(list) {
+  const wrong = list.filter(i => st.v[i] && st.v[i] !== z.cells[i]);
+  wrong.forEach(i => (st.bad[i] = 1)); keep(); dlg.close();
+  toast(wrong.length ? `Neteisingų raidžių: ${wrong.length}` : list.some(i => st.v[i]) ? 'Klaidų nėra' : 'Dar nėra ką tikrinti');
+}
+function reveal(list) {
+  list.forEach(i => { if (st.v[i] !== z.cells[i]) { st.v[i] = z.cells[i]; st.shown[i] = 1; delete st.bad[i]; } });
+  dlg.close(); finish();
+}
+function help() {
+  const all = Object.keys(ui.cells).map(Number), word = () => wordAt(z, cur, dir).cells;
+  const b = (t, f) => el('button', { type: 'button', on: { click: f } }, t);
+  let armed = false;
+  const clear = b('Pradėti iš naujo', () => { if (!armed) { armed = true; clear.textContent = 'Tikrai ištrinti visas raides?'; return; } st = blank(); keep(); dlg.close(); });
+  show('Pagalba', el('p', {}, '✱ ir pasviras tekstas reiškia žaismą: klausimo nereikia suprasti pažodžiui.'),
+    el('div', { className: 'acts' }, b('Tikrinti žodį', () => check(word())), b('Tikrinti viską', () => check(all)),
+      b('Atskleisti raidę', () => reveal([cur])), b('Atskleisti žodį', () => reveal(word())), b('Atskleisti viską', () => reveal(all)), clear));
+}
+const fbKey = () => `kz-fb:${z.id}`;
+function rate() {
+  const fb = load(fbKey(), {});
+  const rows = z.words.map(k => {
+    const f = () => (fb[k.text] ??= { r: '', n: '' }), put = () => save(fbKey(), fb);
+    const bs = [['gerai', 'Geras'], ['blogai', 'Netinka']].map(([r, t]) => el('button', { type: 'button', on: { click: () => { f().r = f().r === r ? '' : r; put(); paint(); } } }, t));
+    const paint = () => bs.forEach((x, i) => x.setAttribute('aria-pressed', fb[k.text]?.r === ['gerai', 'blogai'][i]));
+    paint();
+    return el('div', { className: 'rate' }, el('p', {}, el('b', {}, `${k.n} ${k.dir === 'H' ? '→' : '↓'} `), clueNode(k)), el('div', {}, ...bs,
+      el('input', { type: 'text', placeholder: 'Pastaba', 'aria-label': `Pastaba klausimui ${k.n}`, value: fb[k.text]?.n || '', on: { input: e => { f().n = e.target.value; put(); } } })));
+  });
+  const text = () => [`${z.title}: mano įvertinimas`, ...z.words.filter(k => fb[k.text]?.r || fb[k.text]?.n?.trim()).map(k => {
+    const x = fb[k.text]; return `${k.n} ${k.dir === 'H' ? 'horizontaliai' : 'vertikaliai'} „${k.text}“: ${[x.r, x.n.trim()].filter(Boolean).join(', ')}`; })].join('\n');
+  show('Klausimų vertinimas', el('p', {}, 'Pažymėk, kas veikia, tada nukopijuok ir įklijuok Claude.'), ...rows,
+    el('button', { type: 'button', className: 'primary', on: { click: async () => {
+      if (!text().includes('\n')) return toast('Pirma įvertink bent vieną klausimą');
+      try { await navigator.clipboard.writeText(text()); dlg.close(); toast('Įvertinimas nukopijuotas'); }
+      catch { show('Įvertinimo tekstas', el('textarea', { readOnly: true, rows: 12, value: text() })); }
+    } } }, 'Kopijuoti įvertinimą'));
+}
+function win() {
+  const helped = Object.keys(st.shown).length;
+  show('Išspręsta!', el('p', {}, helped ? `Atskleistų raidžių: ${helped}.` : 'Be jokios atskleistos raidės.'),
+    el('button', { type: 'button', className: 'primary', on: { click: rate } }, 'Įvertinti klausimus'));
+}
+
+const route = () => { if (dlg.open) dlg.close(); const id = location.hash.slice(1); /^[a-z0-9-]+$/.test(id) ? open(id) : home(); };
+addEventListener('hashchange', route); route();
+navigator.storage?.persist?.();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');

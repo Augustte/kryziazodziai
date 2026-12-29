@@ -1,0 +1,17 @@
+{
+  "id": "mini-1",
+  "title": "Mini Nr. 1",
+  "grid": ["KARDAS..", "A.A.I...", "M.K.D..K", "PIENAS.L", "A.T..ERA", "STALAS.I", ".....U.D", "...SKOLA"],
+  "clues": {
+    "H1": {"t": "Pakabinamas Damoklo puotos „šviestuvas“", "play": true},
+    "H5": {"t": "Pabėgėlis, kuris laukia, kol nusisuksi nuo viryklės", "play": true},
+    "H7": {"t": "„Mūsų ___“, prasidėjusi iškart nuo pirmųjų metų, be nulinių"},
+    "H8": {"t": "Keturkojis, kurį dengiame ne nuo šalčio, o svečiams", "play": true},
+    "H9": {"t": "Auga, nors niekas jos nelaisto", "play": true},
+    "V1": {"t": "Bukas, bet dėl to neįsižeidžia", "play": true},
+    "V2": {"t": "Keliautoja, kuriai prieš kelionę skaičiuojama atbulai"},
+    "V3": {"t": "Etiopijos princesė, kurią Verdi privertė dainuoti itališkai"},
+    "V4": {"t": "Mokytoja, kurią visi stengiasi aplenkti", "play": true},
+    "V6": {"t": "Tų pačių tėvų dukra, kuri tikrai „nieko neėmė“ iš tavo spintos"}
+  }
+}

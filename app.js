@@ -52,7 +52,7 @@ async function home() {
       const q = parse(await getJSON(`puzzles/${p.id}.json`)), s = load(stateKey(q), blank()), pr = progress(q, s.v);
       note = s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr} %` : note;
     } catch { note = 'Nepavyko įkelti'; }
-    return el('a', { className: 'card', href: `#${p.id}` }, el('strong', {}, p.title), el('span', {}, p.size), el('span', { className: 'note' }, note));
+    return el('a', { className: 'card', href: `#${p.id}` }, el('strong', {}, p.title), el('span', {}, p.size), p.theme && el('span', { className: 'theme' }, `Tema: ${p.theme}`), el('span', { className: 'note' }, note));
   }));
   if (location.hash.length > 1) return;
   app.replaceChildren(el('div', { className: 'home' }, el('h1', {}, 'Kryžiažodžiai'), ...cards, installCard()));
@@ -87,7 +87,7 @@ async function open(id) {
   const kb = el('div', { className: 'kb' }, ...['ĄČĘĖĮŠŲŪŽ', 'ERTYUIOP', 'ASDFGHJKL', 'ZCVBNM⌫'].map(r => el('div', {}, ...[...r].map(k =>
     el('button', { type: 'button', className: k === '⌫' ? 'wide' : '', 'aria-label': k === '⌫' ? 'Ištrinti' : k, on: { click: () => (k === '⌫' ? erase() : type(k)) } }, k)))));
   app.replaceChildren(
-    el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, z.title),
+    el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, z.title, z.theme && el('small', {}, z.theme.title)),
       el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), el('button', { type: 'button', on: { click: rate } }, 'Vertinti'), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
     el('div', { className: 'play-area' }, el('div', { className: 'board' }, grid, bar), lists), kb);
   draw();
@@ -98,7 +98,7 @@ function draw() {
   for (const [i, b] of Object.entries(ui.cells)) {
     const n = +i, v = st.v[n] || '';
     b.lastChild.textContent = v;
-    b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] && 'shown'].filter(Boolean).join(' ');
+    b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] && 'shown', st.done && z.theme && `t-${z.theme.rows[Math.floor(n / z.w)]}`].filter(Boolean).join(' ');
     b.setAttribute('aria-label', `${Math.floor(n / z.w) + 1} eilutė, ${n % z.w + 1} stulpelis, ${v || 'tuščia'}${st.bad[n] ? ', klaida' : ''}`);
   }
   ui.why.hidden = !st.done;
@@ -162,7 +162,7 @@ addEventListener('keydown', e => {
 /* ---------- Langai ---------- */
 function show(title, ...body) {
   dlg.replaceChildren(el('div', { className: 'dlg-head' }, el('h2', { id: 'dlg-title' }, title),
-    el('button', { type: 'button', on: { click: () => dlg.close() } }, 'Uždaryti')), ...body);
+    el('button', { type: 'button', on: { click: () => dlg.close() } }, 'Uždaryti')), ...body.filter(Boolean));
   if (!dlg.open) dlg.showModal();
 }
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
@@ -205,15 +205,17 @@ function rate() {
       catch { show('Įvertinimo tekstas', el('textarea', { readOnly: true, rows: 12, value: text() })); }
     } } }, 'Kopijuoti įvertinimą'));
 }
+// Temos spalvos ir paaiškinimas atsiranda tik išsprendus.
+const themeNote = () => z.theme && el('div', { className: 'themebox' }, el('h3', {}, `Tema: ${z.theme.title}`), el('p', {}, z.theme.text));
 function win() {
   const helped = Object.keys(st.shown).length;
-  show('Išspręsta!', el('p', {}, helped ? `Atskleistų raidžių: ${helped}.` : 'Be jokios atskleistos raidės.'),
+  show('Išspręsta!', themeNote(), el('p', {}, helped ? `Atskleistų raidžių: ${helped}.` : 'Be jokios atskleistos raidės.'),
     el('button', { type: 'button', className: 'primary', on: { click: explain } }, 'Skaityti paaiškinimus'),
     el('button', { type: 'button', className: 'second', on: { click: rate } }, 'Vertinti klausimus'));
 }
 // Paaiškinimai atskleidžia atsakymus, todėl rodomi tik išsprendus.
 function explain() {
-  show('Paaiškinimai', ...z.words.map(k => el('article', { className: 'why' },
+  show('Paaiškinimai', themeNote(), ...z.words.map(k => el('article', { className: 'why' },
     el('h3', {}, k.cells.map(i => z.cells[i]).join('')),
     el('p', { className: 'q' }, `${k.n} ${k.dir === 'H' ? '→' : '↓'} `, clueNode(k)), el('p', {}, k.why),
     k.src && el('a', { href: k.src, target: '_blank', rel: 'noopener' }, 'Šaltinis'))));

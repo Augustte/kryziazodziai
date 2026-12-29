@@ -1,5 +1,11 @@
 [
  {
+  "id": "midi-1",
+  "title": "Midi Nr. 1",
+  "theme": "Per slenkstį",
+  "size": "11 × 11"
+ },
+ {
   "id": "mini-2",
   "title": "Mini Nr. 2",
   "size": "8 × 8"

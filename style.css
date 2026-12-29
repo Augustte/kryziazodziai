@@ -58,3 +58,8 @@ input,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid 
 .second{width:100%;min-height:46px;margin-top:8px;color:var(--accent);font-weight:600}
 .why{padding:14px 0;border-bottom:1px solid var(--line)}.why h3{margin:0;font-size:19px;letter-spacing:.04em}.why .q{color:var(--soft);font-size:15px;margin:2px 0 6px}.why a{display:inline-block;color:var(--accent);padding:8px 0}
 [hidden]{display:none!important}
+.card .theme{grid-column:1/-1;color:var(--accent)}header h1{text-align:center;line-height:1.15}header h1 small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.themebox{background:var(--word);border-radius:10px;padding:14px;margin:6px 0 14px}.themebox h3{margin:0 0 4px;font-size:17px}
+.cell.t-o:not(.cur){background:#22335c;color:#fff}.cell.t-m:not(.cur){background:#f3c04b;color:#1b1b1b}.cell.t-n:not(.cur){background:#ffe3cf;color:#3a1d10}
+.cell[class*=t-] small{color:inherit}.cell[class*=t-].shown b{color:inherit}.cell[class*=t-]{transition:background .8s}
+@media (prefers-reduced-motion:reduce){.cell[class*=t-]{transition:none}}

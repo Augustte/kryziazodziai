@@ -1,0 +1,78 @@
+{
+ "id": "midi-1",
+ "title": "Midi Nr. 1",
+ "theme": {
+  "title": "Per slenkstį",
+  "text": "Vidurnaktis dalija kryžiažodį pusiau. Virš jo horizontaliai guli senieji metai: eglė ir Kūčios. Po juo – naujieji: pradžia ir sausis. Kalendorius, laikrodis, daina ir svečiai kerta vidurnaktį, o varpas baigiasi tiesiai ties juo. Pačiame kampe laukia sala, kuri naujuosius sutinka viena pirmųjų.",
+  "rows": "ooooomnnnnn"
+ },
+ "grid": [
+  "..KŪČIOS..V",
+  "..A.......A",
+  "EGLĖ.D.L..R",
+  "..E..A.A..P",
+  "S.N..I.I..A",
+  "VIDURNAKTIS",
+  "E.O..A.R...",
+  "Č.R....O..S",
+  "I.I.PRADŽIA",
+  "A.U....I..L",
+  "I.SAUSIS..A"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Vakarienė, kuriai pagal paprotį reikia 12 patiekalų",
+   "why": "Dvylika patiekalų siejama su dvylika apaštalų. Dar anksčiau jų galėjo būti devyni arba trylika, pagal senųjų kalendorių mėnesius.",
+   "src": "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+  },
+  "H3": {
+   "t": "Ryga ir Talinas ginčijasi, kas pirmas ją papuošė aikštėje",
+   "why": "Ryga mini 1510 metus, Talinas – 1441-uosius. Dalis istorikų abejoja abiem: Rygos „eglė“ galėjo būti medinė, papuošta džiovintomis gėlėmis ir vaisiais.",
+   "src": "https://www.lrt.lt/en/news-in-english/19/1302535/was-the-first-ever-christmas-tree-put-up-in-the-baltics"
+  },
+  "H7": {
+   "t": "Šio kryžiažodžio riba: virš jos – senieji metai, po ja – naujieji",
+   "why": "Tai temos raktas. Pažiūrėk į eilutes virš šio žodžio ir po juo."
+  },
+  "H9": {
+   "t": "Ją globojo romėnų dievas Janas, žiūrintis į abi puses",
+   "why": "Janas buvo pradžių, durų ir perėjimų dievas. Vienu veidu jis žiūrėjo atgal, kitu – pirmyn, o jo vardu pavadintas sausis lotyniškai ir angliškai: „January“.",
+   "src": "https://en.wikipedia.org/wiki/Janus"
+  },
+  "H10": {
+   "t": "Mėnuo, kadaise vadintas ragučiu",
+   "why": "Senuosiuose raštuose jis vadintas ir didžiuoju ragučiu, ir pusčiumi. Iš kur kilo dabartinis pavadinimas, tiksliai nežinoma, bet kartais jis siejamas su sausais žiemos orais.",
+   "src": "https://www.vle.lt/Straipsnis/sausis"
+  },
+  "V1": {
+   "t": "Lotyniškai šis žodis reiškė skolų knygą",
+   "why": "Romėnai skolas rinkdavo pirmąją mėnesio dieną, vadintą „kalendae“. Todėl sąskaitų knyga vadinosi „calendarium“.",
+   "src": "https://en.wikipedia.org/wiki/Calendar"
+  },
+  "V2": {
+   "t": "Japonijoje per Naujuosius jis suskamba 108 kartus",
+   "why": "Pagal vieną aiškinimą tiek yra žmogaus ydų, nuo kurių reikia apsivalyti. Kai kuriose šventyklose 107 dūžiai skamba senaisiais metais, o paskutinis – jau naujaisiais.",
+   "src": "https://en.wikipedia.org/wiki/Joya_no_Kane"
+  },
+  "V4": {
+   "t": "„Auld Lang Syne“, kurią per Naujuosius traukia škotai",
+   "why": "Žodžius 1788 m. užrašė poetas Robertas Burnsas. Pavadinimas reiškia maždaug „seni seni laikai“.",
+   "src": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+  },
+  "V5": {
+   "t": "Jo rodyklės sukasi taip, kaip slinko saulės šešėlis",
+   "why": "Pirmieji laikrodžiai su rodyklėmis sukurti Šiaurės pusrutulyje pagal saulės laikrodžius. Ten šešėlis horizontaliame ciferblate juda būtent į tą pusę.",
+   "src": "https://en.wikipedia.org/wiki/Clockwise"
+  },
+  "V6": {
+   "t": "Pasak škotų, pirmasis iš jų po vidurnakčio lemia metų sėkmę",
+   "why": "Pirmas per slenkstį įžengęs žmogus lemia visų metų sėkmę. Anglys reiškia šilumą, druska – sotumą, o ateiti tuščiomis rankomis yra blogas ženklas.",
+   "src": "https://en.wikipedia.org/wiki/First-foot"
+  },
+  "V8": {
+   "t": "Kiritimatis, viena pirmųjų pasaulyje sutinkanti Naujuosius",
+   "why": "Čia galioja laiko juosta UTC+14, tad metai pasikeičia 12 valandų anksčiau nei Lietuvoje. „Kiritimati“ yra vietine kalba užrašytas angliškas žodis „Christmas“.",
+   "src": "https://en.wikipedia.org/wiki/Kiritimati"
+  }
+ }
+}

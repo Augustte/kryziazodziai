@@ -56,8 +56,15 @@ async function home() {
   });
   if (!items.length) { app.replaceChildren(el('p', { className: 'fail' }, 'Kryžiažodžių dar nėra.')); return; }
   const name = x => x.q.theme ?? x.q.title, size = x => x.q.title.split(' ')[0];
-  const card = x => el('a', { className: `card ${tone(x.q)}${x.s.done ? ' solved' : ''}`, href: `#${x.q.id}` },
-    el('div', { className: 'pic' }, thumb(x)), el('strong', {}, name(x)), el('span', {}, [x.q.theme && x.q.title, x.begun && `${x.pr}\u00a0%`].filter(Boolean).join(', ')));
+  const card = x => {
+    const a = el('a', { className: `card ${tone(x.q)}${x.s.done ? ' solved' : ''}`, href: `#${x.q.id}`, title: name(x), 'aria-label': `${name(x)}, ${x.q.title}, ${x.note}` });
+    const no = x.q.title.match(/\d+$/)?.[0] ?? '', icon = ICONS[x.q.icon];
+    // Kaip kryžiažodžio langelis: kampe numeris, viduryje ikonėlė. Be ikonėlės numeris stambus.
+    if (icon) a.innerHTML = `<small>${no}</small><svg viewBox="0 0 48 48" aria-hidden="true">${icon}</svg>`; else a.append(el('b', {}, no));
+    if (x.begun) a.append(el('i', { style: `width:${x.pr}%` }));
+    if (x.s.done) a.append(el('span', { className: 'tick' }, '✓'));
+    return a;
+  };
   // Viršuje – pradėtas, o jei tokio nėra, naujausias neišspręstas.
   const top = items.find(x => x.begun) ?? items.find(x => !x.s.done) ?? items[0], solved = items.filter(x => x.s.done).length;
   // Mini ir Midi rodo visus tokio dydžio, Teminiai – visus su tema, todėl teminis matomas dviejuose skyriuose.
@@ -70,7 +77,7 @@ async function home() {
     out.replaceChildren(...groups.map(([t, f]) => [t, now.filter(f)]).filter(([, l]) => l.length).map(([t, l]) => {
       const row = el('div', { className: `shelf${opened.has(t) ? ' all' : ''}` }, ...l.map(card));
       const more = el('button', { type: 'button', className: 'more', on: { click: () => { opened.has(t) ? opened.delete(t) : opened.add(t); fill(); } } }, opened.has(t) ? 'Suskleisti' : 'Rodyti visus');
-      return el('section', {}, el('div', { className: 'head' }, el('h2', {}, t, el('small', {}, l.length)), more), row);
+      return el('section', { className: { Mini: 'c-mini', Midi: 'c-midi', Teminiai: 'c-theme' }[t] ?? 'c-midi' }, el('div', { className: 'head' }, el('h2', {}, t, el('small', {}, l.length)), more), row);
     }));
     if (!now.length) out.replaceChildren(el('p', {}, filter === 'Išspręsti' ? 'Čia atsiras išspręsti kryžiažodžiai.' : 'Viską išsprendei! Seni kryžiažodžiai yra skiltyje „Išspręsti“.'));
     // Mygtukas reikalingas tik tada, kai eilutė netelpa.
@@ -83,15 +90,22 @@ async function home() {
     el('div', { className: `hero ${tone(top.q)}` }, el('div', { className: 'wrap' }, el('h1', {}, 'Kryžiažodžiai'),
       items.length > 60 ? el('p', { className: 'tally' }, `Išspręsta ${solved} iš ${items.length}`)
         : el('div', { className: 'tally', role: 'img', 'aria-label': `Išspręsta ${solved} iš ${items.length}` }, ...items.map((x, i) => el('i', { className: i < solved ? 'on' : '' }))),
-      el('a', { className: 'big', href: `#${top.q.id}` }, el('div', { className: 'info' }, el('strong', {}, name(top)), el('span', {}, (top.q.theme ? `${top.q.title}, ` : '') + top.q.size), el('span', {}, top.note), el('span', { className: 'cta' }, top.go)), el('div', { className: 'pic' }, thumb(top))))),
+      el('a', { className: 'big', href: `#${top.q.id}` }, el('div', { className: 'info' }, el('strong', {}, name(top)), el('span', {}, [top.q.theme && top.q.title, top.begun ? `${top.pr}\u00a0%` : top.note].filter(Boolean).join(', ')), el('span', { className: 'cta' }, top.go)), el('div', { className: 'pic' }, thumb(top))))),
     el('div', { className: 'wrap body' }, installCard(), nav, out)));
   fill();
 }
 const opened = new Set();
 let filter = load('kz-filter', 'Neišspręsti');
 if (!['Neišspręsti', 'Išspręsti', 'Visi'].includes(filter)) filter = 'Neišspręsti';
-// Mini turi vieną spalvą, Midi kitą, o teminis – savo.
-const tone = p => `c-${p.theme ? p.color : p.title.startsWith('Mini') ? 'mini' : 'midi'}`;
+// Spalvų reikšmės: Mini mėlyna, Midi žalia, teminis raudonas, išspręstas auksinis.
+const tone = p => (p.theme ? 'c-theme' : p.title.startsWith('Mini') ? 'c-mini' : 'c-midi');
+// Teminių ikonėlės susijusios su pavadinimu, bet neišduoda atsakymų.
+const ICONS = {
+  bell: '<path d="M24 7a4 4 0 0 1 4 4c6 2 9 7 9 13v7l4 5v2H7v-2l4-5v-7c0-6 3-11 9-13a4 4 0 0 1 4-4z"/><path d="M19 41h10a5 5 0 0 1-10 0z"/>',
+  wow: '<path d="M7 7h34a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H26l-10 9v-9H7a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4z"/><path class="cut" d="M21 12h6l-1.500 12h-3zM21.500 26h5v5h-5z"/>',
+  tail: '<path class="stroke" d="M8 41h14c11 0 17-7 17-16 0-8-5-13-11-13-5 0-9 3-9 8 0 4 3 6 6 6 2 0 4-1.500 4-4"/>',
+  door: '<path d="M9 5h22v6h-16v26h-6z"/><path d="M19 13l17-6v36l-17-6z"/><path d="M3 39h14v5H3z"/><circle class="cut" cx="24" cy="26" r="2.200"/>',
+};
 // Miniatiūra rodo tikrą tinklelį ir jau įrašytas raides.
 function thumb({ q, s }) {
   const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');

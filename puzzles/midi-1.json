@@ -2,6 +2,7 @@
  "id": "midi-1",
  "title": "Midi Nr. 1",
  "theme": {
+  "icon": "door",
   "title": "Per slenkstį",
   "text": "Vidurnaktis dalija kryžiažodį pusiau. Virš jo horizontaliai guli senieji metai: Kūčios ir eglė. Po juo – naujieji: pradžia ir sausis. Kalendorius, laikrodis, daina ir svečiai pereina iš vienų metų į kitus, o varpas baigiasi tiesiai ties vidurnakčiu. Pačiame kampe laukia sala, kuri naujuosius sutinka viena pirmųjų.",
   "colors": {

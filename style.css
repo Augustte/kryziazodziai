@@ -1,8 +1,17 @@
 @font-face{font-family:Sofia;src:url(fonts/sofia-latin-ext.woff2) format("woff2");font-weight:1 1000;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0}
 @font-face{font-family:Sofia;src:url(fonts/sofia-latin.woff2) format("woff2");font-weight:1 1000;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}
-/* Viena rami spalva visam appsui: --field laukas, --cell pasirinktas žodis, --gold žymeklis. Kitos spalvos tik temoms. Langeliai šviesūs ir tamsiame režime. */
-:root{color-scheme:light dark;--bg:#fff;--ink:#1b2130;--soft:#5b6375;--line:#dde1e9;--key:#eceff4;--gold:#ffd25e;--bad:#c8281f;--shown:#2356d8;--field:#33415f;--cell:#d5e0f5;--acc:#2f4f94;--tint:#e8edf7;--disp:Sofia,"Arial Narrow",system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#14171f;--ink:#eef0f5;--soft:#a7aebd;--line:#363c4a;--key:#282d39;--acc:#a9c0f5;--tint:#28334b}}
+/* Mini, Midi ir kiekviena tema turi savo spalvą: --field laukas, --cell žodžio langeliai, --acc nuorodos, --tint paryškinimas. Langeliai šviesūs ir tamsiame režime. */
+:root{color-scheme:light dark;--bg:#fff;--ink:#14161f;--soft:#5a5f70;--line:#dcdfe8;--key:#eceef4;--gold:#ffcb3d;--bad:#c8281f;--shown:#2356d8;--disp:Sofia,"Arial Narrow",system-ui,sans-serif}
+.c-night{--field:#1d2c80;--cell:#cdd7ff;--acc:#2a3fb0;--tint:#e4e9ff}
+.c-leaf{--field:#0c5a45;--cell:#bfeBd2;--acc:#0b6b51;--tint:#dcf4e6}
+.c-plum{--field:#6c1d57;--cell:#f8cfe6;--acc:#8c2470;--tint:#fbe4f1}
+.c-mini{--field:#2b50c4;--cell:#cfdbff;--acc:#2647b0;--tint:#e5ebff}
+.c-midi{--field:#8b2a6b;--cell:#f8cfe9;--acc:#8b2a6b;--tint:#fbe5f4}
+.c-sea{--field:#075a78;--cell:#bfe6f5;--acc:#07627f;--tint:#dcf1f9}
+.c-brick{--field:#8a3214;--cell:#ffd6c2;--acc:#983816;--tint:#ffe8dd}
+.c-slate{--field:#3a3f4d;--cell:#d9deea;--acc:#474e60;--tint:#e8ebf2}
+@media (prefers-color-scheme:dark){:root{--bg:#111319;--ink:#eff1f7;--soft:#a6abbd;--line:#343948;--key:#262a36}
+.c-mini{--acc:#a9bcff;--tint:#22347a}.c-midi{--acc:#f0a6d8;--tint:#57204a}.c-night{--acc:#aebcff;--tint:#27336e}.c-leaf{--acc:#7fdcb4;--tint:#154b3b}.c-plum{--acc:#f3a5d3;--tint:#54204a}.c-sea{--acc:#8ad7f2;--tint:#12475b}.c-brick{--acc:#ffb394;--tint:#5e2a16}.c-slate{--acc:#c3cbe0;--tint:#383d4b}}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
 body{background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
@@ -13,18 +22,26 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--disp);line-height:1.05}
 [hidden]{display:none!important}
 
 .wrap{max-width:1080px;margin:auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
-.home{padding-top:calc(env(safe-area-inset-top) + 22px);padding-bottom:calc(env(safe-area-inset-bottom) + 40px);display:grid;gap:28px}
-.home h1{font-size:40px;font-weight:800;letter-spacing:-.015em}.home h2{font-size:26px;margin-bottom:12px}
-.home a{color:inherit;text-decoration:none}.home strong{font:700 20px/1.1 var(--disp)}.home a span:not(.cta){color:var(--soft);font-size:15px;line-height:1.3}
-.pic{background:var(--field);border-radius:10px;padding:8%}.pic svg{display:block;width:100%;aspect-ratio:1}
-.pic rect{fill:#fff}.pic rect.has{fill:var(--cell)}.pic text{font:700 8px var(--disp);fill:#14161f}
-.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:22px 14px}.card{display:grid;align-content:start}.card .pic{margin-bottom:8px}
-.resume{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--tint);border-radius:16px;padding:12px}.resume .pic{padding:5px}.resume div:not(.pic){display:grid}.resume strong{font-size:23px}
-.cta{background:var(--gold);color:#14161f;font-weight:650;border-radius:999px;padding:12px 20px}
+.home a{color:inherit;text-decoration:none}.home strong{font:700 19px/1.1 var(--disp)}
+.hero{background:var(--field);color:#fff;padding:calc(env(safe-area-inset-top) + 18px) 0 24px}
+.hero h1{font-size:clamp(44px,14.5vw,84px);font-weight:800;letter-spacing:-.025em;line-height:.95}
+.tally{display:flex;flex-wrap:wrap;gap:4px;margin-top:14px}.tally i{width:14px;height:14px;border-radius:3px;background:#ffffff40}.tally .on{background:var(--gold)}
+.big{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:20px;align-items:center}.big .info{display:grid;gap:2px}.home .big strong{font-size:32px}
+.cta{justify-self:start;margin-top:14px;background:var(--gold);color:#14161f;font-weight:650;font-size:18px;border-radius:999px;padding:11px 28px}
+.pic svg{display:block;width:100%;aspect-ratio:1}.pic rect{fill:#fff}.pic rect.has{fill:var(--cell)}.pic text{font:700 8px var(--disp);fill:#14161f}
+.body{padding-top:18px;padding-bottom:calc(env(safe-area-inset-bottom) + 40px);display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.tabs{display:flex;gap:6px}.tabs button{flex:0 1 auto;background:var(--key);border-radius:999px;padding:8px 14px;min-height:44px;font-size:16px;white-space:nowrap}.tabs small{font-size:14px;margin-left:6px;opacity:.7}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.groups{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}.head{display:flex;justify-content:space-between;align-items:center;min-height:44px}.head h2{font-size:28px}.head small{color:var(--soft);font-weight:500;font-size:20px;margin-left:8px}.more{color:var(--acc);padding:10px 0 10px 12px}
+/* Eilutė slenka į šoną iki ekrano krašto, išskleista virsta tinkleliu. */
+.shelf{--pad:max(20px,env(safe-area-inset-left));display:grid;grid-auto-flow:column;grid-auto-columns:128px;justify-content:start;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:var(--pad);margin:0 calc(-1*var(--pad));padding:4px var(--pad);scrollbar-width:none}
+.shelf::-webkit-scrollbar{display:none}.shelf.all{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));justify-content:stretch;gap:20px 14px}
+.card{display:grid;align-content:start;scroll-snap-align:start;gap:2px}.card .pic{position:relative;background:var(--field);border-radius:14px;padding:9%;margin-bottom:6px}.card span{color:var(--soft);font-size:15px;line-height:1.3}
+/* Išspręstas virsta auksiniu. */
+.solved .pic{background:var(--gold)}.solved .pic rect.has{fill:#fff}
 .install{padding:20px;border-radius:16px;background:var(--key)}.install h2{font-size:25px;margin-bottom:8px}.install ol{margin:0;padding-left:22px;display:grid;gap:6px}
 .primary{background:var(--gold);color:#14161f;font-weight:650;border-radius:999px;padding:12px 24px;min-height:48px}
 .fail{padding:60px 20px;text-align:center}
-@media (min-width:700px){.home{padding-top:calc(env(safe-area-inset-top) + 36px);gap:38px}.home h1{font-size:52px}.shelf{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:28px 22px}}
+@media (min-width:700px){.hero{padding-bottom:36px}.big{grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:40px}.home .big strong{font-size:48px}.shelf{grid-auto-columns:150px}.shelf.all{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}}
 
 .solving{overflow:hidden;user-select:none;-webkit-user-select:none}
 .solving #app{height:100dvh;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}
@@ -41,9 +58,9 @@ header div{display:flex;justify-content:flex-end}
 .cell.word{background:var(--cell)}.cell.cur{background:var(--gold)}.cell.cur small{color:inherit}
 .cell.ok b{color:#0a7440}.done .cell.ok b{color:inherit}.cell.shown b{color:var(--shown)}.cell.cur.shown b{color:inherit}
 .cell.bad::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(to top right,transparent calc(50% - 1.5px),var(--bad) calc(50% - 1.5px),var(--bad) calc(50% + 1.5px),transparent calc(50% + 1.5px))}
-.t-o{background:#b9c8f2;fill:#b9c8f2!important}.cell.t-o:not(.cur){background:#b9c8f2}
-.t-m{fill:#fbe3a0!important}.cell.t-m:not(.cur){background:#fbe3a0}
-.t-n{fill:#f7dfcd!important}.cell.t-n:not(.cur){background:#f7dfcd}
+.t-o{background:#a5b6f7;fill:#a5b6f7!important}.cell.t-o:not(.cur){background:#a5b6f7}
+.t-m{fill:#ffcb3d!important}.cell.t-m:not(.cur){background:#ffcb3d}
+.t-n{fill:#ffdcc6!important}.cell.t-n:not(.cur){background:#ffdcc6}
 .done .cell[class*=t-]{transition:background .8s}.cell[class*=t-] small,.cell[class*=t-].shown b{color:inherit}
 .cluebar{width:100%;display:grid;grid-template-columns:48px 1fr 48px;background:var(--tint);color:var(--ink);min-height:80px}
 .cluebar>button{font-size:28px}.cluebar .cluetext{font-size:19px;line-height:1.25;text-align:left;padding:7px 0}
@@ -86,8 +103,9 @@ input,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid 
 @media (min-width:760px){.done .fact{display:none}.done .inwhy{display:block;margin-top:4px;font-size:15px;color:var(--soft)}.done .lists .full{color:var(--ink)}.done .lists{width:44%;max-width:520px}}
 /* Išsprendus spalva priklauso temai, todėl pasirinktas žodis žymimas rėmeliu. */
 .done .cell.word:not([class*=t-]),.done .cell.cur:not([class*=t-]){background:#fff}
-.done .cell.t-o{background:#b9c8f2}.done .cell.t-m{background:#fbe3a0}.done .cell.t-n{background:#f7dfcd}
-.done .cell.word{outline:3px solid var(--gold);outline-offset:-1px;z-index:1}
+.done .cell.t-o{background:#a5b6f7}.done .cell.t-m{background:#ffcb3d}.done .cell.t-n{background:#ffdcc6}
+.done .cell.word{outline:3px solid #ff8a3d;outline-offset:-1px;z-index:1}
 /* Temos langeliai, nuspalvinti iš anksto kaip užuomina. */
-.t-p{fill:#f6d0da!important}.cell.t-p:not(.cur),.done .cell.t-p{background:#f6d0da}.cell.word.t-p:not(.cur){background:#eab0c1}.done .cell.word.t-p{background:#f6d0da}
+.t-p{fill:#ffbcd2!important}.cell.t-p:not(.cur),.done .cell.t-p{background:#ffbcd2}.cell.word.t-p:not(.cur){background:#f58db0}.done .cell.word.t-p{background:#ffbcd2}
 @media (max-height:700px){.cluebar .cluetext{font-size:17px}}
+.solved .pic .t-m{fill:#fff1bd!important}

@@ -52,22 +52,46 @@ async function home() {
     const cells = p.grid.flatMap(r => [...r].map(ch => (ch === '.' ? null : ch)));
     const q = { ...p, cells, w: [...p.grid[0]].length, h: p.grid.length, tint: p.tint ?? {} };
     const s = { ...blank(), ...load(stateKey(q), {}) }, pr = progress(q, s.v);
-    return { q, s, pr, begun: pr > 0 && !s.done, note: s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr}\u00a0%` : 'Naujas' };
+    return { q, s, pr, begun: pr > 0 && !s.done, note: s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr}\u00a0%` : 'Dar nepradėtas', go: s.done ? 'Peržiūrėti' : pr ? 'Tęsti' : 'Spręsti' };
   });
   if (!items.length) { app.replaceChildren(el('p', { className: 'fail' }, 'Kryžiažodžių dar nėra.')); return; }
   const name = x => x.q.theme ?? x.q.title, size = x => x.q.title.split(' ')[0];
-  const card = x => el('a', { className: `card${x.s.done ? ' solved' : ''}`, href: `#${x.q.id}` },
-    el('div', { className: 'pic' }, thumb(x)), el('strong', {}, name(x)), x.q.theme && el('span', {}, x.q.title), el('span', { className: 'note' }, x.note));
+  const card = x => el('a', { className: `card ${tone(x.q)}${x.s.done ? ' solved' : ''}`, href: `#${x.q.id}` },
+    el('div', { className: 'pic' }, thumb(x)), el('strong', {}, name(x)), el('span', {}, [x.q.theme && x.q.title, x.begun && `${x.pr}\u00a0%`].filter(Boolean).join(', ')));
+  // Viršuje – pradėtas, o jei tokio nėra, naujausias neišspręstas.
+  const top = items.find(x => x.begun) ?? items.find(x => !x.s.done) ?? items[0], solved = items.filter(x => x.s.done).length;
   // Mini ir Midi rodo visus tokio dydžio, Teminiai – visus su tema, todėl teminis matomas dviejuose skyriuose.
   const groups = [...['Mini', 'Midi', 'Maxi'].map(t => [t, x => size(x) === t]), ['Teminiai', x => !!x.q.theme]];
-  // Pradėtas kryžiažodis lieka po ranka viršuje.
-  const now = items.find(x => x.begun);
-  paint();
-  app.replaceChildren(el('div', { className: 'wrap home' }, el('h1', {}, 'Kryžiažodžiai'),
-    now && el('a', { className: 'resume', href: `#${now.q.id}` }, el('div', { className: 'pic' }, thumb(now)), el('div', {}, el('strong', {}, name(now)), el('span', {}, now.note)), el('span', { className: 'cta' }, 'Tęsti')),
-    installCard(),
-    ...groups.map(([t, f]) => [t, items.filter(f)]).filter(([, l]) => l.length).map(([t, l]) => el('section', {}, el('h2', {}, t), el('div', { className: 'shelf' }, ...l.map(card))))));
+  const kinds = { Neišspręsti: x => !x.s.done, Išspręsti: x => x.s.done, Visi: () => true };
+  const nav = el('div', { className: 'tabs', role: 'group', 'aria-label': 'Rodyti' }), out = el('div', { className: 'groups' });
+  const fill = () => {
+    const now = items.filter(kinds[filter]);
+    for (const b of nav.children) b.setAttribute('aria-pressed', b.dataset.k === filter);
+    out.replaceChildren(...groups.map(([t, f]) => [t, now.filter(f)]).filter(([, l]) => l.length).map(([t, l]) => {
+      const row = el('div', { className: `shelf${opened.has(t) ? ' all' : ''}` }, ...l.map(card));
+      const more = el('button', { type: 'button', className: 'more', on: { click: () => { opened.has(t) ? opened.delete(t) : opened.add(t); fill(); } } }, opened.has(t) ? 'Suskleisti' : 'Rodyti visus');
+      return el('section', {}, el('div', { className: 'head' }, el('h2', {}, t, el('small', {}, l.length)), more), row);
+    }));
+    if (!now.length) out.replaceChildren(el('p', {}, filter === 'Išspręsti' ? 'Čia atsiras išspręsti kryžiažodžiai.' : 'Viską išsprendei! Seni kryžiažodžiai yra skiltyje „Išspręsti“.'));
+    // Mygtukas reikalingas tik tada, kai eilutė netelpa.
+    for (const r of out.querySelectorAll('.shelf:not(.all)')) r.parentNode.querySelector('.more').hidden = r.scrollWidth <= r.clientWidth + 1;
+  };
+  nav.append(...Object.keys(kinds).map(k => el('button', { type: 'button', on: { click: () => { filter = k; save('kz-filter', k); fill(); } } }, k, el('small', {}, items.filter(kinds[k]).length))));
+  for (const b of nav.children) b.dataset.k = b.firstChild.textContent;
+  paint(tone(top.q), true);
+  app.replaceChildren(el('div', { className: 'home' },
+    el('div', { className: `hero ${tone(top.q)}` }, el('div', { className: 'wrap' }, el('h1', {}, 'Kryžiažodžiai'),
+      items.length > 60 ? el('p', { className: 'tally' }, `Išspręsta ${solved} iš ${items.length}`)
+        : el('div', { className: 'tally', role: 'img', 'aria-label': `Išspręsta ${solved} iš ${items.length}` }, ...items.map((x, i) => el('i', { className: i < solved ? 'on' : '' }))),
+      el('a', { className: 'big', href: `#${top.q.id}` }, el('div', { className: 'info' }, el('strong', {}, name(top)), el('span', {}, (top.q.theme ? `${top.q.title}, ` : '') + top.q.size), el('span', {}, top.note), el('span', { className: 'cta' }, top.go)), el('div', { className: 'pic' }, thumb(top))))),
+    el('div', { className: 'wrap body' }, installCard(), nav, out)));
+  fill();
 }
+const opened = new Set();
+let filter = load('kz-filter', 'Neišspręsti');
+if (!['Neišspręsti', 'Išspręsti', 'Visi'].includes(filter)) filter = 'Neišspręsti';
+// Mini turi vieną spalvą, Midi kitą, o teminis – savo.
+const tone = p => `c-${p.theme ? p.color : p.title.startsWith('Mini') ? 'mini' : 'midi'}`;
 // Miniatiūra rodo tikrą tinklelį ir jau įrašytas raides.
 function thumb({ q, s }) {
   const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
@@ -81,11 +105,11 @@ function thumb({ q, s }) {
   });
   return svg;
 }
-// Statuso juosta: pradžioje puslapio spalvos, sprendžiant – tinklelio lauko.
-const paint = solving => {
-  document.body.className = solving ? 'solving' : '';
-  const page = matchMedia('(prefers-color-scheme:dark)').matches ? '#14171f' : '#ffffff';
-  document.querySelectorAll('meta[name=theme-color]').forEach(m => (m.content = solving ? '#33415f' : page));
+// Statuso juostos spalva sutampa su viršutiniu lauku.
+const paint = (cls, isHome) => {
+  document.body.className = `${isHome ? '' : 'solving '}${cls}`;
+  const field = getComputedStyle(document.body).getPropertyValue('--field').trim();
+  document.querySelectorAll('meta[name=theme-color]').forEach(m => (m.content = field));
 };
 
 /* ---------- Sprendimas ---------- */
@@ -95,7 +119,7 @@ async function open(id) {
   st = { ...blank(), ...load(stateKey(z), {}) };
   const first = z.words[0];
   dir = first.dir; cur = first.cells.find(i => !st.v[i]) ?? first.cells[0];
-  paint(true);
+  paint(tone(z));
   ui.cells = {};
   const grid = el('div', { className: 'grid', role: 'group', 'aria-label': 'Tinklelis' });
   grid.style.setProperty('--w', z.w); grid.style.setProperty('--h', z.h);

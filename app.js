@@ -56,28 +56,21 @@ async function home() {
   });
   if (!items.length) { app.replaceChildren(el('p', { className: 'fail' }, 'Kryžiažodžių dar nėra.')); return; }
   const name = x => x.q.theme ?? x.q.title, size = x => x.q.title.split(' ')[0];
-  const card = x => {
-    const a = el('a', { className: `card ${tone(x.q)}${x.s.done ? ' solved' : ''}`, href: `#${x.q.id}`, title: name(x), 'aria-label': `${name(x)}, ${x.q.title}, ${x.note}` });
-    const no = x.q.title.match(/\d+$/)?.[0] ?? '', icon = ICONS[x.q.icon];
-    // Kaip kryžiažodžio langelis: kampe numeris, viduryje ikonėlė. Be ikonėlės numeris stambus.
-    if (icon) a.innerHTML = `<small>${no}</small><svg viewBox="0 0 48 48" aria-hidden="true">${icon}</svg>`; else a.append(el('b', {}, no));
-    if (x.begun) a.append(el('i', { style: `width:${x.pr}%` }));
-    if (x.s.done) a.append(el('span', { className: 'tick' }, '✓'));
-    return a;
-  };
+  const card = x => el('a', { className: `card ${tone(x.q)}${x.s.done ? ' solved' : ''}`, href: `#${x.q.id}`, 'aria-label': `${name(x)}, ${x.q.title}, ${x.note}` },
+    el('div', { className: 'pic' }, thumb(x)), el('strong', {}, name(x)), x.q.theme && el('span', {}, size(x)), x.s.done && el('i', { className: 'tick' }, '✓'));
   // Viršuje – pradėtas, o jei tokio nėra, naujausias neišspręstas.
   const top = items.find(x => x.begun) ?? items.find(x => !x.s.done) ?? items[0], solved = items.filter(x => x.s.done).length;
-  // Mini ir Midi rodo visus tokio dydžio, Teminiai – visus su tema, todėl teminis matomas dviejuose skyriuose.
-  const groups = [...['Mini', 'Midi', 'Maxi'].map(t => [t, x => size(x) === t]), ['Teminiai', x => !!x.q.theme]];
+  // Kiekvienas kryžiažodis tik viename skyriuje: su tema – prie teminių, kiti – pagal dydį.
+  const groups = [...['Mini', 'Midi', 'Maxi'].map(t => [t, `c-${t.toLowerCase()}`, x => !x.q.theme && size(x) === t]), ['Teminiai', 'c-theme', x => !!x.q.theme]];
   const kinds = { Neišspręsti: x => !x.s.done, Išspręsti: x => x.s.done, Visi: () => true };
   const nav = el('div', { className: 'tabs', role: 'group', 'aria-label': 'Rodyti' }), out = el('div', { className: 'groups' });
   const fill = () => {
     const now = items.filter(kinds[filter]);
     for (const b of nav.children) b.setAttribute('aria-pressed', b.dataset.k === filter);
-    out.replaceChildren(...groups.map(([t, f]) => [t, now.filter(f)]).filter(([, l]) => l.length).map(([t, l]) => {
+    out.replaceChildren(...groups.map(([t, c, f]) => [t, c, now.filter(f)]).filter(([, , l]) => l.length).map(([t, c, l]) => {
       const row = el('div', { className: `shelf${opened.has(t) ? ' all' : ''}` }, ...l.map(card));
       const more = el('button', { type: 'button', className: 'more', on: { click: () => { opened.has(t) ? opened.delete(t) : opened.add(t); fill(); } } }, opened.has(t) ? 'Suskleisti' : 'Rodyti visus');
-      return el('section', { className: { Mini: 'c-mini', Midi: 'c-midi', Teminiai: 'c-theme' }[t] ?? 'c-midi' }, el('div', { className: 'head' }, el('h2', {}, t, el('small', {}, l.length)), more), row);
+      return el('section', { className: c }, el('div', { className: 'head' }, el('h2', {}, t, el('small', {}, l.length)), more), row);
     }));
     if (!now.length) out.replaceChildren(el('p', {}, filter === 'Išspręsti' ? 'Čia atsiras išspręsti kryžiažodžiai.' : 'Viską išsprendei! Seni kryžiažodžiai yra skiltyje „Išspręsti“.'));
     // Mygtukas reikalingas tik tada, kai eilutė netelpa.
@@ -91,21 +84,30 @@ async function home() {
       items.length > 60 ? el('p', { className: 'tally' }, `Išspręsta ${solved} iš ${items.length}`)
         : el('div', { className: 'tally', role: 'img', 'aria-label': `Išspręsta ${solved} iš ${items.length}` }, ...items.map((x, i) => el('i', { className: i < solved ? 'on' : '' }))),
       el('a', { className: 'big', href: `#${top.q.id}` }, el('div', { className: 'info' }, el('strong', {}, name(top)), el('span', {}, [top.q.theme && top.q.title, top.begun ? `${top.pr}\u00a0%` : top.note].filter(Boolean).join(', ')), el('span', { className: 'cta' }, top.go)), el('div', { className: 'pic' }, thumb(top))))),
-    el('div', { className: 'wrap body' }, installCard(), nav, out)));
+    el('div', { className: 'wrap body' }, installCard(), nav, out, el('button', { type: 'button', className: 'move', on: { click: transfer } }, 'Perkelti eigą į kitą įrenginį'))));
   fill();
 }
 const opened = new Set();
 let filter = load('kz-filter', 'Neišspręsti');
 if (!['Neišspręsti', 'Išspręsti', 'Visi'].includes(filter)) filter = 'Neišspręsti';
-// Spalvų reikšmės: Mini mėlyna, Midi žalia, teminis raudonas, išspręstas auksinis.
-const tone = p => (p.theme ? 'c-theme' : p.title.startsWith('Mini') ? 'c-mini' : 'c-midi');
-// Teminių ikonėlės susijusios su pavadinimu, bet neišduoda atsakymų.
-const ICONS = {
-  bell: '<path d="M24 7a4 4 0 0 1 4 4c6 2 9 7 9 13v7l4 5v2H7v-2l4-5v-7c0-6 3-11 9-13a4 4 0 0 1 4-4z"/><path d="M19 41h10a5 5 0 0 1-10 0z"/>',
-  wow: '<path d="M7 7h34a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H26l-10 9v-9H7a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4z"/><path class="cut" d="M21 12h6l-1.500 12h-3zM21.500 26h5v5h-5z"/>',
-  tail: '<path class="stroke" d="M8 41h14c11 0 17-7 17-16 0-8-5-13-11-13-5 0-9 3-9 8 0 4 3 6 6 6 2 0 4-1.500 4-4"/>',
-  door: '<path d="M9 5h22v6h-16v26h-6z"/><path d="M19 13l17-6v36l-17-6z"/><path d="M3 39h14v5H3z"/><circle class="cut" cx="24" cy="26" r="2.200"/>',
-};
+// Mini, Midi ir Maxi – giminingos spalvos nuo žydros iki žalios, teminiai violetiniai su temos fonu.
+const tone = p => { const art = p.art ?? p.theme?.art; return p.theme ? `c-theme${art ? ` art-${art}` : ''}` : `c-${p.title.split(' ')[0].toLowerCase()}`; };
+
+// iPhone įrašyto appso ikona pati neatsinaujina, o naujai įrašytas pradeda tuščias, todėl eigą galima persikelti tekstu.
+function transfer() {
+  const area = el('textarea', { rows: 4, placeholder: 'Įklijuok eigą čia', 'aria-label': 'Eiga' });
+  const mine = () => JSON.stringify(Object.fromEntries(Object.keys(localStorage).filter(k => /^kz(-fb)?:/.test(k)).map(k => [k, load(k, null)])));
+  const filled = s => (s?.done ? 1e6 : 0) + Object.keys(s?.v ?? s ?? {}).length;
+  show('Perkelti eigą', el('p', {}, 'Sename appse nukopijuok, naujame įklijuok. Raidės, kurių naujame daugiau, lieka.'),
+    el('button', { type: 'button', className: 'primary', on: { click: async () => { try { await navigator.clipboard.writeText(mine()); toast('Eiga nukopijuota'); } catch { area.value = mine(); area.select(); } } } }, 'Kopijuoti eigą'),
+    area, el('button', { type: 'button', className: 'second', on: { click: () => {
+      let data; try { data = JSON.parse(area.value); } catch { /* žemiau */ }
+      const list = data && typeof data === 'object' ? Object.entries(data).filter(([k, v]) => /^kz(-fb)?:/.test(k) && v && typeof v === 'object') : [];
+      if (!list.length) return toast('Tai ne nukopijuota eiga');
+      for (const [k, v] of list) if (filled(v) > filled(load(k, null))) save(k, v);
+      dlg.close(); home(); toast('Eiga perkelta');
+    } } }, 'Įkelti įklijuotą eigą'));
+}
 // Miniatiūra rodo tikrą tinklelį ir jau įrašytas raides.
 function thumb({ q, s }) {
   const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');

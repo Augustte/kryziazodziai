@@ -1,7 +1,7 @@
 // Su internetu imama naujausia versija, be interneto – išsaugota.
 // Sąrašo formatas: 2. Pakeitus šį failą, viskas išsaugoma iš naujo.
 const CACHE = 'kryziazodziai';
-const CORE = ['./', 'style.css', 'app.js', 'engine.js', 'manifest.webmanifest', 'fonts/sofia-latin.woff2', 'fonts/sofia-latin-ext.woff2', 'puzzles/index.json', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
+const CORE = ['./', 'style.css', 'app.js', 'engine.js', 'manifest.webmanifest', 'fonts/sofia-latin.woff2', 'fonts/sofia-latin-ext.woff2', 'puzzles/index.json', 'icons/veidukas-192.png', 'icons/veidukas-apple.png'];
 const fresh = u => fetch(new Request(u, { cache: 'no-cache' }));
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(CACHE);

@@ -55,7 +55,7 @@
    "56": "p",
    "58": "o"
   },
-  "icon": "bell",
+  "art": "bell",
   "show": true
  },
  {
@@ -90,7 +90,7 @@
   ],
   "theme": "Negali būti!",
   "tint": {},
-  "icon": "wow"
+  "art": "wow"
  },
  {
   "id": "midi-2",
@@ -125,7 +125,7 @@
    "54": "p",
    "55": "p"
   },
-  "icon": "tail",
+  "art": "tail",
   "show": true
  },
  {
@@ -172,7 +172,7 @@
    "116": "n",
    "117": "n"
   },
-  "icon": "door"
+  "art": "door"
  },
  {
   "id": "mini-2",

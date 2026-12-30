@@ -1,12 +1,17 @@
 @font-face{font-family:Sofia;src:url(fonts/sofia-latin-ext.woff2) format("woff2");font-weight:1 1000;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0}
 @font-face{font-family:Sofia;src:url(fonts/sofia-latin.woff2) format("woff2");font-weight:1 1000;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}
-/* Spalvų reikšmės: Mini mėlyna, Midi žalia, teminis raudonas, auksinė – išspręsta. --field laukas, --cell žodžio langeliai, --acc nuorodos, --tint paryškinimas. Langeliai šviesūs ir tamsiame režime. */
-:root{color-scheme:light dark;--bg:#fff;--ink:#14161f;--soft:#5a5f70;--line:#dcdfe8;--key:#eceef4;--gold:#ffc72e;--bad:#c8281f;--shown:#2356d8;--disp:Sofia,"Arial Narrow",system-ui,sans-serif}
-.c-mini{--field:#2c5bf0;--cell:#cfdcff;--acc:#2149cc;--tint:#e4ebff}
-.c-midi{--field:#008a57;--cell:#b5f2d3;--acc:#00774b;--tint:#d8f8e8}
-.c-theme{--field:#e5344a;--cell:#ffe9b0;--acc:#c71f37;--tint:#ffe6e4}
+/* Mini žydra, Midi turkio, Maxi žalia, teminiai violetiniai su temos raštu (--art). Tekstas ant lauko visada tamsus. --field laukas, --cell žodžio langeliai, --acc nuorodos, --tint paryškinimas. Langeliai šviesūs ir tamsiame režime. */
+:root{color-scheme:light dark;--bg:#fff;--ink:#14161f;--soft:#5a5f70;--line:#dcdfe8;--key:#eceef4;--gold:#ffcf33;--on:#14161f;--bad:#c8281f;--shown:#2356d8;--disp:Sofia,"Arial Narrow",system-ui,sans-serif}
+.c-mini{--art:none;--field:#8dbbff;--cell:#d3e4ff;--acc:#1f5fc9;--tint:#e4eeff}
+.c-midi{--art:none;--field:#4fcac4;--cell:#c4f2ef;--acc:#08756f;--tint:#daf6f4}
+.c-maxi{--art:none;--field:#62c98b;--cell:#cbf0d8;--acc:#1b7541;--tint:#def6e6}
+.c-theme{--art:none;--field:#b59cf5;--cell:#ffedb5;--acc:#6540cf;--tint:#efe9ff}
+.art-bell{--field:#b59cf5;--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'><g fill='%235b35b8' fill-opacity='.24'><path d='M16 5a2 2 0 0 1 2 2c4 1 6 4 6 8v5l3 4v1H5v-1l3-4v-5c0-4 2-7 6-8a2 2 0 0 1 2-2zM13 27h6a3 3 0 0 1-6 0z'/><g transform='translate(32 32) rotate(18 16 16)'><path d='M16 5a2 2 0 0 1 2 2c4 1 6 4 6 8v5l3 4v1H5v-1l3-4v-5c0-4 2-7 6-8a2 2 0 0 1 2-2zM13 27h6a3 3 0 0 1-6 0z'/></g></g></svg>")}
+.art-wow{--field:#dd9df0;--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'><g fill='%23a02d9c' fill-opacity='.24'><path d='M11 4h9l-2 15h-5zM13 22h5v5h-5z'/><g transform='translate(31 31) rotate(14 16 16)'><path d='M11 4h9l-2 15h-5zM13 22h5v5h-5z'/></g></g></svg>")}
+.art-tail{--field:#a3a8fa;--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'><g fill='none' stroke='%233a49c4' stroke-opacity='.24' stroke-linecap='round' stroke-width='4'><path d='M4 26h9c8 0 12-5 12-11 0-5-3-9-8-9-3 0-6 2-6 5 0 3 2 4 4 4'/><path transform='translate(32 32)' d='M4 26h9c8 0 12-5 12-11 0-5-3-9-8-9-3 0-6 2-6 5 0 3 2 4 4 4'/></g></svg>")}
+.art-door{--field:#8f7ce8;--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='76' height='76' viewBox='0 0 64 64'><path d='M22 6a11 11 0 1 0 6 18A9 9 0 0 1 22 6z' fill='%23ffe08a' fill-opacity='.6'/><path d='M46 38l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM50 10l1.500 4 4 1.500-4 1.500-1.500 4-1.500-4-4-1.500 4-1.500zM12 44l1.500 4 4 1.500-4 1.500-1.500 4-1.500-4-4-1.500 4-1.500z' fill='%23fff' fill-opacity='.6'/></svg>")}
 @media (prefers-color-scheme:dark){:root{--bg:#111319;--ink:#eff1f7;--soft:#a6abbd;--line:#343948;--key:#262a36}
-.c-mini{--acc:#a9bdff;--tint:#20347f}.c-midi{--acc:#74e0b0;--tint:#0c4a34}.c-theme{--acc:#ff9ba6;--tint:#5f1c28}}
+.c-mini{--acc:#a9caff;--tint:#1f3a66}.c-midi{--acc:#7fe0da;--tint:#0f4644}.c-maxi{--acc:#8fe0ae;--tint:#17472b}.c-theme{--acc:#c9b6ff;--tint:#3b2b70}}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
 body{background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
@@ -18,37 +23,38 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--disp);line-height:1.05}
 
 .wrap{max-width:1080px;margin:auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
 .home a{color:inherit;text-decoration:none}.home strong{font:700 19px/1.1 var(--disp)}
-.hero{background:var(--field);color:#fff;padding:calc(env(safe-area-inset-top) + 18px) 0 24px}
+.hero{background:var(--art,none) var(--field);color:var(--on);padding:calc(env(safe-area-inset-top) + 18px) 0 24px}
 .hero h1{font-size:clamp(44px,14.5vw,84px);font-weight:800;letter-spacing:-.025em;line-height:.95}
-.tally{display:flex;flex-wrap:wrap;gap:4px;margin-top:14px}.tally i{width:14px;height:14px;border-radius:3px;background:#ffffff40}.tally .on{background:var(--gold)}
+.tally{display:flex;flex-wrap:wrap;gap:4px;margin-top:14px}.tally i{width:14px;height:14px;border-radius:3px;background:#ffffff80}.tally .on{background:var(--on)}
 .big{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:20px;align-items:center}.big .info{display:grid;gap:2px}.home .big strong{font-size:32px}
-.cta{justify-self:start;margin-top:14px;background:var(--gold);color:#14161f;font-weight:650;font-size:18px;border-radius:999px;padding:11px 28px}
+.cta{justify-self:start;margin-top:14px;background:var(--on);color:#fff;font-weight:650;font-size:18px;border-radius:999px;padding:11px 28px}
 .pic svg{display:block;width:100%;aspect-ratio:1}.pic rect{fill:#fff}.pic rect.has{fill:var(--cell)}.pic text{font:700 8px var(--disp);fill:#14161f}
 .body{padding-top:18px;padding-bottom:calc(env(safe-area-inset-bottom) + 40px);display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
 .tabs{display:flex;flex-wrap:wrap;gap:6px}.tabs button{flex:0 1 auto;background:var(--key);border-radius:999px;padding:8px 14px;min-height:44px;font-size:16px;white-space:nowrap}.tabs small{font-size:14px;margin-left:6px;opacity:.7}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .groups{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}.head{display:flex;justify-content:space-between;align-items:center;min-height:44px}.head h2{font-size:28px;display:flex;align-items:center}.head h2::before{content:"";width:18px;height:18px;border-radius:5px;background:var(--field);margin-right:10px}.head small{color:var(--soft);font-weight:500;font-size:20px;margin-left:8px}.more{color:var(--acc);padding:10px 0 10px 12px}
-.tabs button:nth-child(2)::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--gold);margin-right:7px}
 /* Eilutė slenka į šoną iki ekrano krašto, išskleista virsta tinkleliu. */
-.shelf{--pad:max(20px,env(safe-area-inset-left));display:grid;grid-auto-flow:column;grid-auto-columns:86px;justify-content:start;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:var(--pad);margin:0 calc(-1*var(--pad));padding:4px var(--pad);scrollbar-width:none}
-.shelf::-webkit-scrollbar{display:none}.shelf.all{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));justify-content:stretch;gap:12px}
-.home .card{position:relative;display:grid;place-items:center;aspect-ratio:1;border-radius:18px;background:var(--field);color:#fff;overflow:hidden;scroll-snap-align:start}
-.card b{font:800 48px/1 var(--disp);padding-top:4px}.card small{position:absolute;top:7px;left:10px;font:700 16px/1 var(--disp)}.card svg{width:54%;fill:currentColor;margin-top:6px}
-.card .stroke{fill:none;stroke:currentColor;stroke-width:6;stroke-linecap:round}.card .cut{fill:var(--field)}
-.card i{position:absolute;left:0;bottom:0;height:7px;background:var(--gold)}
-.home .solved{background:var(--gold);color:#14161f}.solved .cut{fill:var(--gold)}.tick{position:absolute;top:5px;right:9px;font-size:16px;font-weight:800;line-height:1.2}
+.shelf{--pad:max(20px,env(safe-area-inset-left));display:grid;grid-auto-flow:column;grid-auto-columns:118px;justify-content:start;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:var(--pad);margin:0 calc(-1*var(--pad));padding:10px var(--pad) 6px;scrollbar-width:none}
+.shelf::-webkit-scrollbar{display:none}.shelf.all{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));justify-content:stretch;gap:16px}
+.home .card{position:relative;display:grid;align-content:start;padding:10px 10px 11px;border-radius:16px;background:var(--art,none) var(--field);color:var(--on);scroll-snap-align:start}
+.home .card strong{font-size:19px;margin-top:9px}.card span{font-size:14px;line-height:1.3}
+/* Didesnis kryžiažodis – didesnė kortelė. */
+.c-midi>.shelf,.c-theme>.shelf{grid-auto-columns:146px}.c-maxi>.shelf{grid-auto-columns:184px}.c-midi>.all,.c-theme>.all{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}.c-maxi>.all{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.c-theme>.shelf .card{padding:18px 18px 12px}.c-theme>.shelf .card strong,.c-theme>.shelf .card span{margin-left:-6px;margin-right:-6px}
+.solved{box-shadow:0 0 0 4px var(--gold)}.tick{position:absolute;top:-7px;right:-7px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#14161f;font:800 16px/28px system-ui,sans-serif;text-align:center}
+.move{justify-self:start;color:var(--soft);text-decoration:underline;padding:12px 0}dialog textarea{margin-top:16px}
 .install{padding:20px;border-radius:16px;background:var(--key)}.install h2{font-size:25px;margin-bottom:8px}.install ol{margin:0;padding-left:22px;display:grid;gap:6px}
 .primary{background:var(--gold);color:#14161f;font-weight:650;border-radius:999px;padding:12px 24px;min-height:48px}
 .fail{padding:60px 20px;text-align:center}
-@media (min-width:700px){.hero{padding-bottom:36px}.big{grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:40px}.home .big strong{font-size:48px}.shelf{grid-auto-columns:104px}.shelf.all{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}}
+@media (min-width:700px){.hero{padding-bottom:36px}.big{grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:40px}.home .big strong{font-size:48px}.shelf{grid-auto-columns:136px}.c-midi>.shelf,.c-theme>.shelf{grid-auto-columns:168px}.c-maxi>.shelf{grid-auto-columns:210px}.shelf.all{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}}
 
 .solving{overflow:hidden;user-select:none;-webkit-user-select:none}
 .solving #app{height:100dvh;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}
-header{background:var(--field);color:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:4px;padding:env(safe-area-inset-top) max(8px,env(safe-area-inset-right)) 0 max(8px,env(safe-area-inset-left));min-height:calc(50px + env(safe-area-inset-top))}
+header{background:var(--field);color:var(--on);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:4px;padding:env(safe-area-inset-top) max(8px,env(safe-area-inset-right)) 0 max(8px,env(safe-area-inset-left));min-height:calc(50px + env(safe-area-inset-top))}
 header h1{font-size:20px;font-weight:700;white-space:nowrap;text-align:center}header h1 small{display:block;font-weight:500;font-size:15px}
-header a,header button{color:#fff;text-decoration:none;font-size:15px;padding:12px 5px;white-space:nowrap}
+header a,header button{color:var(--on);text-decoration:none;font-size:15px;padding:12px 5px;white-space:nowrap}
 header div{display:flex;justify-content:flex-end}
 .play-area{flex:1;min-height:0;display:flex}
-.board{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:var(--field);container-type:size}
+.board{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:var(--art,none) var(--field);container-type:size}
 .grid{--g:2px;--s:min(calc((100cqw - 12px)/var(--w) - var(--g)),calc((100cqh - 104px)/var(--h) - var(--g)),74px);display:grid;grid-template-columns:repeat(var(--w),var(--s));grid-auto-rows:var(--s);gap:var(--g);margin:auto}
 .cell{position:relative;padding:0;background:#fff;color:#14161f;display:grid;place-items:center;border-radius:calc(var(--s)*.1)}
 .cell small{position:absolute;top:calc(var(--s)*.05);left:calc(var(--s)*.09);font:600 max(10px,calc(var(--s)*.27))/1 var(--disp);color:#555b70}
@@ -56,7 +62,7 @@ header div{display:flex;justify-content:flex-end}
 .cell.word{background:var(--cell)}.cell.cur{background:var(--gold)}.cell.cur small{color:inherit}
 .cell.ok b{color:#0a7440}.done .cell.ok b{color:inherit}.cell.shown b{color:var(--shown)}.cell.cur.shown b{color:inherit}
 .cell.bad::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(to top right,transparent calc(50% - 1.5px),var(--bad) calc(50% - 1.5px),var(--bad) calc(50% + 1.5px),transparent calc(50% + 1.5px))}
-.t-o{background:#a5b6f7;fill:#a5b6f7!important}.cell.t-o:not(.cur){background:#a5b6f7}
+.t-o{background:#a6dcfb;fill:#a6dcfb!important}.cell.t-o:not(.cur){background:#a6dcfb}
 .t-m{fill:#ffcb3d!important}.cell.t-m:not(.cur){background:#ffcb3d}
 .t-n{fill:#ffdcc6!important}.cell.t-n:not(.cur){background:#ffdcc6}
 .done .cell[class*=t-]{transition:background .8s}.cell[class*=t-] small,.cell[class*=t-].shown b{color:inherit}
@@ -76,7 +82,7 @@ header div{display:flex;justify-content:flex-end}
  .lists .full{color:var(--soft)}.lists .on{background:var(--tint);color:inherit}
  .cluebar .cluetext{font-size:20px}.grid{--g:3px}
 }
-@media (hover:hover) and (pointer:fine){.kb button:hover{background:var(--line)}.lists button:not(.on):hover{background:var(--key)}.cta:hover,.primary:hover{background:#ffd966}}
+@media (hover:hover) and (pointer:fine){.kb button:hover{background:var(--line)}.lists button:not(.on):hover{background:var(--key)}.primary:hover{background:#ffe07a}}
 @media (hover:hover) and (pointer:fine) and (min-width:760px){.kb{display:none}}
 
 dialog{width:min(580px,calc(100vw - 24px));max-height:85dvh;overflow-y:auto;border:0;border-radius:20px;padding:0 20px 20px;background:var(--bg);color:var(--ink);user-select:text;-webkit-user-select:text}
@@ -99,7 +105,7 @@ input,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid 
 @media (min-width:760px){.done .fact{display:none}.done .inwhy{display:block;margin-top:4px;font-size:15px;color:var(--soft)}.done .lists .full{color:var(--ink)}.done .lists{width:44%;max-width:520px}}
 /* Išsprendus spalva priklauso temai, todėl pasirinktas žodis žymimas rėmeliu. */
 .done .cell.word:not([class*=t-]),.done .cell.cur:not([class*=t-]){background:#fff}
-.done .cell.t-o{background:#a5b6f7}.done .cell.t-m{background:#ffcb3d}.done .cell.t-n{background:#ffdcc6}
+.done .cell.t-o{background:#a6dcfb}.done .cell.t-m{background:#ffcb3d}.done .cell.t-n{background:#ffdcc6}
 .done .cell.word{outline:3px solid #ff8a3d;outline-offset:-1px;z-index:1}
 /* Temos langeliai, nuspalvinti iš anksto kaip užuomina. */
 .t-p{fill:#ffbcd2!important}.cell.t-p:not(.cur),.done .cell.t-p{background:#ffbcd2}.cell.word.t-p:not(.cur){background:#f58db0}.done .cell.word.t-p{background:#ffbcd2}

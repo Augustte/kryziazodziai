@@ -209,7 +209,7 @@ const step = d => {
 };
 const skipSetting = () => el('label', { className: 'setting' }, el('span', {}, 'Rodyklės ‹ › peršoka užpildytus žodžius'),
   el('input', { type: 'checkbox', checked: load('kz-skip', false), on: { change: e => save('kz-skip', e.target.checked) } }));
-const settings = () => show('Nustatymai', skipSetting());
+const settings = () => show('Nustatymai', skipSetting(), el('button', { type: 'button', className: 'second', on: { click: resend } }, 'Siųsti visus įvertinimus iš naujo'));
 function tap(i) {
   const other = dir === 'H' ? 'V' : 'H';
   if ((i === cur && wordAt(z, i, other)) || !wordAt(z, i, dir)) dir = other;
@@ -316,33 +316,46 @@ function rateBox(k) {
   ui.box.scrollTop = 0; paint(); bubble();
 }
 // Neišsiųsti visų kryžiažodžių įvertinimai. Prie kiekvieno saugomas jo klausimo tekstas ir numeris, todėl perdarius kryžiažodį sena pastaba prie naujo klausimo neprikimba.
-const ISSUES = 'https://github.com/Augustte/kryziazodziai/issues/new', LONGEST = 7500; // ilgesnių nuorodų „GitHub“ nepriima
+const ISSUES = 'https://github.com/Augustte/kryziazodziai/issues/new', SHORT = 1500, LONGEST = 60000;
+// Ilga nuoroda stringa, ypač kai „GitHub“ dar prašo prisijungti, todėl ilgesnis tekstas keliauja per iškarpinę, o nuorodoje lieka tik pavadinimas. LONGEST – kiek telpa į vieną įrašą.
 const said = x => [x.r, x.n?.trim()].filter(Boolean).join(', ');
 const unsent = () => Object.keys(localStorage).filter(k => k.startsWith('kz-fb:')).sort().flatMap(key =>
-  Object.entries(load(key, {})).filter(([, x]) => said(x) && x.sent !== said(x)).map(([text, x]) => ({ key, text, x, said: said(x) })));
-const issueLink = list => {
-  const ids = [...new Set(list.map(e => e.key))].map(k => k.slice(6));
-  const body = ids.map(id => [`**${id}**`, ...list.filter(e => e.key === `kz-fb:${id}`).map(e => `- ${e.x.k ? `${e.x.k} ` : ''}„${e.text}“: ${e.said}`)].join('\n')).join('\n\n');
-  return `${ISSUES}?title=${encodeURIComponent(`Įvertinimai: ${ids.join(', ')}`)}&body=${encodeURIComponent(body)}`;
-};
+  Object.entries(load(key, {})).filter(([, x]) => said(x) && x.posted !== said(x)).map(([text, x]) => ({ key, text, x, said: said(x) })));
+const idsOf = list => [...new Set(list.map(e => e.key))].map(k => k.slice(6));
+const issueText = list => idsOf(list).map(id => [`**${id}**`, ...list.filter(e => e.key === `kz-fb:${id}`).map(e => `- ${e.x.k ? `${e.x.k} ` : ''}„${e.text}“: ${e.said}`)].join('\n')).join('\n\n');
+const issueLink = (list, body) => `${ISSUES}?title=${encodeURIComponent(`Įvertinimai: ${idsOf(list).join(', ')}`)}${body ? `&body=${encodeURIComponent(body)}` : ''}`;
 const bubble = () => { const n = unsent().length; if (ui.send) { ui.send.hidden = !n; ui.send.textContent = `Siųsti įvertinimus (${n})`; } };
 function sendAll() {
   const all = unsent();
   bubble();
   if (!all.length) return dlg.open ? (dlg.close(), toast('Viskas išsiųsta')) : toast('Naujų įvertinimų nėra');
-  // Kas netelpa į vieną nuorodą, keliauja kitu įrašu.
+  // Kas netelpa į vieną įrašą, keliauja kitu.
   let n = 1;
-  while (n < all.length && issueLink(all.slice(0, n + 1)).length < LONGEST) n++;
+  while (n < all.length && issueText(all.slice(0, n + 1)).length < LONGEST) n++;
   const part = all.slice(0, n), rest = all.length - n;
   const done = () => {
-    for (const e of part) { const fb = load(e.key, {}); if (fb[e.text]) { fb[e.text].sent = e.said; save(e.key, fb); } }
+    for (const e of part) { const fb = load(e.key, {}); if (fb[e.text]) { fb[e.text].posted = e.said; save(e.key, fb); } }
     sendAll();
   };
   const ask = () => show('Ar pateikei?', el('p', {}, 'Jei „GitHub“ puslapyje paspaudei pateikimo mygtuką, pažymėsiu šiuos įvertinimus kaip išsiųstus. Jei ne, jie lieka čia.'),
     el('button', { type: 'button', className: 'primary', on: { click: done } }, 'Taip, pateikiau'),
     el('button', { type: 'button', className: 'second', on: { click: () => dlg.close() } }, 'Dar ne'));
-  show('Siųsti įvertinimus', el('p', {}, `Atsidarys viešas „GitHub“ įrašas su įvertinimais (${n}). Ten paspausk pateikimo mygtuką ir grįžk čia.${rest ? ` Likę ${rest} netelpa, juos siųsi kitu įrašu.` : ''}`),
-    el('a', { className: 'primary', href: issueLink(part), target: '_blank', rel: 'noopener', on: { click: () => setTimeout(ask, 300) } }, 'Atidaryti GitHub'));
+  const text = issueText(part), full = issueLink(part, text), short = full.length <= SHORT, more = rest ? ` Likę ${rest} netelpa, juos siųsi kitu įrašu.` : '';
+  const area = el('textarea', { rows: 5, readOnly: true, value: text, 'aria-label': 'Įvertinimų tekstas' });
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(text); } catch { area.select(); if (!document.execCommand('copy')) return toast('Pažymėk tekstą ir nukopijuok'); }
+    toast('Nukopijuota');
+  };
+  const link = (t, href) => el('a', { className: 'primary', href, target: '_blank', rel: 'noopener', on: { click: () => setTimeout(ask, 300) } }, t);
+  show('Siųsti įvertinimus', el('p', {}, short ? `Atsidarys viešas „GitHub“ įrašas su įvertinimais (${n}). Ten paspausk pateikimo mygtuką ir grįžk čia.`
+    : `Nukopijuok įvertinimus (${n}), tada atidaryk viešą „GitHub“ įrašą, įklijuok į didįjį lauką ir pateik.${more}`),
+    ...(short ? [link('Atidaryti GitHub', full), el('button', { type: 'button', className: 'second', on: { click: copy } }, 'Kopijuoti tekstą')]
+      : [el('button', { type: 'button', className: 'primary', on: { click: copy } }, '1. Kopijuoti tekstą'), link('2. Atidaryti GitHub', issueLink(part))]), area);
+}
+// Jei įvertinimai pažymėti kaip išsiųsti, bet „GitHub“ jų nepriėmė, juos galima siųsti dar kartą.
+function resend() {
+  for (const key of Object.keys(localStorage).filter(k => k.startsWith('kz-fb:'))) { const fb = load(key, {}); for (const x of Object.values(fb)) delete x.posted; save(key, fb); }
+  dlg.close(); sendAll();
 }
 // Temos spalvos ir paaiškinimas atsiranda tik išsprendus.
 const themeNote = () => z.theme && el('div', { className: 'themebox' }, el('h3', {}, `Tema: ${z.theme.title}`), el('p', {}, z.theme.text));

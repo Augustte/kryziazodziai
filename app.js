@@ -52,32 +52,22 @@ async function home() {
     const cells = p.grid.flatMap(r => [...r].map(ch => (ch === '.' ? null : ch)));
     const q = { ...p, cells, w: [...p.grid[0]].length, h: p.grid.length, tint: p.tint ?? {} };
     const s = { ...blank(), ...load(stateKey(q), {}) }, pr = progress(q, s.v);
-    return { q, s, pr, begun: pr > 0 && !s.done, note: s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr} %` : 'Dar nepradėtas', go: s.done ? 'Peržiūrėti' : pr ? 'Tęsti' : 'Spręsti' };
+    return { q, s, pr, begun: pr > 0 && !s.done, note: s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr}\u00a0%` : 'Naujas' };
   });
   if (!items.length) { app.replaceChildren(el('p', { className: 'fail' }, 'Kryžiažodžių dar nėra.')); return; }
-  // Viršuje – pradėtas, o jei tokio nėra, naujausias neišspręstas.
-  const top = items.find(x => x.begun) ?? items.find(x => !x.s.done) ?? items[0], rest = items.filter(x => x !== top);
-  const name = x => x.q.theme ?? x.q.title, kind = x => (x.q.theme ? `${x.q.title}, ` : '') + x.q.size;
-  const card = (x, big) => el('a', { className: `card c-${x.q.color}${big ? ' big' : ''}`, href: `#${x.q.id}` },
-    el('div', { className: 'pic' }, thumb(x)),
-    el('div', { className: 'info' }, el('strong', {}, name(x)), el('span', {}, kind(x)), el('span', { className: 'note' }, x.note), big && el('span', { className: 'cta' }, x.go)));
-  const kinds = { Visi: () => true, Mini: x => x.q.title.startsWith('Mini'), Midi: x => x.q.title.startsWith('Midi'), Maxi: x => x.q.title.startsWith('Maxi'), Teminiai: x => !!x.q.theme };
-  const tabs = Object.keys(kinds).filter(k => k === 'Visi' || rest.some(kinds[k]));
-  const out = el('div', { className: 'groups' }), nav = el('div', { className: 'tabs', role: 'group', 'aria-label': 'Rodyti' });
-  const fill = () => {
-    if (!tabs.includes(shelf)) shelf = 'Visi';
-    for (const b of nav.children) b.setAttribute('aria-pressed', b.textContent === shelf);
-    const now = rest.filter(kinds[shelf]);
-    out.replaceChildren(...[['Pradėti', now.filter(x => x.begun)], ['Neišspręsti', now.filter(x => !x.begun && !x.s.done)], ['Išspręsti', now.filter(x => x.s.done)]]
-      .filter(([, l]) => l.length).map(([t, l]) => el('section', {}, el('h2', {}, t, el('small', {}, l.length)), el('div', { className: 'rows' }, ...l.map(x => card(x))))));
-  };
-  nav.append(...tabs.map(k => el('button', { type: 'button', on: { click: () => { shelf = k; fill(); } } }, k)));
-  fill(); paint(top.q.color, true);
-  app.replaceChildren(el('div', { className: 'home' },
-    el('div', { className: `hero c-${top.q.color}` }, el('div', { className: 'wrap' }, el('h1', {}, 'Kryžiažodžiai'), card(top, true))),
-    el('div', { className: 'wrap more' }, installCard(), rest.length > 7 && nav, out)));
+  const name = x => x.q.theme ?? x.q.title, size = x => x.q.title.split(' ')[0];
+  const card = x => el('a', { className: `card${x.s.done ? ' solved' : ''}`, href: `#${x.q.id}` },
+    el('div', { className: 'pic' }, thumb(x)), el('strong', {}, name(x)), x.q.theme && el('span', {}, x.q.title), el('span', { className: 'note' }, x.note));
+  // Mini ir Midi rodo visus tokio dydžio, Teminiai – visus su tema, todėl teminis matomas dviejuose skyriuose.
+  const groups = [...['Mini', 'Midi', 'Maxi'].map(t => [t, x => size(x) === t]), ['Teminiai', x => !!x.q.theme]];
+  // Pradėtas kryžiažodis lieka po ranka viršuje.
+  const now = items.find(x => x.begun);
+  paint();
+  app.replaceChildren(el('div', { className: 'wrap home' }, el('h1', {}, 'Kryžiažodžiai'),
+    now && el('a', { className: 'resume', href: `#${now.q.id}` }, el('div', { className: 'pic' }, thumb(now)), el('div', {}, el('strong', {}, name(now)), el('span', {}, now.note)), el('span', { className: 'cta' }, 'Tęsti')),
+    installCard(),
+    ...groups.map(([t, f]) => [t, items.filter(f)]).filter(([, l]) => l.length).map(([t, l]) => el('section', {}, el('h2', {}, t), el('div', { className: 'shelf' }, ...l.map(card))))));
 }
-let shelf = 'Visi';
 // Miniatiūra rodo tikrą tinklelį ir jau įrašytas raides.
 function thumb({ q, s }) {
   const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
@@ -91,11 +81,11 @@ function thumb({ q, s }) {
   });
   return svg;
 }
-// Statuso juostos spalva sutampa su viršutiniu lauku.
-const FIELD = { night: '#1d2c80', leaf: '#0c5a45', plum: '#6c1d57', sea: '#075a78', brick: '#8a3214', slate: '#3a3f4d' };
-const paint = (color, isHome) => {
-  document.body.className = `${isHome ? '' : 'solving '}c-${color}`;
-  document.querySelectorAll('meta[name=theme-color]').forEach(m => (m.content = FIELD[color] ?? FIELD.night));
+// Statuso juosta: pradžioje puslapio spalvos, sprendžiant – tinklelio lauko.
+const paint = solving => {
+  document.body.className = solving ? 'solving' : '';
+  const page = matchMedia('(prefers-color-scheme:dark)').matches ? '#14171f' : '#ffffff';
+  document.querySelectorAll('meta[name=theme-color]').forEach(m => (m.content = solving ? '#33415f' : page));
 };
 
 /* ---------- Sprendimas ---------- */
@@ -105,7 +95,7 @@ async function open(id) {
   st = { ...blank(), ...load(stateKey(z), {}) };
   const first = z.words[0];
   dir = first.dir; cur = first.cells.find(i => !st.v[i]) ?? first.cells[0];
-  paint(z.color);
+  paint(true);
   ui.cells = {};
   const grid = el('div', { className: 'grid', role: 'group', 'aria-label': 'Tinklelis' });
   grid.style.setProperty('--w', z.w); grid.style.setProperty('--h', z.h);

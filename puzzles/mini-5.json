@@ -3,13 +3,12 @@
  "title": "Mini Nr. 5",
  "color": "leaf",
  "theme": {
-  "title": "Kas čia gyvena?",
-  "text": "Viršuje stovi kaimelis, o rausvuose langeliuose gyvena šeši gyvūnai: gaidys, avys, vilkai, lašiša, šuo ir asilai. Asilai eina skersai per avis ir vilkus. Taip ir gyvenime: kai kuriuose ūkiuose jie saugo avis nuo vilkų.",
+  "title": "Nekviesti svečiai",
+  "text": "Rausvai pažymėti kaimelio gyventojai: gaidys, avys, šuo ir asilai. Mėlynai – nekviesti svečiai vilkai. Jiems kelią kerta asilai: kai kuriuose ūkiuose jie iš tikrųjų saugo avis nuo vilkų.",
   "colors": {
+   "V7": "o",
    "V6": "p",
    "V2": "p",
-   "V7": "p",
-   "V4": "p",
    "H8": "p",
    "H9": "p"
   },
@@ -27,7 +26,7 @@
  ],
  "clues": {
   "H1": {
-   "t": "Maža gyvenvietė švelniai. Jos gyventojai šiame kryžiažodyje – rausvi",
+   "t": "Kelios sodybos, viena gatvė, ir visi vieni kitus pažįsta (mažybinė forma)",
    "why": "Žodis „kaimas“ yra angliško „home“ (namai) giminaitis. Senovės gotų kalboje „haims“ taip pat reiškė kaimą.",
    "src": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/haimaz"
   },
@@ -57,7 +56,7 @@
    "src": "https://science.nasa.gov/image-detail/candle-flames-3"
   },
   "H14": {
-   "t": "Ne šiais, o ___ laikais, kai egiptiečiai statė Gizos piramides, dar gyveno mamutai",
+   "t": "___ laikais, kai egiptiečiai statė Gizos piramides, dar gyveno mamutai",
    "why": "Paskutiniai mamutai išnyko maždaug prieš 4000 metų Vrangelio saloje, į šiaurę nuo Sibiro. Didžiosios piramidės tada jau stovėjo kelis šimtmečius.",
    "src": "https://worldatlas.com/articles/did-woolly-mammoths-still-roam-parts-of-earth-when-the-great-pyramids-were-built.html"
   },
@@ -72,8 +71,8 @@
    "src": "https://news.berkeley.edu/2015/08/07/pupil-shape-and-ecological-niche/"
   },
   "V3": {
-   "t": "Jausmas, kurio angliškas pavadinimas tenise reiškia nulį",
-   "why": "Labiausiai tikėtina, kad „love“ kilo iš posakio „žaisti iš meilės“: taškų neturi, bet žaidi, nes patinka. Pasakojimas apie prancūzišką kiaušinį (l’œuf) įrodymų neturi.",
+   "t": "Tenise 15:0 angliškai skelbiama „fifteen–love“. Ką reiškia žodis „love“?",
+   "why": "Tenise „love“ sakoma vietoj „nulis“. Labiausiai tikėtina, kad taip prigijo iš posakio „žaisti iš meilės“: taškų dar neturi, bet žaidi, nes patinka pats žaidimas.",
    "src": "https://www.merriam-webster.com/wordplay/word-origin-of-love-in-tennis"
   },
   "V4": {
@@ -102,9 +101,9 @@
    "src": "https://www.wissen.de/wortherkunft/akt"
   },
   "V12": {
-   "t": "Skrendant ilgai sėdint, kojos dažnai ___",
-   "why": "Sėdint kraujas ir skysčiai kaupiasi kojose. Dažniausiai tai nepavojinga ir praeina, kai vėl pradedi vaikščioti.",
-   "src": "https://www.mayoclinic.org/diseases-conditions/edema/expert-answers/foot-swelling/faq-20057828"
+   "t": "Dainininkės Turner scenos vardas (tikrasis – Anna Mae)",
+   "why": "Vardą sugalvojo jos partneris Ike’as Turneris, kad primintų džiunglių herojės Sheenos vardą. Vardas priklausė jam, bet per skyrybas dainininkė išsikovojo teisę jį pasilikti.",
+   "src": "https://en.wikipedia.org/wiki/Tina_Turner"
   }
  }
 }

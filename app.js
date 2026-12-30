@@ -225,7 +225,7 @@ function help() {
   const b = (t, f) => el('button', { type: 'button', on: { click: f } }, t);
   let armed = false;
   const clear = b('Pradėti iš naujo', () => { if (!armed) { armed = true; clear.textContent = 'Tikrai ištrinti visas raides?'; return; } st = blank(); keep(); dlg.close(); });
-  show('Pagalba', z.theme?.show && el('p', {}, `Rausvi langeliai yra temos „${z.theme.title}“ užuomina.`), el('p', {}, '✱ ir pasviras tekstas reiškia žaismą: klausimo nereikia suprasti pažodžiui.'), el('p', {}, 'Patikrintos teisingos raidės tampa žalios ir užsirakina.'),
+  show('Pagalba', z.theme?.show && el('p', {}, `Spalvoti langeliai yra temos „${z.theme.title}“ užuomina.`), el('p', {}, '✱ ir pasviras tekstas reiškia žaismą: klausimo nereikia suprasti pažodžiui.'), el('p', {}, 'Patikrintos teisingos raidės tampa žalios ir užsirakina.'),
     el('div', { className: 'acts' }, b('Tikrinti žodį', () => check(word())), b('Tikrinti viską', () => check(all)),
       b('Atskleisti raidę', () => reveal([cur])), b('Atskleisti žodį', () => reveal(word())), b('Atskleisti viską', () => reveal(all)), clear));
 }

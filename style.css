@@ -122,5 +122,5 @@ input,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid 
 .marks button[aria-pressed=true],.marks .go{background:var(--gold);color:#14161f}
 .ratebox textarea{flex:none;height:64px;font-size:17px;resize:none}
 /* Telefone tinklelis, klausimas ir pastaba telpa virš klaviatūros (apie 385 px), todėl jai atsidarius niekas nesislenka ir nesikeičia dydžiai. */
-@media (max-width:759px){.rating .board{flex:none;height:max(235px,calc(100dvh - 519px - env(safe-area-inset-top)))}.rating .ratebox{flex:1;max-height:none;min-height:0}.rating .ratebox .info{flex:1;min-height:40px}.rating .cluebar{height:84px}}
+@media (max-width:759px){.rating .board{flex:none;height:max(235px,calc(100dvh - 519px - env(safe-area-inset-top)))}.rating .ratebox{flex:1;max-height:none;min-height:0}.rating .ratebox .info{flex:1;min-height:40px}.rating .cluebar{height:84px}.rating .cluebar *{font-size:17px}.rating .cluebar>button:first-child,.rating .cluebar>button:last-child{font-size:28px}}
 @media (min-width:760px){.rating .play-area{flex-direction:row}.rating .ratebox{width:40%;max-width:460px;max-height:none;padding:24px 22px;gap:14px}}

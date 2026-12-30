@@ -1,5 +1,21 @@
 [
  {
+  "id": "mini-12",
+  "title": "Mini Nr. 12",
+  "size": "8 × 8",
+  "color": "brick",
+  "grid": [
+   "DULKĖS.K",
+   "OPA.JOGA",
+   ".Ė.ŠITAS",
+   "L.PAMILO",
+   "ATOLAS.S",
+   "KALIS.Č.",
+   "AUKA.JIE",
+   "S.AIRIAI"
+  ]
+ },
+ {
   "id": "midi-10",
   "title": "Midi Nr. 10",
   "size": "9 × 9",

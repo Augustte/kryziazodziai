@@ -1,0 +1,130 @@
+{
+ "id": "midi-10",
+ "title": "Midi Nr. 10",
+ "color": "leaf",
+ "grid": [
+  "OLA.NAGAS",
+  "PI.ŽEMĖ.M",
+  "ANT.BALTA",
+  ".KAPELA.G",
+  "ŠI.U.A.SI",
+  "Į.GOTIKA.",
+  "RAIDĖ.MUS",
+  "Y.NARĖ.JO",
+  "TRASA.GAL"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Urvas uoloje, kuriame gali slėptis žvėris"
+  },
+  "V1": {
+   "t": "„___!“ – sušunki, keldamas vaiką ant pečių"
+  },
+  "V2": {
+   "t": "Atviruke draugai tau ___ sveikatos ir laimės",
+   "why": "Esamasis laikas žodžio „linkėti“."
+  },
+  "H3": {
+   "t": "Kieta plokštelė ant piršto, per mėnesį paauganti maždaug 3 mm",
+   "why": "Rankų nagai auga maždaug dukart greičiau nei kojų. Kad nukritęs rankos nagas visas ataugtų, reikia 3–6 mėnesių.",
+   "src": "https://en.wikipedia.org/wiki/Nail_(anatomy)"
+  },
+  "V3": {
+   "t": "Man jau aštuoniolika, aš ___ vaikas"
+  },
+  "V4": {
+   "t": "Žali kamuoliai medžių šakose, po kuriais per Kalėdas bučiuojamasi",
+   "why": "Šis augalas pusiau parazitas: įauga į medžio šaką ir maitinasi iš jos, bet dalį maisto žaliais lapais pasigamina pats.",
+   "src": "https://en.wikipedia.org/wiki/Mistletoe"
+  },
+  "V5": {
+   "t": "Stiprus, maudžiantis skausmas, pavyzdžiui, sąnariuose"
+  },
+  "V6": {
+   "t": "Šventė buvo ___: visi juokėsi ir šoko",
+   "why": "Vyriška giminė būtų „smagus“: vakarėlis smagus."
+  },
+  "H7": {
+   "t": "Skaičius, kuris prasideda 3,14 ir niekada nesibaigia"
+  },
+  "H8": {
+   "t": "Vienintelė mums žinoma planeta, kurioje yra gyvybė",
+   "src": "https://en.wikipedia.org/wiki/Earth"
+  },
+  "H9": {
+   "t": "Knyga guli ___ stalo"
+  },
+  "V10": {
+   "t": "Kur ___ knyga, kurią tau vakar daviau?"
+  },
+  "H11": {
+   "t": "Zebro šonas: juosta juoda, juosta ___, vėl juoda",
+   "why": "O po kailiu zebro oda yra juoda.",
+   "src": "https://en.wikipedia.org/wiki/Zebra"
+  },
+  "H12": {
+   "t": "Muzikantų būrys, grojantis kaimo vestuvėse",
+   "why": "Lietuviškoje dažnai groja armonika, smuikas ir būgnas. Žodis giminiškas „a cappella“, nors šis kaip tik reiškia dainavimą be instrumentų.",
+   "src": "https://en.wikipedia.org/wiki/A_cappella"
+  },
+  "V13": {
+   "t": "Indas, kuriame verda sriuba",
+   "why": "Pažvelk į žodžio galą: ten slepiasi uodas."
+  },
+  "H14": {
+   "t": "„___ suknelė man tinka, kitos – ne“"
+  },
+  "V14": {
+   "t": "___ pramiegojau ir nespėjau papusryčiauti",
+   "why": "Tai reiškia „šį rytą“, tik sudėta į vieną žodį."
+  },
+  "H15": {
+   "t": "Vienetų sistema, kuriai priklauso metras ir kilogramas"
+  },
+  "V15": {
+   "t": "Tiek riešutų, kiek telpa į delną",
+   "why": "Žodis tinka ir žmonėms: „saujelė žiūrovų“ reiškia, kad jų atėjo visai mažai."
+  },
+  "H16": {
+   "t": "Stilius, kuriuo pastatyta Vilniaus Šv. Onos bažnyčia",
+   "why": "Pasakojama, kad Napoleonas šią bažnyčią norėjo parsinešti į Paryžių ant delno. Jos fasadui panaudotos 33 skirtingų formų plytos.",
+   "src": "https://en.wikipedia.org/wiki/Church_of_St._Anne,_Vilnius"
+  },
+  "V16": {
+   "t": "Advokatas teisme ___ kaltinamąjį"
+  },
+  "V17": {
+   "t": "Piniginėje ___ vienas vienintelis euras"
+  },
+  "V18": {
+   "t": "Maratono nuotolis – maždaug 42 ___"
+  },
+  "H19": {
+   "t": "Ė yra lietuviška ___, kurią XVII a. įvedė Danielius Kleinas",
+   "why": "Kleinas parašė pirmąją spausdintą lietuvių kalbos gramatiką. Ji išėjo 1653 m. Karaliaučiuje.",
+   "src": "https://en.wikipedia.org/wiki/%C4%96"
+  },
+  "H20": {
+   "t": "Draugai pakvietė ___ į svečius, ir mes sutikome"
+  },
+  "V21": {
+   "t": "Gamos nata tarp fa ir la"
+  },
+  "H22": {
+   "t": "Moteris, kuri neria į jūros dugną",
+   "why": "Japonijoje tokios moterys vadinamos „ama“. Jos nuo seno neria be deguonies balionų ir renka jūros gėrybes bei perlus.",
+   "src": "https://en.wikipedia.org/wiki/Ama_(diving)"
+  },
+  "H23": {
+   "t": "Tomas serga, tad nunešk mokytojai ___ sąsiuvinį"
+  },
+  "H24": {
+   "t": "Kelias, kuriuo lekia „Formulės 1“ automobiliai",
+   "why": "Monake jis eina tiesiog miesto gatvėmis. Trys kartus pasaulio čempionas Nelsonas Piquet sakė, kad ten lenktyniauti – tai lyg važinėtis dviračiu po svetainę.",
+   "src": "https://en.wikipedia.org/wiki/Circuit_de_Monaco"
+  },
+  "H25": {
+   "t": "Kas žino: ___ rytoj lis, o ___ ir ne"
+  }
+ }
+}

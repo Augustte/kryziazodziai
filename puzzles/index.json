@@ -1,5 +1,22 @@
 [
  {
+  "id": "midi-10",
+  "title": "Midi Nr. 10",
+  "size": "9 × 9",
+  "color": "leaf",
+  "grid": [
+   "OLA.NAGAS",
+   "PI.ŽEMĖ.M",
+   "ANT.BALTA",
+   ".KAPELA.G",
+   "ŠI.U.A.SI",
+   "Į.GOTIKA.",
+   "RAIDĖ.MUS",
+   "Y.NARĖ.JO",
+   "TRASA.GAL"
+  ]
+ },
+ {
   "id": "mini-11",
   "title": "Mini Nr. 11",
   "size": "8 × 8",

@@ -1,0 +1,121 @@
+{
+ "id": "midi-9",
+ "title": "Midi Nr. 9",
+ "color": "sea",
+ "grid": [
+  "B.D.TETA.",
+  "ABEJO.ANT",
+  "R.VENA.TU",
+  "SPYNA.PER",
+  "URNA.PENI",
+  "KAI.RATAS",
+  "AŠ.JOTI.T",
+  "SOL.ŽIEMA",
+  ".MAJĖ.S.S"
+ ],
+ "clues": {
+  "V1": {
+   "t": "Dryžuotas miško gyvūnas, kuris išsineša iš urvo seną patalynę ir pasikloja naują",
+   "why": "Guolį jis kloja iš žolės, lapų ir samanų. Tie patys urvai pereina iš kartos į kartą ir naudojami dešimtmečiais.",
+   "src": "https://en.wikipedia.org/wiki/European_badger"
+  },
+  "V2": {
+   "t": "Tiek mėnesių laukiama kūdikio",
+   "why": "Dramblio jauniklio tenka laukti daug ilgiau, beveik dvejus metus.",
+   "src": "https://en.wikipedia.org/wiki/Elephant"
+  },
+  "H3": {
+   "t": "Mamos arba tėčio sesuo"
+  },
+  "V3": {
+   "t": "Tūkstantis kilogramų"
+  },
+  "V4": {
+   "t": "Ne ši knyga, o ___, kuri guli toliau"
+  },
+  "V5": {
+   "t": "Ir vabzdžio ūselis, ir radijo bangų gaudytoja",
+   "why": "Radijo išradėjas Marconi itališkai taip vadino palapinės stulpą, prie kurio tvirtino vielą. Vėliau šis žodis prilipo visam įtaisui.",
+   "src": "https://en.wikipedia.org/wiki/Antenna_(radio)"
+  },
+  "H6": {
+   "t": "„Be ___!“ – pritari, užuot sakęs „žinoma“",
+   "why": "Tos pačios šaknies žodžiai yra „abejoti“ ir „abejonė“: be jos lieka tik tikrumas."
+  },
+  "V7": {
+   "t": "Japonijos pinigas, kurio pavadinimas reiškia „apvalus“",
+   "why": "Japoniškas pavadinimas giminiškas Kinijos juanio vardui.",
+   "src": "https://en.wikipedia.org/wiki/Japanese_yen"
+  },
+  "H8": {
+   "t": "Knyga guli ___ stalo"
+  },
+  "V9": {
+   "t": "Žmogus su žemėlapiu ir fotoaparatu, kuriam tavo miestas – atostogos",
+   "why": "XVII–XVIII a. turtingi jaunuoliai leisdavosi į ilgą kelionę po Europą, vadintą „Grand Tour“. Prancūziškai „tour“ yra ratas: keliautojas apsuka jį ir grįžta namo.",
+   "src": "https://en.wikipedia.org/wiki/Grand_Tour"
+  },
+  "H10": {
+   "t": "Kraujagyslė, kuria kraujas grįžta į širdį"
+  },
+  "H11": {
+   "t": "Į draugą kreipiesi ne „jūs“, o „___“"
+  },
+  "H12": {
+   "t": "Įsimylėjėlių ant tilto palikta ___, kurios raktas išmestas į upę",
+   "why": "Paryžiaus Menų tilte jų prikabinta tiek, kad 2014 m. nuo svorio įgriuvo dalis turėklų. Kitais metais miesto darbininkai jas nupjovė.",
+   "src": "https://en.wikipedia.org/wiki/Pont_des_Arts"
+  },
+  "V13": {
+   "t": "Taip atsakai, kai tau padėkoja",
+   "why": "Šiuo žodžiu dar ir kviečiame užeiti ar vaišintis."
+  },
+  "H14": {
+   "t": "Zebras skirtas pereiti ___ gatvę"
+  },
+  "V14": {
+   "t": "Kuprinė nuslydo nuo ___",
+   "why": "Kilmininkas žodžio „petys“. Daugiskaita – „pečiai“."
+  },
+  "H15": {
+   "t": "Dėžė, į kurią per rinkimus metamas balsas"
+  },
+  "H16": {
+   "t": "Kregždė ___ jauniklius muselėmis"
+  },
+  "V16": {
+   "t": "Mažoji sesė jau moka apsirengti ___"
+  },
+  "H17": {
+   "t": "Skambink, ___ grįši namo"
+  },
+  "H18": {
+   "t": "Išradimas, kurio inkai nenaudojo, nors nutiesė apie 40 000 km kelių",
+   "why": "Krovinius nešė lamos ir žmonės, o žinias perduodavo bėgikai. Stačiuose kalnuose keliai dažnai virsdavo laiptais.",
+   "src": "https://en.wikipedia.org/wiki/Inca_road_system"
+  },
+  "V18": {
+   "t": "Gėlė, kurią Mažasis princas paliko savo planetoje"
+  },
+  "H19": {
+   "t": "„___ esu namie“, – sakai apie save"
+  },
+  "H20": {
+   "t": "Keliauti ant žirgo nugaros"
+  },
+  "H21": {
+   "t": "Gamos nata tarp fa ir la"
+  },
+  "V22": {
+   "t": "Gamos nata tarp sol ir si"
+  },
+  "H23": {
+   "t": "Kai Lietuvoje vasara, Australijoje – ___",
+   "why": "Žemės ašis pasvirusi, todėl vienam pusrutuliui atsisukus į Saulę kitas nuo jos nusisuka. Australai Kalėdas dažnai švenčia paplūdimyje.",
+   "src": "https://en.wikipedia.org/wiki/Season"
+  },
+  "H24": {
+   "t": "Majonezas šnekamojoje kalboje, sutrumpintai"
+  }
+ }
+}

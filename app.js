@@ -267,11 +267,12 @@ const fbKey = () => `kz-fb:${z.id}`;
 let rating = false, rated = null;
 function setRating(on) {
   rating = on; rated = null;
-  app.classList.toggle('rating', on); app.classList.remove('writing');
+  app.classList.toggle('rating', on);
   ui.rate.textContent = on ? 'Baigti' : 'Vertinti';
-  fit(); draw();
+  draw();
 }
 function rate() { if (dlg.open) dlg.close(); setRating(!rating); }
+// Pastaba stovi pačiame viršuje: telefono klaviatūra uždengia tik tai, kas žemiau, todėl ekranas nejuda.
 function rateBox(k) {
   if (rated === k) return; // tas pats klausimas: neperpiešti, kad nedingtų rašoma pastaba
   rated = k;
@@ -283,13 +284,11 @@ function rateBox(k) {
     bs.forEach((x, n) => x.setAttribute('aria-pressed', fb[k.text]?.r === kinds[n][0]));
   };
   const put = () => { save(fbKey(), fb); paint(); };
-  const note = el('textarea', { rows: 1, placeholder: 'Pastaba (nebūtina)', 'aria-label': `Pastaba klausimui ${k.n}`, value: fb[k.text]?.n || '',
-    on: { input: e => { f().n = e.target.value; put(); }, focus: () => { app.classList.add('writing'); fit(); }, blur: () => { app.classList.remove('writing'); fit(); } } });
+  const note = el('textarea', { rows: 2, placeholder: 'Pastaba (nebūtina)', 'aria-label': `Pastaba klausimui ${k.n}`, value: fb[k.text]?.n || '',
+    on: { input: e => { f().n = e.target.value; put(); }, blur: () => scrollTo(0, 0) } });
   const copy = el('button', { type: 'button', className: last ? 'go' : '', on: { click: () => sendRating(fb, has) } }, 'Siųsti į GitHub');
-  ui.box.replaceChildren(el('div', { className: 'info' }, ...(st.done ? whyNodes(k) : [el('p', {}, 'Paaiškinimas pasirodys, kai išspręsi kryžiažodį.')])),
-    el('div', { className: 'marks' }, ...bs), note,
+  ui.box.replaceChildren(note, el('div', { className: 'marks' }, ...bs), el('div', { className: 'info' }, ...(st.done ? whyNodes(k) : [el('p', {}, 'Paaiškinimas pasirodys, kai išspręsi kryžiažodį.')])),
     el('div', { className: 'marks' }, copy, el('button', { type: 'button', className: last ? '' : 'go', on: { click: () => step(1) } }, last ? 'Į pradžią' : `Kitas (${i + 2} iš ${z.words.length})`)));
-  app.classList.remove('writing'); fit(); // pašalintas laukas ne visada praneša apie blur
   ui.box.scrollTop = 0; paint();
 }
 // Atidaro viešą „GitHub“ įrašo formą su jau surašytu tekstu; žmogui lieka ją pateikti.
@@ -308,12 +307,6 @@ async function sendRating(fb, has) {
   }
   el('a', { href: url, target: '_blank', rel: 'noopener' }).click();
 }
-// Kai rašant pastabą iššoka telefono klaviatūra, viskas sutraukiama į likusį matomą plotą, kad kryžiažodis nepasislėptų.
-function fit() {
-  const v = window.visualViewport, on = v && app.classList.contains('writing');
-  app.style.height = on ? `${v.height}px` : ''; app.style.transform = on && v.offsetTop ? `translateY(${v.offsetTop}px)` : '';
-}
-for (const n of ['resize', 'scroll']) window.visualViewport?.addEventListener(n, fit);
 // Temos spalvos ir paaiškinimas atsiranda tik išsprendus.
 const themeNote = () => z.theme && el('div', { className: 'themebox' }, el('h3', {}, `Tema: ${z.theme.title}`), el('p', {}, z.theme.text));
 function win() {
@@ -331,7 +324,7 @@ function explain() {
     el('p', { className: 'q' }, `${k.n} ${k.dir === 'H' ? '→' : '↓'} `, clueNode(k)), ...whyNodes(k).slice(1))));
 }
 
-const route = () => { rating = false; app.classList.remove('rating', 'writing'); fit(); if (dlg.open) dlg.close(); const id = location.hash.slice(1); /^[a-z0-9-]+$/.test(id) ? open(id) : home(); };
+const route = () => { rating = false; app.classList.remove('rating'); if (dlg.open) dlg.close(); const id = location.hash.slice(1); /^[a-z0-9-]+$/.test(id) ? open(id) : home(); };
 addEventListener('hashchange', route); route();
 navigator.storage?.persist?.();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

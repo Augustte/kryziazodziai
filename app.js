@@ -90,7 +90,7 @@ async function home() {
 const opened = new Set();
 let filter = load('kz-filter', 'Neišspręsti');
 if (!['Neišspręsti', 'Išspręsti', 'Visi'].includes(filter)) filter = 'Neišspręsti';
-// Mini, Midi ir Maxi – giminingos spalvos nuo žydros iki žalios, teminiai violetiniai su temos fonu.
+// Mini, Midi ir Maxi – giminingos spalvos nuo žydros iki žalios, teminiai skirtingų violetinių atspalvių.
 const tone = p => { const art = p.art ?? p.theme?.art; return p.theme ? `c-theme${art ? ` art-${art}` : ''}` : `c-${p.title.split(' ')[0].toLowerCase()}`; };
 
 // iPhone įrašyto appso ikona pati neatsinaujina, o naujai įrašytas pradeda tuščias, todėl eigą galima persikelti tekstu.

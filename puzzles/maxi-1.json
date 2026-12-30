@@ -1,0 +1,369 @@
+{
+ "id": "maxi-1",
+ "title": "Maxi Nr. 1",
+ "color": "night",
+ "grid": [
+  "PELĖ.KREGŽDĖ.PLAKATAS",
+  "A.Ę.K.E.I.I.L.Ū.A.O.T",
+  "TEŠLA.GENAS.ESPERANTO",
+  "R.I.I.A.T.K.D.A.A.Z.G",
+  "AUSTRĖ.BATONAS.FLEITA",
+  "N...Ė.Ž.R...I.N.I.L.S",
+  "KOŠĖ.MOZAIKA.DATULĖS.",
+  "A.I.S.D.S.L.V.G.S...O",
+  ".ANTAKIS.SENATAS.AKYS",
+  "N.Š.L.S.B.O.R.I.I.Ė.L",
+  "AVIŽOS.PUTPELĖ.ENIGMA",
+  "T.L.S.U.L.A.Ė.T.D.L.S",
+  "OMAS.KREVETĖ.CUNAMIS.",
+  "S...R.V.Ė.R.T.N.I.A.K",
+  ".SPUOGAS.FAGOTAS.GIRA",
+  "S.A.M.S.K...R.S.B...N",
+  "KADRAS.TURBINA.SAVANA",
+  "Y.A.N.P.B.U.A.S.L.R.R",
+  "DINASTIJA.RUDUO.SLIDĖ",
+  "A.G.A.C.S.N.A.F.Ė.J.L",
+  "SKAUSMAS.MAISTAS.OAZĖ"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Kompiuterio įtaisas, kurio pirmasis pavyzdys buvo medinis",
+   "why": "Jį 7-ajame dešimtmetyje sugalvojo Douglas Engelbartas. Laidas priminė uodegą.",
+   "src": "https://en.wikipedia.org/wiki/Computer_mouse"
+  },
+  "V1": {
+   "t": "Ginklas, iš kurio cirke šaudo žmonėmis",
+   "why": "Pirmoji 1877 m. Londone iššauta 17-metė Zazelė. Stumia ne parakas, o spyruoklės ar suspaustas oras, o dūmai tik dėl vaizdo.",
+   "src": "https://en.wikipedia.org/wiki/Human_cannonball"
+  },
+  "V2": {
+   "t": "Ir akinių stiklas, ir sriubos grūdelis",
+   "play": true,
+   "why": "Akinių stiklas pavadintas pagal pupinio augalo sėklą, nes yra tokios pat išgaubtos formos.",
+   "src": "https://en.wikipedia.org/wiki/Lens"
+  },
+  "H3": {
+   "t": "Paukštis, kuris žemai skraido prieš lietų",
+   "why": "Drėgname ore žemiau laikosi vabzdžiai, kuriuos jis gaudo, tad stebėjimas turi pagrindo.",
+   "src": "https://en.wikipedia.org/wiki/Barn_swallow"
+  },
+  "V4": {
+   "t": "Pojūtis, kurį tikrina akių gydytojas",
+   "why": "Garsioji raidžių lentelė su didele raide viršuje sukurta 1862 m.",
+   "src": "https://en.wikipedia.org/wiki/Snellen_chart"
+  },
+  "V5": {
+   "t": "Suakmenėję sakai, davę vardą elektrai",
+   "why": "Graikiškai jis – „elektron“. Patrintas į vilną jis pritraukia plaukus ir popieriaus skiauteles.",
+   "src": "https://en.wikipedia.org/wiki/Amber"
+  },
+  "V6": {
+   "t": "Šokių muzika, gimusi klubuose po veidrodiniu rutuliu",
+   "why": "1979 m. Čikagos stadione jos priešininkai susprogdino dėžę plokštelių. Kilo riaušės, ir rungtynės neįvyko.",
+   "src": "https://en.wikipedia.org/wiki/Disco"
+  },
+  "H7": {
+   "t": "„Keep Calm and Carry On“ – karo metų ___, kurio tada beveik niekas nematė",
+   "why": "Britai 1939 m. jų atspausdino beveik 2,5 milijono, bet laikė blogiausiam atvejui. Išgarsėjo tik 2000 m., kai vieną rado knygyne.",
+   "src": "https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On"
+  },
+  "V8": {
+   "t": "Burnos kraštas, kurio raudona oda neprakaituoja",
+   "why": "Joje nėra prakaito ir riebalų liaukų, todėl ji greitai išdžiūsta ir suskeldėja.",
+   "src": "https://en.wikipedia.org/wiki/Lip"
+  },
+  "V9": {
+   "t": "Šachmatų figūra, kurios niekada nenukerta",
+   "why": "Partija baigiasi vienu ėjimu anksčiau. „Šachas ir matas“ kilo iš persų kalbos: valdovas bejėgis.",
+   "src": "https://en.wikipedia.org/wiki/King_(chess)"
+  },
+  "V10": {
+   "t": "Viena iš dviejų gerklės liaukų, kurias pašalinus vaikams siūloma ledų",
+   "why": "Šaltis malšina skausmą. Ji priklauso imuninei sistemai, tad dabar šalinama rečiau nei anksčiau.",
+   "src": "https://en.wikipedia.org/wiki/Tonsil"
+  },
+  "V11": {
+   "t": "Namo viršus, ant kurio Norvegijoje kartais ganosi ožkos",
+   "why": "Tradicinis norvegų namas dengtas beržo tošimi ir velėna. Žolė sulaiko šilumą, o ožkos ją nupjauna.",
+   "src": "https://en.wikipedia.org/wiki/Sod_roof"
+  },
+  "V12": {
+   "t": "Kelio pusė, kuria važiuoja britai ir japonai",
+   "why": "Taip važiuoja maždaug trečdalis pasaulio gyventojų. Švedija į kitą pusę perėjo per vieną 1967 m. naktį.",
+   "src": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  },
+  "V13": {
+   "t": "Desertas, nuo kurio greitai valgant ima skaudėti galvą",
+   "why": "Šaltis staiga atvėsina gomurį, ir kraujagyslės išsiplečia. Padeda prie gomurio prispaustas liežuvis.",
+   "src": "https://en.wikipedia.org/wiki/Cold-stimulus_headache"
+  },
+  "H14": {
+   "t": "Būsima duona, kurią išpučia mielių dujos",
+   "why": "Mielės ėda cukrų ir išskiria anglies dioksidą. Kepant jos žūva, o burbuliukų skylutės lieka.",
+   "src": "https://en.wikipedia.org/wiki/Dough"
+  },
+  "H15": {
+   "t": "DNR atkarpa. Nuo vienos tokios gali priklausyti, ar kalendra tau kvepia muilu",
+   "why": "Jis susijęs su uosle: dalis žmonių itin jautriai užuodžia medžiagas, kurių yra ir kalendroje, ir muile.",
+   "src": "https://en.wikipedia.org/wiki/OR6A2"
+  },
+  "H16": {
+   "t": "Kalba, kurią sugalvojo akių gydytojas",
+   "why": "Ludwikas Zamenhofas kurį laiką dirbo Veisiejuose, o jo žmona buvo kaunietė. Pirmą vadovėlį jis išleido 1887 m.",
+   "src": "https://en.wikipedia.org/wiki/L._L._Zamenhof"
+  },
+  "H17": {
+   "t": "Jūros moliuskas, kuris per gyvenimą gali pakeisti lytį",
+   "why": "Daug jų pradeda kaip patinai, o vėliau tampa patelėmis. Kai kurios keičiasi ne vieną kartą.",
+   "src": "https://en.wikipedia.org/wiki/Oyster"
+  },
+  "H18": {
+   "t": "Pailgas baltas kepinys, kurio pavadinimas prancūziškai reiškia lazdą",
+   "why": "Prancūzai savo ilgąjį kepinį vadina bagete, o šis žodis pas juos tinka lazdai, lazdelei ir dirigento batutai."
+  },
+  "H19": {
+   "t": "Muzikos instrumentas: vienas seniausių rastas pagamintas iš grifo kaulo",
+   "why": "Jam apie 40 000 metų, rastas oloje Vokietijoje. Turi penkias skylutes pirštams.",
+   "src": "https://en.wikipedia.org/wiki/Paleolithic_flute"
+  },
+  "V20": {
+   "t": "„Nebeprisikiškiakopūsteliaujantiesiems“ – tai vienas ilgas ___",
+   "why": "Jame 37 raidės. Jis skirtas tiems, kurie jau nebeprisirenka kiškio kopūstų."
+  },
+  "V21": {
+   "t": "Ant rankų jie auga maždaug dukart greičiau nei ant kojų",
+   "why": "Tyrime rankų nagai per mėnesį paaugo apie 3,5 mm, o kojų – apie 1,6 mm.",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/19744178/"
+  },
+  "H22": {
+   "t": "Auksaplaukės ir trijų meškų pusryčiai",
+   "why": "Vienas dubuo buvo per karštas, kitas per šaltas, trečias kaip tik. Astronomai planetas, kuriose ne per karšta ir ne per šalta, vadina Auksaplaukės zona.",
+   "src": "https://en.wikipedia.org/wiki/Goldilocks_and_the_Three_Bears"
+  },
+  "V23": {
+   "t": "Graužikas, kuris maudosi ne vandenyje, o dulkėse",
+   "why": "Jo kailis toks tankus, kad šlapias ilgai nedžiūtų. Iš vieno plaukų maišelio auga kelios dešimtys plaukelių.",
+   "src": "https://en.wikipedia.org/wiki/Chinchilla"
+  },
+  "H24": {
+   "t": "Paveikslas, sudėliotas iš mažų akmenėlių ar stikliukų",
+   "why": "Romėnai taip puošė grindis. Pompėjoje prie įėjimo išliko šuo ir užrašas „Saugokis šuns“.",
+   "src": "https://en.wikipedia.org/wiki/Mosaic"
+  },
+  "V25": {
+   "t": "Egipto karalienė, gyvenusi arčiau mūsų laikų nei didžiųjų piramidžių statybų",
+   "why": "Didžioji piramidė pastatyta maždaug 2500 metų iki jos, o nuo jos mirties praėjo kiek daugiau nei 2000.",
+   "src": "https://en.wikipedia.org/wiki/Cleopatra"
+  },
+  "H26": {
+   "t": "Palmių vaisiai. Iš 2000 metų senumo jų sėklos išaugo medis",
+   "why": "Sėkla rasta Masados tvirtovėje Izraelyje, o 2005 m. pasodinta sudygo. Medis pavadintas Metušelachu.",
+   "src": "https://en.wikipedia.org/wiki/Judean_date_palm"
+  },
+  "V27": {
+   "t": "Vandens apsupti sausumos lopai: Švedijoje jų daugiausia pasaulyje",
+   "why": "Suskaičiuota daugiau kaip 200 000, bet gyvenama tik maždaug tūkstantyje.",
+   "src": "https://en.wikipedia.org/wiki/List_of_islands_of_Sweden"
+  },
+  "V28": {
+   "t": "Gyvūnas, kuris rydamas padeda sau akimis",
+   "why": "Užsimerkus akys nusileidžia žemyn ir pastumia maistą gerklės link.",
+   "src": "https://en.wikipedia.org/wiki/Frog"
+  },
+  "V29": {
+   "t": "Miestas, kuriame teikiama Nobelio taikos premija",
+   "why": "Kitos Nobelio premijos teikiamos Stokholme. Iki 1925 m. miestas vadinosi Kristianija.",
+   "src": "https://en.wikipedia.org/wiki/Oslo"
+  },
+  "H30": {
+   "t": "Plaukelių lankas virš akies, kurio „Monos Lizos“ portrete nematyti",
+   "why": "Manoma, kad Leonardas jį nutapė, bet per šimtmečius plonas dažų sluoksnis nusitrynė valant.",
+   "src": "https://en.wikipedia.org/wiki/Mona_Lisa"
+  },
+  "H31": {
+   "t": "Senovės Romos taryba, kurios pavadinimas kilęs iš lotyniško „senis“",
+   "why": "Lotyniškai senis – „senex“. Iš to paties žodžio kilo ir „senjoras“.",
+   "src": "https://en.wikipedia.org/wiki/Roman_Senate"
+  },
+  "H32": {
+   "t": "Stručio jos didesnės už smegenis",
+   "why": "Viena yra maždaug 5 cm skersmens, didžiausia tarp sausumos gyvūnų. Taip strutis plėšrūną pamato iš labai toli.",
+   "src": "https://www.livescience.com/27433-ostriches.html"
+  },
+  "V33": {
+   "t": "Dešimt taikinių boulingo tako gale",
+   "why": "Senesniame žaidime jų buvo devyni. Kai kuriose JAV valstijose devynių žaidimą dėl lažybų uždraudė, ir, pasakojama, todėl pridėtas dešimtas.",
+   "src": "https://en.wikipedia.org/wiki/Bowling_pin"
+  },
+  "V34": {
+   "t": "Muzikos užrašai, kurių neskaitė nė vienas iš „The Beatles“",
+   "why": "Dainas jie kūrė iš klausos, o orkestrui jas užrašydavo prodiuseris George’as Martinas.",
+   "src": "https://en.wikipedia.org/wiki/The_Beatles"
+  },
+  "V35": {
+   "t": "Daržovė, kurią 1995 m. NASA užaugino kosmose, o vėliau augino ir filmo „Marsietis“ herojus",
+   "why": "Jos gumbeliai užaugo erdvėlaivyje „Columbia“. NASA tada ieškojo, kuo ilgose kelionėse maitintis astronautams.",
+   "src": "https://www.pbs.org/wgbh/nova/article/spuds-crops-in-space"
+  },
+  "V36": {
+   "t": "Kalnas kriauklėje po šventinės vakarienės",
+   "why": "Indaplovė paprastai sunaudoja mažiau vandens nei plovimas rankomis po tekančia srove. Ją 1886 m. ištobulino amerikietė Josephine Cochrane.",
+   "src": "https://en.wikipedia.org/wiki/Dishwasher"
+  },
+  "H37": {
+   "t": "Javai, iš kurių daromi ir dribsniai, ir „pienas“",
+   "why": "Anglas Samuelis Johnsonas žodyne pasišaipė, kad Anglijoje jomis šeria arklius, o Škotijoje – žmones.",
+   "src": "https://en.wikipedia.org/wiki/Oat"
+  },
+  "H38": {
+   "t": "Mažas paukštis, dedantis mažyčius taškuotus kiaušinius",
+   "why": "Vieną vištos kiaušinį atstoja maždaug penki. Kiekviena patelė turi savą dėmių raštą.",
+   "src": "https://en.wikipedia.org/wiki/Japanese_quail"
+  },
+  "H39": {
+   "t": "Vokiečių šifravimo mašina, kurią įveikti padėjo Alanas Turingas",
+   "why": "Graikiškai tai mįslė. Pirmieji šifrą dar prieš karą įveikė lenkų matematikai.",
+   "src": "https://en.wikipedia.org/wiki/Enigma_machine"
+  },
+  "V40": {
+   "t": "Pirmykščių dailininkų galerija po žeme",
+   "why": "Prancūzijos Lasko piešiniams apie 17 000 metų. Lankytojų kvėpavimas juos gadino, todėl dabar rodoma kopija.",
+   "src": "https://en.wikipedia.org/wiki/Lascaux"
+  },
+  "V41": {
+   "t": "Žuvis, kuri turi plaukti visą gyvenimą, kad neuždustų",
+   "why": "Ji nepumpuoja vandens pro žiaunas, todėl jis turi tekėti pats. Kita keistenybė: jos kūnas šiltesnis už vandenį.",
+   "src": "https://en.wikipedia.org/wiki/Tuna"
+  },
+  "H42": {
+   "t": "Elektrinės varžos vienetas; be paskutinės raidės – vokiečių močiutė",
+   "why": "Vienetas pavadintas Georgo Simono Ohmo vardu. Dirbdamas mokytoju, jis pats gaminosi laidus bandymams.",
+   "src": "https://en.wikipedia.org/wiki/Ohm"
+  },
+  "H43": {
+   "t": "Jūrų gyvūnėlis: viena rūšis žnyple spragteli garsiau už šūvį",
+   "why": "Žnyplė užsidaro taip greitai, kad vandenyje susidaro burbulas. Jam sprogus grobis apsvaigsta.",
+   "src": "https://en.wikipedia.org/wiki/Alpheidae"
+  },
+  "H44": {
+   "t": "Milžiniška banga, kurią japonai pavadino „uosto banga“",
+   "why": "Atviroje jūroje žvejai jos beveik nepajusdavo, o grįžę rasdavo sugriautą uostą.",
+   "src": "https://en.wikipedia.org/wiki/Tsunami"
+  },
+  "V45": {
+   "t": "Jausminga daina apie meilę, dažnai pritariant gitarai",
+   "why": "Pavadinimas kilęs iš Ispanijos: taip vadintos dainos, dainuotos ne lotyniškai, o paprastų žmonių kalba.",
+   "src": "https://en.wikipedia.org/wiki/Romance_(music)"
+  },
+  "V46": {
+   "t": "Viesulas, kurio dažniausiai sulaukia JAV",
+   "why": "Ten jų kasmet užfiksuojama daugiau kaip tūkstantis. Šaltas sausas oras nuo kalnų susiduria su šiltu drėgnu oru nuo Meksikos įlankos.",
+   "src": "https://en.wikipedia.org/wiki/Tornado"
+  },
+  "V47": {
+   "t": "Paukštis, kurį šachtininkai nešdavosi nuodingoms dujoms aptikti",
+   "why": "Mažas paukštis dujas pajunta anksčiau už žmogų. Britai paukščius pakeitė prietaisais tik 1986 m.",
+   "src": "https://en.wikipedia.org/wiki/Sentinel_species"
+  },
+  "H48": {
+   "t": "Paauglio veido bėda, iššokanti prieš pat šventę",
+   "why": "Šokoladas dažnai kaltinamas be įrodymų. Svarbesni yra hormonai ir paveldimumas.",
+   "src": "https://en.wikipedia.org/wiki/Acne"
+  },
+  "V49": {
+   "t": "Guminė rato dalis. Daugiausia pasaulyje jų pagamina „Lego“",
+   "why": "Žaislinės, bet tikros gumos: vien 2010 m. jų pagaminta daugiau kaip 380 milijonų.",
+   "src": "https://www.guinnessworldrecords.com/world-records/100909-largest-tyre-manufacture-per-annum"
+  },
+  "H50": {
+   "t": "Žemo garso medinis pučiamasis, itališkai pavadintas ryšulio vardu",
+   "why": "Jo vamzdis perlenktas pusiau. Ištiesintas jis būtų apie du su puse metro.",
+   "src": "https://en.wikipedia.org/wiki/Bassoon"
+  },
+  "H51": {
+   "t": "Gėrimas, kuris rauginamas iš juodos duonos",
+   "why": "Jame lieka šiek tiek alkoholio, paprastai apie procentą. Pirmą kartą paminėta prieš daugiau kaip tūkstantį metų.",
+   "src": "https://en.wikipedia.org/wiki/Kvass"
+  },
+  "V52": {
+   "t": "Kario apsauga nuo kalavijo, laikoma rankoje",
+   "why": "Vikingų – medinis, su metaliniu gumbu viduryje, už kurio slėpėsi ranka.",
+   "src": "https://en.wikipedia.org/wiki/Shield"
+  },
+  "V53": {
+   "t": "Erno Rubiko galvosūkis",
+   "why": "Vengrų architektas jį sukūrė 1974 m., o pats pirmą kartą sudėliojo tik maždaug po mėnesio.",
+   "src": "https://en.wikipedia.org/wiki/Rubik's_Cube"
+  },
+  "V54": {
+   "t": "Garsas, kurį tardamas gali dainuoti plačiai išsižiojęs: A, E arba O",
+   "why": "Lietuvių abėcėlėje jų dvylika, jei skaičiuosi ir nosines. Garsas joms tariamas oro niekur neužtvėrus.",
+   "src": "https://en.wikipedia.org/wiki/Vowel"
+  },
+  "H55": {
+   "t": "Vienas filmo vaizdas: per sekundę jų prabėga 24",
+   "why": "Tiek pasirinkta atsiradus garsiniam kinui, kad garsas skambėtų švariai ir nereikėtų per daug juostos.",
+   "src": "https://en.wikipedia.org/wiki/Frame_rate"
+  },
+  "H56": {
+   "t": "Vėjo, vandens ar garo sukamas variklis",
+   "why": "Pavadinimas kilo iš lotyniško žodžio, reiškiančio sūkurį. Elektrinėse būtent ji suka generatorių.",
+   "src": "https://en.wikipedia.org/wiki/Turbine"
+  },
+  "V57": {
+   "t": "Kūno dalis, kurioje prasideda virškinimas",
+   "why": "Seilės krakmolą ima skaidyti iškart, todėl ilgai kramtoma duona tampa salsva.",
+   "src": "https://en.wikipedia.org/wiki/Digestion"
+  },
+  "H58": {
+   "t": "Žolinga Afrikos lyguma, kurioje gyvena liūtai ir žirafos",
+   "why": "Metai čia turi ne keturis laikus, o du: sausrą ir lietų.",
+   "src": "https://en.wikipedia.org/wiki/Savanna"
+  },
+  "V59": {
+   "t": "Operos numeris, per kurį solistas dainuoja vienas",
+   "why": "Itališkai šis žodis reiškia ir orą. Garsiausią Pučinio „Nessun dorma“ Lučanas Pavarotis pavertė futbolo čempionato himnu.",
+   "src": "https://en.wikipedia.org/wiki/Aria"
+  },
+  "V60": {
+   "t": "Itališkas patiekalas, kurio „havajietišką“ rūšį sugalvojo Kanadoje",
+   "why": "Ananasą 1962 m. uždėjo iš Graikijos atvykęs Samas Panopoulosas. Pavadinimą davė konservuotų ananasų prekės ženklas.",
+   "src": "https://en.wikipedia.org/wiki/Hawaiian_pizza"
+  },
+  "V61": {
+   "t": "Oranžinis baldas serialo „Draugai“ kavinėje",
+   "why": "Baldo pavadinimas kilo iš arabų kalbos, kur reiškė pakylą su kilimais ir pagalvėmis.",
+   "src": "https://en.wikipedia.org/wiki/Couch"
+  },
+  "H62": {
+   "t": "Japonijos imperatorių ___ laikoma seniausia pasaulyje",
+   "why": "Dabartinis imperatorius Naruhito yra 126-asis. Ankstyviausi valdovai greičiausiai yra legendos.",
+   "src": "https://en.wikipedia.org/wiki/Imperial_House_of_Japan"
+  },
+  "H63": {
+   "t": "Metas, kai lapai ne nusidažo geltonai, o netenka žalios spalvos",
+   "why": "Geltonų dažų lape yra visą vasarą, tik juos užgožia chlorofilas. Raudoni gaminami jau vėsiomis dienomis.",
+   "src": "https://en.wikipedia.org/wiki/Autumn_leaf_color"
+  },
+  "H64": {
+   "t": "Žiemos sporto lenta, naudota jau prieš 8000 metų",
+   "why": "Seniausios rastos Rusijoje. Jomis medžiota ir keliauta, o ne sportuota.",
+   "src": "https://en.wikipedia.org/wiki/History_of_skiing"
+  },
+  "H65": {
+   "t": "Pojūtis, kurio pačios smegenys nejaučia",
+   "why": "Jose nėra tam skirtų jutiklių, todėl kai kurios operacijos daromos pacientui nemiegant. Galvą skauda dėl aplinkinių audinių.",
+   "src": "https://en.wikipedia.org/wiki/Pain"
+  },
+  "H66": {
+   "t": "Astronautų ___ neturi trupėti, nes trupiniai skraidytų po visą stotį",
+   "why": "Todėl vietoj duonos astronautai renkasi paplotėlius. Druska ir pipirai būna skysti.",
+   "src": "https://en.wikipedia.org/wiki/Space_food"
+  },
+  "H67": {
+   "t": "Žalia sala dykumoje: didžiausiose gyvena milijonai žmonių",
+   "why": "Ji atsiranda ten, kur požeminis ar upės vanduo pasiekia dykumą. Didžiausia laikoma Nilo slėnio ir deltos žaluma Egipte.",
+   "src": "https://en.wikipedia.org/wiki/Oasis"
+  }
+ }
+}

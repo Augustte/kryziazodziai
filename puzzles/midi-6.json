@@ -1,0 +1,153 @@
+{
+ "id": "midi-6",
+ "title": "Midi Nr. 6",
+ "color": "brick",
+ "theme": {
+  "title": "Čia Lietuva",
+  "text": "Nusidažė žodžiai iš Lietuvos: trispalvė, juosta, skudučiai, ripka, litas, dvaras, linai, rugiai ir Venta. O „Antis“ pasislėpė prie paukščių.",
+  "colors": {
+   "V6": [
+    "m"
+   ],
+   "V12": [
+    "m"
+   ],
+   "H1": [
+    "m"
+   ],
+   "H8": [
+    "m"
+   ],
+   "H9": [
+    "m"
+   ],
+   "V3": [
+    "m"
+   ],
+   "V14": [
+    "m"
+   ],
+   "H15": [
+    "m"
+   ],
+   "H18": [
+    "m"
+   ]
+  }
+ },
+ "grid": [
+  ".SKUDUČIAI.",
+  "T.U.V.I.N.A",
+  "RIPKA.LITAS",
+  "I.R.R.Ė.I.P",
+  "SVARAS.ŪSAI",
+  "P...S.J...R",
+  "AULA.RUGIAI",
+  "L.I.N.O.K.N",
+  "VENTA.SLOGA",
+  "Ė.A.T.T.N.S",
+  ".HIMALAJAI."
+ ],
+ "clues": {
+  "H1": {
+   "t": "Lietuvių pučiamieji: vienas vamzdelis – vienas garsas",
+   "why": "Melodiją galima sugroti tik kartu: kiekvienas žmogus pučia savo vamzdelius savo laiku.",
+   "src": "https://www.vle.lt/straipsnis/skuduciai/"
+  },
+  "V2": {
+   "t": "Dykumų gyvūno „sandėliukas“, kuriame laikomas ne vanduo, o riebalai",
+   "why": "Visi riebalai vienoje vietoje nekaitina likusio kūno. Badaujant ji sumažėja ir nusvyra į šoną.",
+   "src": "https://en.wikipedia.org/wiki/Camel"
+  },
+  "V3": {
+   "t": "Ponų sodyba su rūmais ir parku",
+   "why": "Pakruojyje išliko vienas didžiausių tokių pastatų ansamblių Lietuvoje, su savo malūnu ir akmeniniu tiltu.",
+   "src": "https://www.lituanistika.lt/content/110179"
+  },
+  "V4": {
+   "t": "Šalis, kurios ilgis – apie 4300 km, o plotis – vidutiniškai tik apie 180 km",
+   "why": "Šiaurėje yra viena sausiausių pasaulio dykumų, o pietuose – ledynai ir pingvinai.",
+   "src": "https://en.wikipedia.org/wiki/Chile"
+  },
+  "V5": {
+   "t": "Paukštis, laikraščio melas ir Algirdo Kaušpėdo roko grupė",
+   "why": "Grupė 1987 m. garsėjo „Roko maršuose per Lietuvą“ ir šaipėsi iš sovietinės tvarkos.",
+   "src": "https://www.vle.lt/straipsnis/antis/"
+  },
+  "V6": {
+   "t": "Vėliava, kuri 1988 m. spalio 7 d. vėl iškelta Gedimino pilies bokšte",
+   "why": "Sovietmečiu už ją grėsė kalėjimas. Dabartines spalvas 1918 m. parinko Jonas Basanavičius, Tadas Daugirdas ir Antanas Žmuidzinavičius.",
+   "src": "https://en.wikipedia.org/wiki/Flag_of_Lithuania"
+  },
+  "V7": {
+   "t": "Vaistas, kurio istorija prasidėjo nuo gluosnio žievės",
+   "why": "Ja skausmą malšino jau senovėje. 1897 m. „Bayer“ chemikas pagamino medžiagą, kuri mažiau erzina skrandį.",
+   "src": "https://en.wikipedia.org/wiki/Aspirin"
+  },
+  "H8": {
+   "t": "Senovinio kaimo žaidimo diskas, kurį vyrai gainiojo lazdomis",
+   "why": "Iš šio žaidimo kilo sportas ritinis. Diskas anksčiau būdavo medinis, o dabar – kietos gumos.",
+   "src": "https://worldethnosport.org/ripka-ritinis"
+  },
+  "H9": {
+   "t": "Senas pinigas, kurį Lietuvos bankas vis dar iškeičia į eurus",
+   "why": "Kursas nesikeičia: 3,4528 už eurą. Keičiama neribotą laiką ir nemokamai.",
+   "src": "https://www.lb.lt/lt/litu-keitimas-i-eurus"
+  },
+  "H10": {
+   "t": "Britų pinigas ir beveik pusė kilogramo",
+   "why": "Kadaise jis ir reiškė tokio svorio sidabrą. Kaip svorio matas jis lygus maždaug 454 gramams.",
+   "src": "https://en.wikipedia.org/wiki/Pound_sterling"
+  },
+  "H11": {
+   "t": "Katei jie padeda nuspręsti, ar ji tilps pro plyšį",
+   "why": "Jie maždaug tokio pločio kaip kūnas ir jaučia net oro judėjimą. Todėl jų negalima kirpti.",
+   "src": "https://en.wikipedia.org/wiki/Whiskers"
+  },
+  "V12": {
+   "t": "Lietuviška austa dovana, kuria perrišami svečiai",
+   "why": "Raštai dažnai turi pavadinimus, pavyzdžiui, katpėdėlės ar rožės, o kartais įausti ir žodžiai.",
+   "src": "https://www.vle.lt/straipsnis/juosta/"
+  },
+  "H13": {
+   "t": "Iškilminga universiteto salė, kurioje teikiami diplomai",
+   "why": "Senovės Graikijoje taip vadintas kiemas priešais namą, vėliau – rūmų menė.",
+   "src": "https://en.wikipedia.org/wiki/Aula"
+  },
+  "V14": {
+   "t": "Augalai, kurie rytais žydi mėlynai, o vėliau tampa drobe",
+   "why": "Kiekvienas žiedas žydi tik vieną dieną ir dažnai nubyra iki vidurdienio. Jų pluoštas šlapias tvirtesnis nei sausas.",
+   "src": "https://en.wikipedia.org/wiki/Flax"
+  },
+  "H15": {
+   "t": "Javai, kurie iš pradžių buvo piktžolė kviečių laukuose, o dabar iš jų kepama juoda duona",
+   "why": "Ravėtojai palikdavo tik į kviečius panašius daigus, tad piktžolė pati pamažu tapo javu.",
+   "src": "https://en.wikipedia.org/wiki/Vavilovian_mimicry"
+  },
+  "V16": {
+   "t": "Šventas paveikslas arba piešinėlis kompiuterio ekrane",
+   "why": "Graikiškai šis žodis tiesiog reiškia atvaizdą.",
+   "src": "https://en.wikipedia.org/wiki/Icon"
+  },
+  "V17": {
+   "t": "Garso ženklas penklinėje",
+   "why": "Vardus „re“, „mi“, „fa“, „sol“ ir „la“ prieš tūkstantį metų sugalvojo vienuolis Gvidas iš Areco: tai lotyniško himno eilučių pradžios.",
+   "src": "https://en.wikipedia.org/wiki/Guido_of_Arezzo"
+  },
+  "H18": {
+   "t": "Lietuvoje prasidedanti upė, kurios krioklys Latvijoje – plačiausias Europoje",
+   "why": "Kuldygoje krioklio plotis siekia apie 249 metrus, o aukštis – vos porą. Pavasarį per jį šokinėja žuvys.",
+   "src": "https://en.wikipedia.org/wiki/Venta_Rapid"
+  },
+  "H19": {
+   "t": "Liga: gydoma praeina per savaitę, o negydoma – per septynias dienas",
+   "why": "Ją gali sukelti daugiau nei 200 virusų, todėl vienų visiems tinkančių skiepų nėra.",
+   "src": "https://en.wikipedia.org/wiki/Common_cold"
+  },
+  "H20": {
+   "t": "Aukščiausi pasaulio kalnai, kurie vis dar po truputį auga",
+   "why": "Indijos plokštė tebesispaudžia į Aziją, todėl kai kur kalnai per metus kyla iki centimetro. Everesto viršūnėje randama jūros gyvūnų suakmenėjusių liekanų.",
+   "src": "https://en.wikipedia.org/wiki/Himalayas"
+  }
+ }
+}

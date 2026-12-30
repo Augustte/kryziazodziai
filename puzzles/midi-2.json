@@ -5,79 +5,126 @@
  "theme": {
   "art": "tail",
   "title": "Pažvelk į uodegą",
-  "text": "Trijų žodžių gale tupi po gyvūną: stimule – mulas, garvežyje – ežys, o smegenyse – genys. Gyvūnų rasi ir kitur: užtvanką stato bebrai, o torpeda pavadinta žuvies vardu.",
+  "text": "Dviejų žodžių gale slepiasi po gyvūną: dvare tupi papūga aras, o puode zyzia uodas. Žiogas vienintelis nesislepia.",
   "colors": {
-   "H1": [
+   "H16": [
     "p",
-    3
+    2
    ],
-   "H6": [
+   "V10": [
     "p",
-    4
+    1
    ],
-   "H7": [
+   "H14": [
     "p",
-    3
+    0
    ]
   },
   "show": true
  },
  "grid": [
-  "STIMULAS",
-  "P......E",
-  "UŽTVANKA",
-  "R.O..E.N",
-  "GARVEŽYS",
-  "A.P..I.A",
-  "SMEGENYS",
-  "..D..I..",
-  "GRAIKAS."
+  "ALMA.SOL",
+  "RAMUNĖ.E",
+  ".Š.K.JAM",
+  "KANOPA.T",
+  "EI.TU.PI",
+  "L.ŽIOGAS",
+  "ERA.D.S.",
+  "T.DVARAS",
+  "OLA.SEKI"
  ],
  "clues": {
   "H1": {
-   "t": "Paskata stengtis, pavyzdžiui, premija darbe",
-   "why": "Senovės Romoje taip vadinta smaili lazda, kuria badydavo gyvulius, kad šie eitų greičiau. Vėliau žodis ėmė reikšti viską, kas skatina veikti.",
-   "src": "https://dictionary.obspm.fr/terms/stimulus/"
-  },
-  "H3": {
-   "t": "Ilgiausia bebrų pastatyta matoma net palydovo nuotraukose",
-   "why": "Ji yra Kanadoje, Vud Bafalo nacionaliniame parke, ir driekiasi 775 metrus. 1975 m. palydovo nuotraukose jos dar nebuvo.",
-   "src": "https://en.wikipedia.org/wiki/Beaver_dam"
-  },
-  "H6": {
-   "t": "Greičiausias pasaulyje 1938 m. lėkė 203 km/h",
-   "why": "Tai britų garvežys „Mallard“, angliškai – didžioji antis. Jo pasiektas garo traukos rekordas nepagerintas iki šiol.",
-   "src": "https://en.wikipedia.org/wiki/LNER_Class_A4_4468_Mallard"
-  },
-  "H7": {
-   "t": "Sveria apie 2 % kūno, bet suvartoja apie 20 % jo energijos",
-   "why": "Daug energijos jos naudoja net tada, kai ilsimės ir apie nieką ypatingo negalvojame.",
-   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC124895"
-  },
-  "H8": {
-   "t": "Atėnų gyventojas, kurio „ne“ lietuviškai reiškia „taip“",
-   "why": "Graikiškas „ναι“ tariamas „ne“, bet reiškia „taip“. O „ne“ graikiškai yra „όχι“, tariamas maždaug „ohi“.",
-   "src": "https://www.fluentin3months.com/yes-no-in-greek/"
+   "t": "___ mater – taip iškilmingai vadinama aukštoji mokykla, kurioje mokeisi",
+   "why": "Lotyniškai tai reiškia „maitinanti motina“. Žodžiu „alma“ senovės romėnai vadino ir deives, pavyzdžiui, Venerą.",
+   "src": "https://en.wikipedia.org/wiki/Alma_mater"
   },
   "V1": {
-   "t": "Riebaluose virtas kepinys, kartais su skyle viduryje",
-   "why": "Skylę esą sugalvojo šešiolikmetis jūreivis Hansonas Gregory 1847 m. Jam nepatiko, kad spurgų vidurys lieka neiškepęs, tad jį išmušė pipirinės dangteliu.",
-   "src": "https://en.wikipedia.org/wiki/Doughnut"
+   "t": "Nežinau, ___ rytoj lis"
   },
   "V2": {
-   "t": "Kino rodymas, prancūziškai pažodžiui – sėdėjimas",
-   "why": "Prancūzų „séance“ kilo iš senojo veiksmažodžio „seoir“, sėdėti. Tas pats žodis tinka ir posėdžiui, ir susitikimui su hipnotizuotoju.",
-   "src": "https://www.etymonline.com/word/seance"
+   "t": "Nosies ___ padeda nuo slogos",
+   "why": "Vienas toks – lašas. Lietaus lašas ne ašaros formos, kaip piešiama: mažas yra beveik apvalus.",
+   "src": "https://en.wikipedia.org/wiki/Drop_(liquid)"
+  },
+  "V3": {
+   "t": "Dešimtoji centimetro dalis sutrumpintai"
   },
   "V4": {
-   "t": "Povandeninis ginklas, pavadintas elektrinės žuvies vardu",
-   "why": "Lotyniškai „torpedo“ reiškia sustingimą. Taip vadinta elektrinė raja, kurios smūgis apsvaigina, o vėliau vardas atiteko ginklui.",
-   "src": "https://en.wikipedia.org/wiki/Torpedo"
+   "t": "Skirti pinigų labdarai",
+   "why": "Bendratis: ką daryti? Jis aukoja, jis aukojo."
+  },
+  "H5": {
+   "t": "Penktoji gamos nata"
   },
   "V5": {
-   "t": "Pasak mokslininkų, ji kelia daugiau streso nei neišvengiamas skausmas",
-   "why": "Londono universiteto koledžo tyrime dalyviai kartais gaudavo silpną elektros smūgį. Labiausiai jie įsitempdavo tada, kai smūgio tikimybė buvo 50 %, o ne tada, kai jis buvo tikras.",
-   "src": "https://www.ucl.ac.uk/news/2016/mar/uncertainty-can-cause-more-stress-inevitable-pain"
+   "t": "Pavasario darbas laukuose, kai grūdai beriami į žemę"
+  },
+  "V6": {
+   "t": "Tai, kas iš anksto skirta ir neišvengiama",
+   "why": "Kitaip – likimas. Žodis giminiškas veiksmažodžiui „lemti“."
+  },
+  "H7": {
+   "t": "Gėlė, kurios žiedlapius skindami buriame „myli, nemyli“",
+   "why": "Tai, kas atrodo kaip vienas žiedas, iš tikrųjų yra visas žiedynas: geltonas vidurys sudarytas iš šimtų mažyčių žiedelių.",
+   "src": "https://en.wikipedia.org/wiki/Asteraceae"
+  },
+  "H8": {
+   "t": "Tomas alkanas, tad duok ___ sumuštinį"
+  },
+  "H9": {
+   "t": "Arklio kojos galas, prie kurio kalama pasaga",
+   "why": "Jos išorė sudaryta iš keratino, tos pačios medžiagos kaip žmogaus nagai.",
+   "src": "https://en.wikipedia.org/wiki/Horse_hoof"
+  },
+  "V9": {
+   "t": "Traukinys išvyko po ___ minučių vėlavimo, tiksliai neskaičiavau",
+   "why": "Kilmininkas: ko? Keleto."
+  },
+  "V10": {
+   "t": "Indas sriubai virti",
+   "why": "Pažvelk į žodžio galą: ten zyzia uodas."
+  },
+  "H11": {
+   "t": "„___, tu ten, sustok!“"
+  },
+  "H12": {
+   "t": "„Aš ir ___ – puiki komanda“, – sakai draugui į akis"
+  },
+  "H13": {
+   "t": "Apskritimo ilgio ir skersmens santykis"
+  },
+  "V13": {
+   "t": "___ gydytojų, suaugusiajam reikia bent septynių valandų miego",
+   "why": "Tai reiškia „kaip sako“: pasak mamos, pasak kaimyno."
+  },
+  "H14": {
+   "t": "Žalias pievų griežikas, čirpiantis sparnais",
+   "why": "Patinas trina vieną priekinį sparną į kitą: ant vieno yra lyg dildė, ant kito – brauklys.",
+   "src": "https://en.wikipedia.org/wiki/Tettigoniidae"
+  },
+  "V14": {
+   "t": "Orų prognozė savaitgaliui ___ lietų"
+  },
+  "H15": {
+   "t": "Paleozojaus, mezozojaus arba kainozojaus ___"
+  },
+  "H16": {
+   "t": "Pono sodyba su rūmais, tarnais ir parku",
+   "why": "Pažvelk į žodžio galą: ten tupi aras, didelė spalvinga Pietų Amerikos papūga.",
+   "src": "https://en.wikipedia.org/wiki/Macaw"
+  },
+  "V17": {
+   "t": "Antroji gamos nata"
+  },
+  "V18": {
+   "t": "Septintoji gamos nata"
+  },
+  "H19": {
+   "t": "Tamsi ertmė uoloje, kurioje žiemoja šikšnosparniai"
+  },
+  "H20": {
+   "t": "Ar tu ___ naujienas internete?"
   }
  }
 }

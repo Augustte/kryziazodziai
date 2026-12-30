@@ -283,22 +283,28 @@ function rateBox(k) {
   const put = () => { save(fbKey(), fb); paint(); };
   const note = el('textarea', { rows: 1, placeholder: 'Pastaba (nebūtina)', 'aria-label': `Pastaba klausimui ${k.n}`, value: fb[k.text]?.n || '',
     on: { input: e => { f().n = e.target.value; put(); }, focus: () => { app.classList.add('writing'); fit(); }, blur: () => { app.classList.remove('writing'); fit(); } } });
-  const copy = el('button', { type: 'button', className: last ? 'go' : '', on: { click: () => sendRating(fb, has) } }, navigator.share ? 'Siųsti visus' : 'Kopijuoti visus');
+  const copy = el('button', { type: 'button', className: last ? 'go' : '', on: { click: () => sendRating(fb, has) } }, 'Siųsti į GitHub');
   ui.box.replaceChildren(el('div', { className: 'info' }, ...(st.done ? whyNodes(k) : [el('p', {}, 'Paaiškinimas pasirodys, kai išspręsi kryžiažodį.')])),
     el('div', { className: 'marks' }, ...bs), note,
     el('div', { className: 'marks' }, copy, el('button', { type: 'button', className: last ? '' : 'go', on: { click: () => step(1) } }, last ? 'Į pradžią' : `Kitas (${i + 2} iš ${z.words.length})`)));
   app.classList.remove('writing'); fit(); // pašalintas laukas ne visada praneša apie blur
   ui.box.scrollTop = 0; paint();
 }
-// Telefone atsidaro bendrinimo langas (Claude, paštas, žinutės), kitur tekstas nukopijuojamas.
+// Atidaro viešą „GitHub“ įrašo formą su jau surašytu tekstu; žmogui lieka ją pateikti.
+const ISSUES = 'https://github.com/Augustte/kryziazodziai/issues/new';
 async function sendRating(fb, has) {
   const list = z.words.filter(has);
   if (!list.length) return toast('Pirma įvertink bent vieną klausimą');
-  const text = [`${z.title}: mano įvertinimas`, ...list.map(k => { const x = fb[k.text];
-    return `${k.n} ${k.dir === 'H' ? 'horizontaliai' : 'vertikaliai'} „${k.text}“: ${[x.r, x.n.trim()].filter(Boolean).join(', ')}`; })].join('\n');
-  if (navigator.share) try { return await navigator.share({ text }); } catch (e) { if (e.name === 'AbortError') return; }
-  try { await navigator.clipboard.writeText(text); toast('Nukopijuota. Įklijuok Claude.'); }
-  catch { show('Įvertinimo tekstas', el('textarea', { readOnly: true, rows: 12, value: text })); }
+  const line = (k, full) => { const x = fb[k.text]; return `- ${k.key}${full ? ` „${k.text}“` : ''}: ${[x.r, x.n.trim()].filter(Boolean).join(', ')}`; };
+  const link = body => `${ISSUES}?title=${encodeURIComponent(`Įvertinimas: ${z.title}`)}&body=${encodeURIComponent(body)}`;
+  const texts = [true, false].map(full => [`${z.id}, įvertinta ${list.length} iš ${z.words.length}`, '', ...list.map(k => line(k, full))].join('\n'));
+  // Per ilgos nuorodos „GitHub“ nepriima: tada siunčiama be klausimų tekstų, o jei ir to per daug – tekstas nukopijuojamas.
+  let url = texts.map(link).find(u => u.length < 7500);
+  if (!url) {
+    try { await navigator.clipboard.writeText(texts[0]); } catch { return show('Įvertinimo tekstas', el('textarea', { readOnly: true, rows: 12, value: texts[0] })); }
+    url = link('Tekstas nukopijuotas: įklijuok jį čia.');
+  }
+  el('a', { href: url, target: '_blank', rel: 'noopener' }).click();
 }
 // Kai rašant pastabą iššoka telefono klaviatūra, viskas sutraukiama į likusį matomą plotą, kad kryžiažodis nepasislėptų.
 function fit() {

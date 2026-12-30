@@ -134,3 +134,9 @@ input,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid 
 .bubble{position:fixed;z-index:2;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));box-shadow:0 4px 18px #0005;white-space:nowrap}.home:has(.bubble:not([hidden])){padding-bottom:84px}
 .marks button[hidden]+button{grid-column:1/-1}.marks button{line-height:1.2}
 a.primary{display:block;text-align:center;text-decoration:none}
+/* Nustatymų jungiklis. */
+.setting{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;cursor:pointer}
+.setting input{appearance:none;-webkit-appearance:none;flex:none;width:52px;height:32px;margin:0;border-radius:16px;background:#8a8a94;position:relative;cursor:pointer}
+.setting input::after{content:"";position:absolute;inset:3px auto 3px 3px;width:26px;border-radius:50%;background:#fff;transition:transform .15s}
+.setting input:checked{background:#1f8a4c}.setting input:checked::after{transform:translateX(20px)}
+dialog h3{margin:20px 0 0}

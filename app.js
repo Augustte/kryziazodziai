@@ -84,7 +84,7 @@ async function home() {
       items.length > 60 ? el('p', { className: 'tally' }, `Išspręsta ${solved} iš ${items.length}`)
         : el('div', { className: 'tally', role: 'img', 'aria-label': `Išspręsta ${solved} iš ${items.length}` }, ...items.map((x, i) => el('i', { className: i < solved ? 'on' : '' }))),
       el('a', { className: 'big', href: `#${top.q.id}` }, el('div', { className: 'info' }, el('strong', {}, name(top)), el('span', {}, [top.q.theme && top.q.title, top.begun ? `${top.pr}\u00a0%` : top.note].filter(Boolean).join(', ')), el('span', { className: 'cta' }, top.go)), el('div', { className: 'pic' }, thumb(top))))),
-    el('div', { className: 'wrap body' }, installCard(), nav, out, el('button', { type: 'button', className: 'move', on: { click: transfer } }, 'Perkelti eigą į kitą įrenginį')),
+    el('div', { className: 'wrap body' }, installCard(), nav, out, el('button', { type: 'button', className: 'move', on: { click: settings } }, 'Nustatymai'), el('button', { type: 'button', className: 'move', on: { click: transfer } }, 'Perkelti eigą į kitą įrenginį')),
     (ui.send = el('button', { type: 'button', className: 'primary bubble', on: { click: sendAll } }))));
   fill(); bubble();
 }
@@ -201,7 +201,15 @@ function follow(center) {
 }
 const keep = () => { save(stateKey(z), st); draw(); };
 const go = k => { dir = k.dir; cur = k.cells.find(i => !st.v[i]) ?? k.cells[0]; draw(); };
-const step = d => { const n = z.words.length; go(z.words[(z.words.indexOf(wordAt(z, cur, dir)) + d + n) % n]); };
+// Pagal nustatymą rodyklės peršoka užpildytus žodžius. Vertinant, išsprendus arba kai tuščių žodžių nebėra, sustoja ties kiekvienu.
+const step = d => {
+  const n = z.words.length, at = z.words.indexOf(wordAt(z, cur, dir));
+  const order = z.words.map((_, j) => z.words[(at + d * (j + 1) + n * 2) % n]).slice(0, -1);
+  go((load('kz-skip', false) && !rating && order.find(k => k.cells.some(i => !st.v[i]))) || order[0]);
+};
+const skipSetting = () => el('label', { className: 'setting' }, el('span', {}, 'Rodyklės ‹ › peršoka užpildytus žodžius'),
+  el('input', { type: 'checkbox', checked: load('kz-skip', false), on: { change: e => save('kz-skip', e.target.checked) } }));
+const settings = () => show('Nustatymai', skipSetting());
 function tap(i) {
   const other = dir === 'H' ? 'V' : 'H';
   if ((i === cur && wordAt(z, i, other)) || !wordAt(z, i, dir)) dir = other;
@@ -276,7 +284,7 @@ function help() {
   const clear = b('Pradėti iš naujo', () => { if (!armed) { armed = true; clear.textContent = 'Tikrai ištrinti visas raides?'; return; } st = blank(); keep(); dlg.close(); });
   show('Pagalba', z.theme?.show && el('p', {}, `Spalvoti langeliai yra temos „${z.theme.title}“ užuomina.`), el('p', {}, '✱ ir pasviras tekstas reiškia žaismą: klausimo nereikia suprasti pažodžiui.'), el('p', {}, 'Patikrintos teisingos raidės tampa žalios ir užsirakina.'),
     el('div', { className: 'acts' }, b('Tikrinti žodį', () => check(word())), b('Tikrinti viską', () => check(all)),
-      b('Atskleisti raidę', () => reveal([cur])), b('Atskleisti žodį', () => reveal(word())), b('Atskleisti viską', () => reveal(all)), clear));
+      b('Atskleisti raidę', () => reveal([cur])), b('Atskleisti žodį', () => reveal(word())), b('Atskleisti viską', () => reveal(all)), clear), el('h3', {}, 'Nustatymai'), skipSetting());
 }
 const fbKey = () => `kz-fb:${z.id}`;
 /* Vertinimas: po vieną klausimą, o kryžiažodis su apibrauktu žodžiu lieka matomas. */

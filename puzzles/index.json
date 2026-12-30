@@ -1,5 +1,21 @@
 [
  {
+  "id": "mini-11",
+  "title": "Mini Nr. 11",
+  "size": "8 × 8",
+  "color": "sea",
+  "grid": [
+   "ARKLYS.E",
+   "NAMO.TIK",
+   "AŠ.VIEŠI",
+   "GĖDA.B.P",
+   "R.A.VISA",
+   "ALIBI.UŽ",
+   "MAN.LAMA",
+   "A.AMARAS"
+  ]
+ },
+ {
   "id": "midi-9",
   "title": "Midi Nr. 9",
   "size": "9 × 9",

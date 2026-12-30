@@ -1,0 +1,109 @@
+{
+ "id": "mini-11",
+ "title": "Mini Nr. 11",
+ "color": "sea",
+ "grid": [
+  "ARKLYS.E",
+  "NAMO.TIK",
+  "AŠ.VIEŠI",
+  "GĖDA.B.P",
+  "R.A.VISA",
+  "ALIBI.UŽ",
+  "MAN.LAMA",
+  "A.AMARAS"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Gyvūnas, kuris moka miegoti stovėdamas",
+   "why": "Jo kojos turi ypatingą sausgyslių ir raiščių sandarą, kuri neleidžia joms sulinkti. Bet giliai išsimiegoti jis vis tiek turi atsigulti.",
+   "src": "https://en.wikipedia.org/wiki/Horse"
+  },
+  "V1": {
+   "t": "Žodžių žaidimas, kai iš „siela“ padarai „liesa“",
+   "play": true,
+   "why": "Panaudojamos visos to paties žodžio raidės, tik kita tvarka.",
+   "src": "https://en.wikipedia.org/wiki/Anagram"
+  },
+  "V2": {
+   "t": "Leonardas da Vinčis savo užrašus ___ veidrodiniu raštu, iš dešinės į kairę",
+   "why": "Viena paprasta priežastis: jis buvo kairiarankis, tad taip galėjo būti patogiau.",
+   "src": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+  },
+  "V3": {
+   "t": "Tūkstantis metrų sutrumpintai"
+  },
+  "V4": {
+   "t": "Baldas, kuriame prabėga maždaug trečdalis gyvenimo"
+  },
+  "V5": {
+   "t": "Astronomas pro teleskopą ___ žvaigždes",
+   "why": "Esamasis laikas žodžio „stebėti“."
+  },
+  "V6": {
+   "t": "Lėktuvo įgula, o anksčiau – puošni karieta",
+   "why": "Žodis atėjo iš prancūzų kalbos, kur „équiper“ reiškia aprūpinti, įrengti."
+  },
+  "H7": {
+   "t": "Po pamokų vaikai grįžta ___"
+  },
+  "H8": {
+   "t": "„Man nieko nereikia, aš ___ žiūriu“, – sakai pardavėjai"
+  },
+  "V9": {
+   "t": "Vanduo bėga ___ čiaupo"
+  },
+  "H10": {
+   "t": "„___ tave myliu“, – prisipažįsta įsimylėjėlis"
+  },
+  "H11": {
+   "t": "Anūkas jau visą savaitę ___ pas močiutę",
+   "why": "Esamasis laikas žodžio „viešėti“."
+  },
+  "H12": {
+   "t": "Jausmas, nuo kurio rausta skruostai"
+  },
+  "V13": {
+   "t": "1974 m. „Eurovizijoje“ laimėjusi grupės ABBA ___ „Waterloo“",
+   "why": "Ji surinko 24 taškus ir šešiais aplenkė antrąją vietą užėmusią Italiją. Pavadinimas primena mūšį, kuriame pralaimėjo Napoleonas.",
+   "src": "https://en.wikipedia.org/wiki/Waterloo_(ABBA_song)"
+  },
+  "H14": {
+   "t": "Nuo kepamo pyrago kvepėjo ___ virtuvė"
+  },
+  "V14": {
+   "t": "Prabangus namas su sodu, dažnai prie jūros"
+  },
+  "V15": {
+   "t": "Priešingų lošimo kauliuko sienelių akučių ___ visada yra septyni",
+   "why": "Vienetas yra priešais šešetą, dvejetas – priešais penketą, trejetas – priešais ketvertą.",
+   "src": "https://en.wikipedia.org/wiki/Dice"
+  },
+  "H16": {
+   "t": "Įtariamojo įrodymas, kad nusikaltimo metu buvo kitur",
+   "why": "Lotyniškai šis žodis ir reiškia „kitur“.",
+   "src": "https://en.wikipedia.org/wiki/Alibi"
+  },
+  "V17": {
+   "t": "Nata, pagal kurią prieš koncertą derinamas orkestras"
+  },
+  "H18": {
+   "t": "Ačiū ___ dovaną!"
+  },
+  "H19": {
+   "t": "Paskolink ___ pieštuką, rytoj grąžinsiu"
+  },
+  "H20": {
+   "t": "Andų nešulinis gyvūnas, garsėjantis spjaudymusi",
+   "why": "Dažniausiai taip aiškinamasi tarpusavyje, kas bandoje svarbesnis. Gerai prižiūrima ji į žmogų spjauna retai.",
+   "src": "https://en.wikipedia.org/wiki/Llama"
+  },
+  "V21": {
+   "t": "„___ lauke lyja?“ – klausi, prieš imdamas skėtį"
+  },
+  "H22": {
+   "t": "Vabzdys, kurį skruzdėlės „melžia“ dėl saldaus skysčio",
+   "why": "Skruzdėlės paglosto jį antenomis, ir jis išskiria lašelį lipčiaus. Už tai jos saugo jį nuo priešų.",
+   "src": "https://en.wikipedia.org/wiki/Aphid"
+  }
+ }
+}

@@ -128,9 +128,9 @@ async function open(id) {
     el('button', { type: 'button', className: k === '⌫' ? 'wide' : '', 'aria-label': k === '⌫' ? 'Ištrinti' : k, disabled: k !== '⌫' && !LETTERS.includes(k), on: { click: () => (k === '⌫' ? erase() : type(k)) } }, k)))));
   app.replaceChildren(
     el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, z.title, z.theme && el('small', {}, z.theme.title)),
-      el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), el('button', { type: 'button', on: { click: rate } }, 'Vertinti'), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
-    el('div', { className: 'play-area' }, el('div', { className: 'board' }, grid, bar), lists), kb, (ui.fact = el('section', { className: 'fact', 'aria-live': 'polite' })));
-  draw();
+      el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), (ui.rate = el('button', { type: 'button', on: { click: rate } }, 'Vertinti')), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
+    el('div', { className: 'play-area' }, el('div', { className: 'board' }, grid, bar), lists, (ui.box = el('section', { className: 'ratebox', 'aria-label': 'Klausimo vertinimas' }))), kb, (ui.fact = el('section', { className: 'fact', 'aria-live': 'polite' })));
+  setRating(false);
 }
 
 function draw() {
@@ -145,6 +145,7 @@ function draw() {
   // Išsprendus klaviatūros vietoje rodomas pasirinkto klausimo paaiškinimas, o plačiame ekrane – prie kiekvieno klausimo sąraše.
   app.classList.toggle('done', st.done);
   if (st.done) ui.fact.replaceChildren(...whyNodes(word));
+  if (rating) rateBox(word);
   ui.clue.replaceChildren(el('b', {}, `${word.n} ${word.dir === 'H' ? '→' : '↓'} `), clueNode(word), ` (${word.cells.length})`);
   for (const k of z.words) {
     const b = ui.items[k.key], on = k === word;
@@ -193,6 +194,8 @@ function move(dr, dc) {
 }
 addEventListener('keydown', e => {
   if (!z || dlg.open || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.target.closest('input,textarea')) return;
+  if (rating && !e.key.startsWith('Arrow')) { if (e.key === 'Escape') setRating(false); return; }
   const k = e.key.toUpperCase(), arrows = { ARROWUP: [-1, 0], ARROWDOWN: [1, 0], ARROWLEFT: [0, -1], ARROWRIGHT: [0, 1] };
   if (k.length === 1 && LETTERS.includes(k)) type(k);
   else if (k === 'BACKSPACE') erase();
@@ -230,32 +233,58 @@ function help() {
       b('Atskleisti raidę', () => reveal([cur])), b('Atskleisti žodį', () => reveal(word())), b('Atskleisti viską', () => reveal(all)), clear));
 }
 const fbKey = () => `kz-fb:${z.id}`;
-function rate() {
-  const fb = load(fbKey(), {});
-  const rows = z.words.map(k => {
-    const f = () => (fb[k.text] ??= { r: '', n: '' }), put = () => save(fbKey(), fb);
-    const bs = [['gerai', 'Geras'], ['blogai', 'Netinka']].map(([r, t]) => el('button', { type: 'button', on: { click: () => { f().r = f().r === r ? '' : r; put(); paint(); } } }, t));
-    const paint = () => bs.forEach((x, i) => x.setAttribute('aria-pressed', fb[k.text]?.r === ['gerai', 'blogai'][i]));
-    paint();
-    return el('div', { className: 'rate' }, el('p', {}, el('b', {}, `${k.n} ${k.dir === 'H' ? '→' : '↓'} `), clueNode(k)), el('div', {}, ...bs,
-      el('input', { type: 'text', placeholder: 'Pastaba', 'aria-label': `Pastaba klausimui ${k.n}`, value: fb[k.text]?.n || '', on: { input: e => { f().n = e.target.value; put(); } } })));
-  });
-  const text = () => [`${z.title}: mano įvertinimas`, ...z.words.filter(k => fb[k.text]?.r || fb[k.text]?.n?.trim()).map(k => {
-    const x = fb[k.text]; return `${k.n} ${k.dir === 'H' ? 'horizontaliai' : 'vertikaliai'} „${k.text}“: ${[x.r, x.n.trim()].filter(Boolean).join(', ')}`; })].join('\n');
-  show('Klausimų vertinimas', el('p', {}, 'Pažymėk, kas veikia, tada nukopijuok ir įklijuok Claude.'), ...rows,
-    el('button', { type: 'button', className: 'primary', on: { click: async () => {
-      if (!text().includes('\n')) return toast('Pirma įvertink bent vieną klausimą');
-      try { await navigator.clipboard.writeText(text()); dlg.close(); toast('Įvertinimas nukopijuotas'); }
-      catch { show('Įvertinimo tekstas', el('textarea', { readOnly: true, rows: 12, value: text() })); }
-    } } }, 'Kopijuoti įvertinimą'));
+/* Vertinimas: po vieną klausimą, o kryžiažodis su apibrauktu žodžiu lieka matomas. */
+let rating = false, rated = null;
+function setRating(on) {
+  rating = on; rated = null;
+  app.classList.toggle('rating', on); app.classList.remove('writing');
+  ui.rate.textContent = on ? 'Baigti' : 'Vertinti';
+  fit(); draw();
 }
+function rate() { if (dlg.open) dlg.close(); setRating(!rating); }
+function rateBox(k) {
+  if (rated === k) return; // tas pats klausimas: neperpiešti, kad nedingtų rašoma pastaba
+  rated = k;
+  const fb = load(fbKey(), {}), f = () => (fb[k.text] ??= { r: '', n: '' }), i = z.words.indexOf(k), last = i === z.words.length - 1;
+  const has = w => fb[w.text]?.r || fb[w.text]?.n?.trim();
+  const kinds = [['gerai', 'Geras'], ['blogai', 'Netinka']];
+  const bs = kinds.map(([r, t]) => el('button', { type: 'button', on: { click: () => { f().r = f().r === r ? '' : r; put(); } } }, t));
+  const paint = () => {
+    bs.forEach((x, n) => x.setAttribute('aria-pressed', fb[k.text]?.r === kinds[n][0]));
+  };
+  const put = () => { save(fbKey(), fb); paint(); };
+  const note = el('textarea', { rows: 1, placeholder: 'Pastaba (nebūtina)', 'aria-label': `Pastaba klausimui ${k.n}`, value: fb[k.text]?.n || '',
+    on: { input: e => { f().n = e.target.value; put(); }, focus: () => { app.classList.add('writing'); fit(); }, blur: () => { app.classList.remove('writing'); fit(); } } });
+  const copy = el('button', { type: 'button', className: last ? 'go' : '', on: { click: () => sendRating(fb, has) } }, navigator.share ? 'Siųsti visus' : 'Kopijuoti visus');
+  ui.box.replaceChildren(el('div', { className: 'info' }, ...(st.done ? whyNodes(k) : [el('p', {}, 'Paaiškinimas pasirodys, kai išspręsi kryžiažodį.')])),
+    el('div', { className: 'marks' }, ...bs), note,
+    el('div', { className: 'marks' }, copy, el('button', { type: 'button', className: last ? '' : 'go', on: { click: () => step(1) } }, last ? 'Į pradžią' : `Kitas (${i + 2} iš ${z.words.length})`)));
+  app.classList.remove('writing'); fit(); // pašalintas laukas ne visada praneša apie blur
+  ui.box.scrollTop = 0; paint();
+}
+// Telefone atsidaro bendrinimo langas (Claude, paštas, žinutės), kitur tekstas nukopijuojamas.
+async function sendRating(fb, has) {
+  const list = z.words.filter(has);
+  if (!list.length) return toast('Pirma įvertink bent vieną klausimą');
+  const text = [`${z.title}: mano įvertinimas`, ...list.map(k => { const x = fb[k.text];
+    return `${k.n} ${k.dir === 'H' ? 'horizontaliai' : 'vertikaliai'} „${k.text}“: ${[x.r, x.n.trim()].filter(Boolean).join(', ')}`; })].join('\n');
+  if (navigator.share) try { return await navigator.share({ text }); } catch (e) { if (e.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(text); toast('Nukopijuota. Įklijuok Claude.'); }
+  catch { show('Įvertinimo tekstas', el('textarea', { readOnly: true, rows: 12, value: text })); }
+}
+// Kai rašant pastabą iššoka telefono klaviatūra, viskas sutraukiama į likusį matomą plotą, kad kryžiažodis nepasislėptų.
+function fit() {
+  const v = window.visualViewport, on = v && app.classList.contains('writing');
+  app.style.height = on ? `${v.height}px` : ''; app.style.transform = on && v.offsetTop ? `translateY(${v.offsetTop}px)` : '';
+}
+for (const n of ['resize', 'scroll']) window.visualViewport?.addEventListener(n, fit);
 // Temos spalvos ir paaiškinimas atsiranda tik išsprendus.
 const themeNote = () => z.theme && el('div', { className: 'themebox' }, el('h3', {}, `Tema: ${z.theme.title}`), el('p', {}, z.theme.text));
 function win() {
   const helped = Object.keys(st.shown).length;
   show('Išspręsta!', themeNote(), el('p', {}, helped ? `Atskleistų raidžių: ${helped}.` : 'Be jokios atskleistos raidės.'),
     el('button', { type: 'button', className: 'primary', on: { click: explain } }, 'Skaityti paaiškinimus'),
-    el('button', { type: 'button', className: 'second', on: { click: rate } }, 'Vertinti klausimus'));
+    el('button', { type: 'button', className: 'second', on: { click: () => { go(z.words[0]); rate(); } } }, 'Vertinti klausimus'));
 }
 // Paaiškinimai atskleidžia atsakymus, todėl rodomi tik išsprendus.
 const whyNodes = k => [el('h3', {}, k.cells.map(i => z.cells[i]).join('')), el('p', {}, k.why),
@@ -266,7 +295,7 @@ function explain() {
     el('p', { className: 'q' }, `${k.n} ${k.dir === 'H' ? '→' : '↓'} `, clueNode(k)), ...whyNodes(k).slice(1))));
 }
 
-const route = () => { if (dlg.open) dlg.close(); const id = location.hash.slice(1); /^[a-z0-9-]+$/.test(id) ? open(id) : home(); };
+const route = () => { rating = false; app.classList.remove('rating', 'writing'); fit(); if (dlg.open) dlg.close(); const id = location.hash.slice(1); /^[a-z0-9-]+$/.test(id) ? open(id) : home(); };
 addEventListener('hashchange', route); route();
 navigator.storage?.persist?.();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

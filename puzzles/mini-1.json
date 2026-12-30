@@ -1,69 +1,108 @@
 {
  "id": "mini-1",
  "title": "Mini Nr. 1",
+ "color": "plum",
  "grid": [
-  "KARDAS..",
-  "A.A.I...",
-  "M.K.D..K",
-  "PIENAS.L",
-  "A.T..ERA",
-  "STALAS.I",
-  ".....U.D",
-  "...SKOLA"
+  "VADĖ.TAS",
+  "I.U.GULI",
+  "SKOLA.G.",
+  "U.KARDAS",
+  "RŪŠIAI.M",
+  ".S.MIEGA",
+  "KALĖ.N.L",
+  "ĄSA.VAGA"
  ],
  "clues": {
   "H1": {
+   "t": "Dramblių bandai vadovauja ne patinas, o patyrusi patelė – bandos ___",
+   "why": "Dažniausiai tai vyriausia patelė, o po jos bandą perima vyriausia dukra. Suaugę patinai gyvena atskirai.",
+   "src": "https://en.wikipedia.org/wiki/Elephant"
+  },
+  "V1": {
+   "t": "Raktų ieškojai ___, o jie gulėjo kišenėje",
+   "why": "Priešingos reikšmės žodis – „niekur“."
+  },
+  "V2": {
+   "t": "„___ man ranką!“ – sakai, kai padedi kam nors atsistoti",
+   "why": "Šnekamosios kalbos žodis: taip raginame duoti tuojau pat."
+  },
+  "H3": {
+   "t": "Ne šis, o ___"
+  },
+  "V3": {
+   "t": "Ne aš, o ___"
+  },
+  "V4": {
+   "t": "Mėnesio užmokestis, kurio angliškas pavadinimas „salary“ siejamas su druska",
+   "why": "Lotyniškas žodis „salarium“ siejamas su druska, „sal“. Kodėl būtent su ja, tiksliai nežinoma, o pasakojimas, kad kariams druska mokėta, nepatvirtintas.",
+   "src": "https://en.wikipedia.org/wiki/Salary"
+  },
+  "V5": {
+   "t": "Santrumpa sistemos, kuriai priklauso metras ir kilogramas"
+  },
+  "H6": {
+   "t": "Jis nestovi ir nesėdi, o ___"
+  },
+  "V6": {
+   "t": "Jie kyla iš verdančio puodo",
+   "why": "Tikrieji vandens garai nematomi. Baltas debesėlis virš puodo – jau atvėsę smulkūs vandens lašeliai.",
+   "src": "https://en.wikipedia.org/wiki/Steam"
+  },
+  "H7": {
+   "t": "Vokiškai ji beveik sutampa su kalte: „Schulden“ ir „Schuld“",
+   "why": "Vokiškai „Schuld“ yra kaltė, o daugiskaita „Schulden“ reiškia skolas. Senoji žodžio reikšmė buvo įsipareigojimas kitam.",
+   "src": "https://yourdailygerman.com/schuld-schulden-meaning/"
+  },
+  "V8": {
+   "t": "Radai keturlapį dobilą – sakoma, kad tavęs laukia ___",
+   "why": "Vienas keturlapis tenka maždaug 5000 įprastų trilapių dobilų.",
+   "src": "https://en.wikipedia.org/wiki/Four-leaf_clover"
+  },
+  "H9": {
    "t": "Pakabinamas Damoklo puotos „šviestuvas“",
    "play": true,
    "why": "Damoklas pavydėjo Sirakūzų valdovui Dionisijui. Šis pasodino jį į sostą, o virš galvos pakabino kardą ant vieno arklio ašuto, kad parodytų, kaip jaučiasi valdovas.",
    "src": "https://en.wikipedia.org/wiki/Damocles"
   },
-  "H5": {
-   "t": "Baltas gėrimas, kurio graikiškas pavadinimas davė vardą galaktikai",
-   "why": "Graikiškai „gala“ reiškia pieną. Todėl ir angliškas Paukščių Tako pavadinimas „Milky Way“ reiškia pieno kelią.",
-   "src": "https://www.merriam-webster.com/words-at-play/word-history-of-galaxy"
+  "V10": {
+   "t": "Birželį ji ilgiausia, o gruodį – trumpiausia",
+   "why": "Vilniuje ilgiausia trunka daugiau nei 17 valandų, o trumpiausia – kiek daugiau nei septynias."
   },
-  "H7": {
-   "t": "Dinozaurų laikai – mezozojaus ___",
-   "why": "Mezozojaus era prasidėjo maždaug prieš 252 mln. metų, o baigėsi prieš 66 mln. metų didžiuoju išmirimu. Tada išnyko apie 70 % augalų ir gyvūnų rūšių.",
-   "src": "https://australian.museum/learn/dinosaurs/mesozoic-era/"
+  "V11": {
+   "t": "Juoda ir lipni medžiaga, kuria nuo vandens sandarindavo valtis",
+   "why": "Panaši medžiaga, bitumas, atrodo kieta, bet iš tiesų teka. Australijoje nuo 1927 m. vykstančiame bandyme vienas jos lašas nukrinta maždaug per dešimtmetį.",
+   "src": "https://en.wikipedia.org/wiki/Pitch_drop_experiment"
   },
-  "H8": {
-   "t": "Karaliaus Artūro riteriams – apvalus, kad visi būtų lygūs",
-   "why": "Apvalus stalas neturi galo, todėl niekas nesėdi garbingesnėje vietoje. Pirmasis jį aprašė poetas Wace’as 1155 m.",
-   "src": "https://en.wikipedia.org/wiki/Round_Table"
+  "H12": {
+   "t": "Kopūstas, brokolis ir kalafioras priklauso ne tik vienai šeimai, bet ir vienai ___",
+   "why": "Visus juos žmonės išvedė iš vieno laukinio augalo. Tik vienur rinkosi didesnius lapus, o kitur – žiedynus.",
+   "src": "https://en.wikipedia.org/wiki/Brassica_oleracea"
   },
-  "H9": {
-   "t": "Vokiškai ji beveik sutampa su kalte: „Schulden“ ir „Schuld“",
-   "why": "Vokiškai „Schuld“ yra kaltė, o daugiskaita „Schulden“ reiškia skolas. Senoji žodžio reikšmė buvo įsipareigojimas kitam.",
-   "src": "https://yourdailygerman.com/schuld-schulden-meaning/"
+  "V13": {
+   "t": "Vienas standus katės snukio plaukas",
+   "why": "Jo šaknis apsupta nervų, todėl katė jaučia net lengvą prisilietimą. Šie plaukai auga ir ant priekinių kojų.",
+   "src": "https://en.wikipedia.org/wiki/Whiskers"
   },
-  "V1": {
-   "t": "Bukas, bet dėl to neįsižeidžia",
-   "play": true,
-   "why": "Bukasis kampas yra didesnis už statųjį (90°), bet mažesnis už ištiestinį (180°)."
+  "H14": {
+   "t": "Delfinas ___ tik puse smegenų, nes kita pusė turi budėti",
+   "why": "Todėl jis gali miegoti ir kartu iškilti į paviršių įkvėpti. Taip pat miega ir kai kurie ruoniai.",
+   "src": "https://en.wikipedia.org/wiki/Unihemispheric_slow-wave_sleep"
   },
-  "V2": {
-   "t": "Kyla į kosmosą, kai suskaičiuojama atgal iki nulio",
-   "why": "Fritzo Lango filme „Moteris Mėnulyje“ sekundės skaičiuojamos nuo šešių iki „dabar“. Jis dažnai laikomas pirmuoju tokiu skaičiavimu prieš raketos startą.",
-   "src": "https://en.wikipedia.org/wiki/Woman_in_the_Moon"
+  "H15": {
+   "t": "Šuns patelė"
   },
-  "V3": {
-   "t": "Verdi opera, pirmąkart parodyta Kaire",
-   "why": "Premjera įvyko 1871 m. gruodžio 24 d. Aida yra Etiopijos princesė, patekusi į egiptiečių nelaisvę.",
-   "src": "https://en.wikipedia.org/wiki/Aida"
+  "V15": {
+   "t": "„___ veiki šįvakar?“"
   },
-  "V4": {
-   "t": "Kolumbo skaičiavimuose įsivėlusi ___ nuvedė jį į Ameriką",
-   "why": "Kolumbas supainiojo arabišką mylią su trumpesne romėniška, todėl Žemę laikė maždaug 25 % mažesne, nei ji yra. Dėl to Azija atrodė pasiekiama, o kelyje pasitaikė Amerika.",
-   "src": "https://spectrum.ieee.org/columbuss-geographical-miscalculations"
+  "V16": {
+   "t": "Šeštoji gamos nata"
   },
-  "V6": {
-   "t": "Tikrai „nieko neėmė“ iš tavo spintos",
-   "play": true,
-   "why": "Žodis labai senas: lietuvių „sesuo“, sanskrito „svasar“ ir anglų „sister“ kilo iš to paties indoeuropiečių žodžio.",
-   "src": "https://www.etymonline.com/de/word/sister"
+  "H17": {
+   "t": "Puodelio dalis, už kurios jį laikai"
+  },
+  "H18": {
+   "t": "Upės guolis arba plūgo išverstas griovelis lauke",
+   "why": "Abu žodžius sieja forma: ir upė, ir plūgas žemėje palieka ilgą įdubą."
   }
- },
- "color": "plum"
+ }
 }

@@ -4,71 +4,123 @@
  "color": "leaf",
  "theme": {
   "title": "Kūno mįslės",
-  "text": "Nusidažė nosis, ausys, nervas ir balsas: viskas, ką kasdien nešiojamės su savimi, bet retai apie tai pagalvojame.",
+  "text": "Nusidažė balsas, kasa, akis ir ausys: viskas, ką kasdien nešiojamės su savimi, bet retai apie tai pagalvojame.",
   "colors": {
-   "H1": [
+   "H2": [
     "n"
    ],
    "H7": [
     "n"
    ],
-   "V1": [
+   "H16": [
     "n"
    ],
-   "V4": [
+   "V5": [
     "n"
    ]
   }
  },
  "grid": [
-  "NOSIS..",
-  "E.E.P.B",
-  "REKLAMA",
-  "V.L.R.L",
-  "AGUONOS",
-  "S.M.A.A",
-  "..AUSYS"
+  "N.BALSAS",
+  "EŽERO.U.",
+  "M.T.KASA",
+  "IR.RYŠYS",
+  "GĖJUS.SI",
+  "AKIS.T.L",
+  ".T.ATAKA",
+  "MIŠIOS.S"
  ],
  "clues": {
-  "H1": {
-   "t": "Šuns ji tokia pat unikali kaip žmogaus piršto atspaudas",
-   "why": "Raštas ant jos odos nesikartoja, todėl pagal jį galima atpažinti pasimetusį šunį.",
-   "src": "https://www.geographyrealm.com/tracking-lost-dogs-with-their-nose-prints/"
-  },
   "V1": {
-   "t": "Kūno „laidas“, kuriuo signalas gali lėkti 400 km/h greičiu",
-   "why": "Greičiausi signalai siekia apie 120 metrų per sekundę. Bukas skausmas keliauja daug lėčiau, todėl susitrenkęs pirma pajunti smūgį, o tik paskui skauda.",
-   "src": "https://en.wikipedia.org/wiki/Nerve_conduction_velocity"
+   "t": "Bėda, dėl kurios naktį skaičiuojamos avys",
+   "why": "Oksfordo universiteto tyrime greičiau užmigo tie, kurie įsivaizdavo ramų vaizdą: paplūdimį arba krioklį.",
+   "src": "https://en.wikipedia.org/wiki/Counting_sheep"
   },
-  "V2": {
-   "t": "Negili jūros vieta. Vienoje tokioje prie Anglijos per atoslūgį žaistas kriketas",
-   "why": "Tai Gudvino smėlynai. Pirmosios žinomos rungtynės ten surengtos 1824 m., o kai vanduo sugrįždavo, aikštė dingdavo.",
-   "src": "https://en.wikipedia.org/wiki/Goodwin_Sands"
-  },
-  "V3": {
-   "t": "Lėktuvo dalis, kurioje slepiasi degalų bakas",
-   "why": "Ten degalai netrukdo keleiviams, o jų svoris padeda atsverti keliamąją jėgą, kuri lenkia šią dalį aukštyn.",
-   "src": "https://en.wikipedia.org/wiki/Aircraft_fuel_tank"
-  },
-  "V4": {
+  "H2": {
    "t": "Savas įraše skamba keistai, nes paprastai jį girdime ir per kaukolės kaulus",
    "why": "Kaulai geriau perduoda žemus garsus, todėl sau atrodome žemesnio tono. Kiti mus girdi taip, kaip skambame įraše.",
    "src": "https://en.wikipedia.org/wiki/Voice_confrontation"
   },
-  "H5": {
-   "t": "Pirmoji televizijoje truko 10 sekundžių ir siūlė laikrodžius",
-   "why": "Ją 1941 m. liepos 1 d. JAV parodė laikrodžių įmonė „Bulova“ prieš beisbolo rungtynes. Kainavo 9 dolerius.",
-   "src": "https://www.guinnessworldrecords.com/world-records/first-tv-advert"
+  "V2": {
+   "t": "Šuo mažas, ___ drąsus"
   },
-  "H6": {
-   "t": "Raudoni laukų žiedai. Pyragas su jų sėklomis gali sugadinti narkotikų testą",
-   "why": "Ant sėklų lieka morfino pėdsakų. Apsvaigti nuo pyrago neįmanoma, bet jautrus šlapimo testas gali parodyti teigiamą rezultatą.",
-   "src": "https://en.wikipedia.org/wiki/Poppy_seed"
+  "V3": {
+   "t": "„___ jau valgei?“ – klausia močiutė"
   },
-  "H7": {
+  "V4": {
+   "t": "Rudas žvėris, kuris žiemą kelis mėnesius miega ir nieko nevalgo",
+   "why": "Visą tą laiką jis nei geria, nei šlapinasi, o gyvena iš rudenį sukauptų riebalų.",
+   "src": "https://en.wikipedia.org/wiki/Hibernation"
+  },
+  "V5": {
    "t": "Kūno dalys, kurios žiogui auga ant priekinių kojų",
    "why": "Mažytės klausos plėvelės yra blauzdose, tuoj po keliais. Taip žiogas klausosi, iš kur čirpia kiti.",
    "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9519150"
+  },
+  "H6": {
+   "t": "Baikalas – giliausio pasaulyje ___ pavadinimas",
+   "why": "Giliausioje vietoje iki dugno yra 1642 metrai. Jame telpa daugiau nei penktadalis viso pasaulio neužšalusio paviršinio gėlo vandens.",
+   "src": "https://en.wikipedia.org/wiki/Lake_Baikal"
+  },
+  "H7": {
+   "t": "Ir supinti plaukai, ir insuliną gaminanti liauka",
+   "play": true,
+   "src": "https://en.wikipedia.org/wiki/Pancreas"
+  },
+  "V8": {
+   "t": "„Kas suvalgė tortą?“ – „Ne ___!“"
+  },
+  "V9": {
+   "t": "Ilgaausis, kurio ir kumelės palikuonis vadinamas mulu",
+   "why": "Mulas paveldi ištvermę, bet savų jauniklių beveik niekada nesusilaukia.",
+   "src": "https://en.wikipedia.org/wiki/Mule"
+  },
+  "H10": {
+   "t": "Romeo ___ Džuljeta"
+  },
+  "V11": {
+   "t": "Labai garsiai šaukti",
+   "why": "Bendratis: ką daryti? Jis rėkia, ji rėkė."
+  },
+  "H12": {
+   "t": "Kai jis dingsta, telefono pokalbis nutrūksta",
+   "why": "Juo vadiname ir tai, kas jungia žmones: šeimos, draugystės, meilės."
+  },
+  "V12": {
+   "t": "Didžiausios pasaulio valstybės pagrindinė tauta",
+   "why": "Jų šalis driekiasi per vienuolika laiko juostų.",
+   "src": "https://en.wikipedia.org/wiki/Russia"
+  },
+  "H13": {
+   "t": "Vyras, mylintis vyrus",
+   "why": "Angliškas žodis „gay“ kadaise reiškė tiesiog „linksmas, nerūpestingas“.",
+   "src": "https://en.wikipedia.org/wiki/Gay"
+  },
+  "V14": {
+   "t": "Ana susirgo, todėl ___ liko namie"
+  },
+  "H15": {
+   "t": "Paskutinė gamos nata prieš do"
+  },
+  "H16": {
+   "t": "Stručio ___ didesnė nei bet kurio kito sausumos stuburinio",
+   "why": "Jos skersmuo – apie 5 centimetrus.",
+   "src": "https://en.wikipedia.org/wiki/Common_ostrich"
+  },
+  "V17": {
+   "t": "Ne šitas, o ___"
+  },
+  "H18": {
+   "t": "Puolimas futbole, šachmatuose arba kare",
+   "why": "Lietuviškai galima sakyti „puolimas“ arba „antpuolis“."
+  },
+  "V19": {
+   "t": "Po ___ karto daugiau nesusitikome"
+  },
+  "H20": {
+   "t": "Katalikų pamaldos sekmadienį bažnyčioje",
+   "why": "Pavadinimas greičiausiai kilo iš lotyniškų atsisveikinimo žodžių pabaigoje: „Ite, missa est“.",
+   "src": "https://en.wikipedia.org/wiki/Mass_(liturgy)"
   }
  }
 }

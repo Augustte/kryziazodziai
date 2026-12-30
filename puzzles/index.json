@@ -1,5 +1,22 @@
 [
  {
+  "id": "midi-9",
+  "title": "Midi Nr. 9",
+  "size": "9 × 9",
+  "color": "sea",
+  "grid": [
+   "B.D.TETA.",
+   "ABEJO.ANT",
+   "R.VENA.TU",
+   "SPYNA.PER",
+   "URNA.PENI",
+   "KAI.RATAS",
+   "AŠ.JOTI.T",
+   "SOL.ŽIEMA",
+   ".MAJĖ.S.S"
+  ]
+ },
+ {
   "id": "mini-10",
   "title": "Mini Nr. 10",
   "size": "8 × 8",

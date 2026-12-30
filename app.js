@@ -156,10 +156,16 @@ async function open(id) {
       el('b', {}, k.n), el('span', {}, clueNode(k), ` (${k.cells.length})`, el('span', { className: 'inwhy' }, k.why))))))));
   const kb = el('div', { className: 'kb' }, ...['ĄČĘĖĮŠŲŪŽ', 'QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM⌫'].map(r => el('div', {}, ...[...r].map(k =>
     el('button', { type: 'button', className: k === '⌫' ? 'wide' : '', 'aria-label': k === '⌫' ? 'Ištrinti' : k, disabled: k !== '⌫' && !LETTERS.includes(k), on: { click: () => (k === '⌫' ? erase() : type(k)) } }, k)))));
+  // Dideliame tinklelyje langeliai priartinti ir slenkami, o mygtukas parodo visą kryžiažodį.
+  const large = z.w > 13, board = el('div', { className: `board${large ? ' large' : ''}` }, large ? (ui.pan = el('div', { className: 'pan' }, grid)) : grid, bar);
+  if (large) {
+    const zoom = el('button', { type: 'button', className: 'zoom', on: { click: () => { zoom.textContent = board.classList.toggle('whole') ? 'Priartinti' : 'Rodyti visą'; follow(true); } } }, 'Rodyti visą');
+    board.append(zoom);
+  } else ui.pan = null;
   app.replaceChildren(
     el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, z.title, z.theme && el('small', {}, z.theme.title)),
       el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), (ui.rate = el('button', { type: 'button', on: { click: rate } }, 'Vertinti')), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
-    el('div', { className: 'play-area' }, el('div', { className: 'board' }, grid, bar), lists, (ui.box = el('section', { className: 'ratebox', 'aria-label': 'Klausimo vertinimas' }))), kb, (ui.fact = el('section', { className: 'fact', 'aria-live': 'polite' })));
+    el('div', { className: 'play-area' }, board, lists, (ui.box = el('section', { className: 'ratebox', 'aria-label': 'Klausimo vertinimas' }))), kb, (ui.fact = el('section', { className: 'fact', 'aria-live': 'polite' })));
   setRating(false);
 }
 
@@ -176,12 +182,21 @@ function draw() {
   app.classList.toggle('done', st.done);
   if (st.done) ui.fact.replaceChildren(...whyNodes(word));
   if (rating) rateBox(word);
+  follow();
   ui.clue.replaceChildren(el('b', {}, `${word.n} ${word.dir === 'H' ? '→' : '↓'} `), clueNode(word), ` (${word.cells.length})`);
   for (const k of z.words) {
     const b = ui.items[k.key], on = k === word;
     b.className = [on && 'on', k.cells.every(i => st.v[i]) && 'full'].filter(Boolean).join(' ');
     if (on && b.offsetParent) { const p = b.closest('.lists'), y = b.offsetTop - p.offsetTop; if (y < p.scrollTop || y + b.offsetHeight > p.scrollTop + p.clientHeight) p.scrollTop = y - 40; }
   }
+}
+// Slenka didelį tinklelį tik tada, kai pasirinktas langelis artėja prie krašto arba už jo.
+function follow(center) {
+  const p = ui.pan, c = p && ui.cells[cur];
+  if (!c) return;
+  const a = p.getBoundingClientRect(), b = c.getBoundingClientRect(), edge = b.width * 1.5;
+  const by = (lo, hi, from, to) => (center || lo < from + edge || hi > to - edge ? (lo + hi - from - to) / 2 : 0);
+  p.scrollLeft += by(b.left, b.right, a.left, a.right); p.scrollTop += by(b.top, b.bottom, a.top, a.bottom);
 }
 const keep = () => { save(stateKey(z), st); draw(); };
 const go = k => { dir = k.dir; cur = k.cells.find(i => !st.v[i]) ?? k.cells[0]; draw(); };

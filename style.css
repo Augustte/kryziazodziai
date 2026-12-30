@@ -125,3 +125,8 @@ input,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid 
 /* Telefone tinklelis, klausimas ir pastaba telpa virš klaviatūros (apie 385 px), todėl jai atsidarius niekas nesislenka ir nesikeičia dydžiai. */
 @media (max-width:759px){.rating .board{flex:none;height:max(235px,calc(100dvh - 519px - env(safe-area-inset-top)))}.rating .ratebox{flex:1;max-height:none;min-height:0}.rating .ratebox .info{flex:1;min-height:40px}.rating .cluebar{height:84px}.rating .cluebar *{font-size:17px}.rating .cluebar>button:first-child,.rating .cluebar>button:last-child{font-size:28px}}
 @media (min-width:760px){.rating .play-area{flex-direction:row}.rating .ratebox{width:40%;max-width:460px;max-height:none;padding:24px 22px;gap:14px}}
+/* Didelis tinklelis (platesnis nei 13 langelių): priartintas ir slenkamas, o paspaudus mygtuką matomas visas. */
+.pan{flex:1;min-height:0;width:100%;overflow:auto;display:grid;overscroll-behavior:contain}
+.large .pan .grid{padding:6px}
+.large{position:relative}.large:not(.whole) .grid{--s:34px}.rating .large:not(.whole) .grid{--s:26px}
+.zoom{position:absolute;right:10px;bottom:90px;z-index:2;background:var(--ink);color:var(--bg);border-radius:999px;padding:0 16px;min-height:44px;font-size:15px}.rating .zoom{bottom:88px;min-height:36px;padding:0 12px;font-size:14px}

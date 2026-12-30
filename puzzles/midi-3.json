@@ -1,0 +1,78 @@
+{
+ "id": "midi-3",
+ "title": "Midi Nr. 3",
+ "color": "slate",
+ "grid": [
+  "..SPALIS.",
+  "S.T.R.N.O",
+  "PRAKAITAS",
+  "O.B.S.U.K",
+  "RUDA.RIBA",
+  "T.Ž.K.C.R",
+  "ANIMACIJA",
+  "S.A.S.J.S",
+  ".CITATA.."
+ ],
+ "clues": {
+  "H1": {
+   "t": "Mėnuo, pavadintas linų stiebų atliekų vardu",
+   "why": "Tuo metu būdavo minami linai, ir iš jų byrėdavo spaliai, sausos stiebelių dalelės.",
+   "src": "https://lt.wikipedia.org/wiki/Spalis"
+  },
+  "V1": {
+   "t": "Dviračio dalys, kurių treko dviračiai neturi",
+   "why": "Treko dviračio pedalai sukasi visada, kai sukasi ratas, tad greitį galima mažinti kojomis. Niekas negali staiga sustoti priešais kitus.",
+   "src": "https://en.wikipedia.org/wiki/Track_bicycle"
+  },
+  "V2": {
+   "t": "Ploto vienetas: sklypas 10 × 10 metrų",
+   "why": "Šimtas tokių sudaro hektarą. Futbolo aikštė užima apie 70.",
+   "src": "https://en.wikipedia.org/wiki/Hectare"
+  },
+  "V3": {
+   "t": "Nuojauta, kai žinai, bet negali paaiškinti, iš kur",
+   "why": "Psichologai sako, kad ja verta kliautis ten, kur daug patirties ir greitai matyti klaidos, pavyzdžiui, šachmatuose. Spėjant akcijų kainas ji apgauna.",
+   "src": "https://en.wikipedia.org/wiki/Intuition"
+  },
+  "V4": {
+   "t": "Virvės traukimas kadaise buvo olimpinis ___",
+   "why": "Komandos dėl medalių virvę traukė 1900–1920 m. žaidynėse. 1908 m. visus tris medalius laimėjo britai, daugiausia policininkai.",
+   "src": "https://en.wikipedia.org/wiki/Tug_of_war_at_the_Summer_Olympics"
+  },
+  "V5": {
+   "t": "Kino apdovanojimas, per karą dalytas iš gipso",
+   "why": "Trūko metalo, todėl trejus metus laureatai gaudavo nudažytas gipsines statulėles. Po karo jas galėjo iškeisti į paauksuotas.",
+   "src": "https://en.wikipedia.org/wiki/Academy_Awards"
+  },
+  "H6": {
+   "t": "Raudonas begemoto „___“ saugo jį nuo saulės",
+   "why": "Iš tikrųjų tai odos išskyros. Pradžioje jos bespalvės, o po kelių minučių parausta, sugeria saulės spindulius ir stabdo bakterijas.",
+   "src": "https://en.wikipedia.org/wiki/Hipposudoric_acid"
+  },
+  "H7": {
+   "t": "Šokolado spalva, kuri iš tiesų yra tamsi oranžinė",
+   "why": "Tokios spalvos šviesos nėra: oranžinę taip matome tik tada, kai aplinka už ją šviesesnė.",
+   "src": "https://en.wikipedia.org/wiki/Brown"
+  },
+  "H8": {
+   "t": "Greičio ___, kurios daug kur nėra Vokietijos greitkeliuose",
+   "why": "Daugiau nei pusėje greitkelių atkarpų galioja tik patarimas neviršyti 130 km/h. Kur kelias pavojingas ar vyksta darbai, greitis ribojamas ir ten.",
+   "src": "https://en.wikipedia.org/wiki/Autobahn"
+  },
+  "V9": {
+   "t": "Ji yra ir parduotuvėje, ir pilve, ir ant galvos",
+   "play": true,
+   "why": "Vienoje mokame pinigus, antra gamina insuliną, o trečia supinta iš plaukų."
+  },
+  "H10": {
+   "t": "Kino rūšis, kurioje vienai sekundei gali prireikti 24 piešinių",
+   "why": "Dažnai piešiama taupiau: tas pats piešinys rodomas du kadrus iš eilės, tad užtenka dvylikos.",
+   "src": "https://en.wikipedia.org/wiki/Animation"
+  },
+  "H11": {
+   "t": "„Elementaru, mielas Vatsonai“ – garsi ___, kurios knygų Šerlokas nepasakė",
+   "why": "Konano Doilio apsakymuose yra ir „elementaru“, ir „mano mielas Vatsonai“, bet niekada kartu. Frazę išgarsino spektakliai ir filmai.",
+   "src": "https://en.wikipedia.org/wiki/Sherlock_Holmes"
+  }
+ }
+}

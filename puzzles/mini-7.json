@@ -1,0 +1,44 @@
+{
+ "id": "mini-7",
+ "title": "Mini Nr. 7",
+ "color": "brick",
+ "grid": [
+  "KOBRA",
+  "A.L.L",
+  "KAUKĖ",
+  "T.S.J",
+  "AŠARA"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Gyvatė, kuri „šoka“ pagal fleitininko judesius, o ne pagal melodiją",
+   "why": "Gyvatė neturi išorinių ausų ir seka fleitos judesį: ji pasirengusi gintis, o ne šokti.",
+   "src": "https://en.wikipedia.org/wiki/Snake_charming"
+  },
+  "V1": {
+   "t": "Veido dalis tarp antakių ir plaukų",
+   "why": "Žmogaus kakta neįprastai aukšta ir stačia. Neandertaliečių ji buvo žema ir nuožulni, su ryškiu kaulo gūbriu virš akių.",
+   "src": "https://en.wikipedia.org/wiki/Forehead"
+  },
+  "V2": {
+   "t": "Vabzdys, kuris XIX amžiaus cirkuose tempdavo mažyčius vežimėlius",
+   "why": "Jas prie vežimėlių pririšdavo plona vielute. Šuoliui parazitė naudoja tarsi spyruoklę, todėl nušoka dešimtis kartų toliau nei jos kūno ilgis.",
+   "src": "https://en.wikipedia.org/wiki/Flea_circus"
+  },
+  "V3": {
+   "t": "Kelias tarp dviejų medžių eilių, toks kaip bukų tunelis seriale „Sostų karai“",
+   "why": "Bukų tunelis yra Šiaurės Airijoje ir vadinamas „The Dark Hedges“. Medžius XVIII a. pasodino Stuartų šeima, kad svečiai įspūdingai privažiuotų prie jų namų.",
+   "src": "https://en.wikipedia.org/wiki/Dark_Hedges"
+  },
+  "H4": {
+   "t": "Maro gydytojo ___ turėjo ilgą snapą, prikimštą kvapnių žolelių",
+   "why": "Tikėta, kad ligą platina blogas kvapas, todėl snapas veikė kaip filtras. Nuo maro nesaugojo žolelės, bet storas apdaras galėjo apsaugoti nuo blusų.",
+   "src": "https://en.wikipedia.org/wiki/Plague_doctor"
+  },
+  "H5": {
+   "t": "Sūrus lašas, kuris kosmose nenurieda skruostu, o lieka prilipęs prie akies",
+   "why": "Be svorio skystis neteka žemyn, tad prie akies kaupiasi vandens burbulas. Astronautas Chrisas Hadfieldas tai parodė vaizdo įraše.",
+   "src": "https://en.wikipedia.org/wiki/Chris_Hadfield"
+  }
+ }
+}

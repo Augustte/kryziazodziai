@@ -1,0 +1,74 @@
+{
+ "id": "mini-8",
+ "title": "Mini Nr. 8",
+ "color": "leaf",
+ "theme": {
+  "title": "Kūno mįslės",
+  "text": "Nusidažė nosis, ausys, nervas ir balsas: viskas, ką kasdien nešiojamės su savimi, bet retai apie tai pagalvojame.",
+  "colors": {
+   "H1": [
+    "n"
+   ],
+   "H7": [
+    "n"
+   ],
+   "V1": [
+    "n"
+   ],
+   "V4": [
+    "n"
+   ]
+  }
+ },
+ "grid": [
+  "NOSIS..",
+  "E.E.P.B",
+  "REKLAMA",
+  "V.L.R.L",
+  "AGUONOS",
+  "S.M.A.A",
+  "..AUSYS"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Šuns ji tokia pat unikali kaip žmogaus piršto atspaudas",
+   "why": "Raštas ant jos odos nesikartoja, todėl pagal jį galima atpažinti pasimetusį šunį.",
+   "src": "https://www.geographyrealm.com/tracking-lost-dogs-with-their-nose-prints/"
+  },
+  "V1": {
+   "t": "Kūno „laidas“, kuriuo signalas gali lėkti 400 km/h greičiu",
+   "why": "Greičiausi signalai siekia apie 120 metrų per sekundę. Bukas skausmas keliauja daug lėčiau, todėl susitrenkęs pirma pajunti smūgį, o tik paskui skauda.",
+   "src": "https://en.wikipedia.org/wiki/Nerve_conduction_velocity"
+  },
+  "V2": {
+   "t": "Negili jūros vieta. Vienoje tokioje prie Anglijos per atoslūgį žaistas kriketas",
+   "why": "Tai Gudvino smėlynai. Pirmosios žinomos rungtynės ten surengtos 1824 m., o kai vanduo sugrįždavo, aikštė dingdavo.",
+   "src": "https://en.wikipedia.org/wiki/Goodwin_Sands"
+  },
+  "V3": {
+   "t": "Lėktuvo dalis, kurioje slepiasi degalų bakas",
+   "why": "Ten degalai netrukdo keleiviams, o jų svoris padeda atsverti keliamąją jėgą, kuri lenkia šią dalį aukštyn.",
+   "src": "https://en.wikipedia.org/wiki/Aircraft_fuel_tank"
+  },
+  "V4": {
+   "t": "Savas įraše skamba keistai, nes paprastai jį girdime ir per kaukolės kaulus",
+   "why": "Kaulai geriau perduoda žemus garsus, todėl sau atrodome žemesnio tono. Kiti mus girdi taip, kaip skambame įraše.",
+   "src": "https://en.wikipedia.org/wiki/Voice_confrontation"
+  },
+  "H5": {
+   "t": "Pirmoji televizijoje truko 10 sekundžių ir siūlė laikrodžius",
+   "why": "Ją 1941 m. liepos 1 d. JAV parodė laikrodžių įmonė „Bulova“ prieš beisbolo rungtynes. Kainavo 9 dolerius.",
+   "src": "https://www.guinnessworldrecords.com/world-records/first-tv-advert"
+  },
+  "H6": {
+   "t": "Raudoni laukų žiedai. Pyragas su jų sėklomis gali sugadinti narkotikų testą",
+   "why": "Ant sėklų lieka morfino pėdsakų. Apsvaigti nuo pyrago neįmanoma, bet jautrus šlapimo testas gali parodyti teigiamą rezultatą.",
+   "src": "https://en.wikipedia.org/wiki/Poppy_seed"
+  },
+  "H7": {
+   "t": "Kūno dalys, kurios žiogui auga ant priekinių kojų",
+   "why": "Mažytės klausos plėvelės yra blauzdose, tuoj po keliais. Taip žiogas klausosi, iš kur čirpia kiti.",
+   "src": "https://en.wikipedia.org/wiki/Tettigoniidae"
+  }
+ }
+}

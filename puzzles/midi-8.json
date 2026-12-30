@@ -1,0 +1,199 @@
+{
+ "id": "midi-8",
+ "title": "Midi Nr. 8",
+ "color": "plum",
+ "theme": {
+  "title": "Seni laikai",
+  "text": "Nusidažė žodžiai iš istorijos vadovėlio. Bet praeitį turi ir kiti: bikinis, džinsai, auskaras ir net aukštakulniai.",
+  "colors": {
+   "H9": [
+    "o"
+   ],
+   "H11": [
+    "o"
+   ],
+   "H14": [
+    "o"
+   ],
+   "H15": [
+    "o"
+   ],
+   "H23": [
+    "o"
+   ],
+   "H25": [
+    "o"
+   ],
+   "V1": [
+    "o"
+   ],
+   "V2": [
+    "o"
+   ],
+   "V13": [
+    "o"
+   ],
+   "V8": [
+    "o"
+   ]
+  }
+ },
+ "grid": [
+  "RAKTAS.KAITRA",
+  "O.A.U.L.R.A.B",
+  "MARAS.ORKAITĖ",
+  "A.I.K.B.A.K.C",
+  ".CEZARIS.HALĖ",
+  "..T.R.S.V...L",
+  "GRAFAS.NINDZĖ",
+  "A...S.M.K.Ž..",
+  "MODA.BIKINIS.",
+  "Y.R.V.T.N.N.G",
+  "KRONIKA.GYSLA",
+  "L.B.Z.S.A.A.M",
+  "ATĖNAI.ESTIJA"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Jis atrakina duris ir stovi penklinės pradžioje",
+   "play": true,
+   "why": "Smuiko ženklas natose yra išpuošta raidė G: jo kilpa apsuka natos „sol“ liniją.",
+   "src": "https://en.wikipedia.org/wiki/Clef"
+  },
+  "V1": {
+   "t": "Miestas, kurio fontane kasmet susikaupia per milijoną eurų monetomis",
+   "why": "Į Trevi fontaną monetą reikia mesti per petį. Pinigus surenka miestas ir atiduoda labdarai.",
+   "src": "https://www.euronews.com/2017/04/17/tourists-toss-more-than-14m-into-rome-s-trevi-fountain"
+  },
+  "V2": {
+   "t": "Pelenės transportas, vidurnaktį virtęs moliūgu",
+   "why": "Moliūgą ir stiklinę kurpaitę į pasaką įdėjo prancūzas Charles’is Perrault 1697 m. Senesniuose variantuose jų nebuvo.",
+   "src": "https://en.wikipedia.org/wiki/Cinderella"
+  },
+  "V3": {
+   "t": "Papuošalas, kurį Šekspyras nešioja garsiausiame savo portrete",
+   "why": "Portretas kabo Londono nacionalinėje portretų galerijoje: tai pirmas jos gautas kūrinys. Ar tikrai nutapytas Šekspyras, iki galo neaišku.",
+   "src": "https://en.wikipedia.org/wiki/Chandos_portrait"
+  },
+  "H4": {
+   "t": "Vasaros karštis, nuo kurio Eifelio bokštas paaukštėja keliolika centimetrų",
+   "why": "Šylanti geležis plečiasi. Bokštas dar ir šiek tiek pasvyra, nes viena pusė būna saulėje, o kita pavėsyje.",
+   "src": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size"
+  },
+  "V5": {
+   "t": "Paryžiaus Triumfo ___: 1919 m. pro ją praskrido lėktuvas",
+   "why": "Lakūnas Charles’is Godefroy praskrido slapta. Sparnams iš šonų liko vos po kelis metrus.",
+   "src": "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+  },
+  "V6": {
+   "t": "Karo priešingybė. 1896 m. Zanzibare ji grįžo po 38 minučių",
+   "why": "Britų laivai apšaudė sultono rūmus, ir trumpiausias istorijoje karas baigėsi nepraėjus nė valandai.",
+   "src": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+  },
+  "V7": {
+   "t": "Lietuviška turi 32 raides, o havajiečių – vos 13",
+   "why": "Todėl havajiečių žodžiuose tie patys garsai nuolat kartojasi, kaip žodyje „aloha“.",
+   "src": "https://en.wikipedia.org/wiki/Hawaiian_alphabet"
+  },
+  "V8": {
+   "t": "Piratų turtas, kurio jie beveik niekada neužkasdavo",
+   "why": "Grobį piratai greitai išleisdavo. Žemėlapį su kryžiuku išgarsino Roberto Luiso Stivensono romanas.",
+   "src": "https://en.wikipedia.org/wiki/Buried_treasure"
+  },
+  "H9": {
+   "t": "Liga, kuri XIV amžiuje pražudė bent trečdalį Europos",
+   "why": "Ją platino blusos, o gal ir utėlės. Darbininkų liko tiek mažai, kad daug kur pakilo jų atlyginimai.",
+   "src": "https://en.wikipedia.org/wiki/Black_Death"
+  },
+  "H10": {
+   "t": "Viryklės dalis, kurios durelių geriau neatidaryti, kol kyla biskvitas",
+   "why": "Staiga atvėsus burbuliukai tešloje susitraukia. Jei tešla dar nesukepusi, kepinys subliūkšta.",
+   "src": "https://en.wikipedia.org/wiki/Oven"
+  },
+  "H11": {
+   "t": "Julijus ___ garsiųjų salotų nei ragavo, nei išrado",
+   "why": "Jas apie 1924 m. Meksikoje sugalvojo restorano savininkas, italas Cesare Cardini.",
+   "src": "https://en.wikipedia.org/wiki/Caesar_salad"
+  },
+  "H12": {
+   "t": "Didelė dengta patalpa turgui arba gamyklos cechui",
+   "why": "Vilniaus dengtas turgus, vadinamas šiuo žodžiu, pastatytas 1906 m. Jo metalinę konstrukciją suprojektavo Vaclovas Michnevičius.",
+   "src": "https://openhousevilnius.lt/2019-en/buildings/hales-turgus"
+  },
+  "V13": {
+   "t": "Šiaurės karys, kuris šalmo su ragais nenešiojo",
+   "why": "Tokius šalmus XIX a. išpopuliarino Vagnerio operų kostiumai. Rastas ne vienas šių karių šalmas, bet visi be ragų.",
+   "src": "https://en.wikipedia.org/wiki/Horned_helmet"
+  },
+  "H14": {
+   "t": "Ir Drakulos, ir Montekristo titulas",
+   "why": "Šis titulas žemesnis už kunigaikščio, bet aukštesnis už barono. Angliškai „county“, apygarda, kilo iš panašaus žodžio.",
+   "src": "https://en.wikipedia.org/wiki/Count"
+  },
+  "V14": {
+   "t": "1914 m. Fordo ___ automobilį surinkdavo maždaug per pusantros valandos",
+   "why": "Prieš konvejerį tam reikėjo daugiau nei 12 valandų. Mintį iš dalies įkvėpė skerdyklos, kur darbas keliavo pas darbininką.",
+   "src": "https://en.wikipedia.org/wiki/Ford_Model_T"
+  },
+  "H15": {
+   "t": "Japonų šnipas, kuris dažniau persirengdavo valstiečiu, nei vilkėdavo juodai",
+   "why": "Juodas apdaras atkeliavo iš teatro: taip vilkėdavo scenos darbininkai, kurių žiūrovai sutardavo nematyti.",
+   "src": "https://en.wikipedia.org/wiki/Ninja"
+  },
+  "V16": {
+   "t": "Kelnės, kurias darbininkams sutvirtino varinėmis kniedėmis",
+   "why": "Siuvėjas Jacobas Davisas pasikvietė audinių pardavėją Levi Straussą, ir 1873 m. jie gavo patentą.",
+   "src": "https://en.wikipedia.org/wiki/Jeans"
+  },
+  "V17": {
+   "t": "Didžioji kinų siena matoma iš Mėnulio? Tai ___",
+   "why": "Siena ilga, bet siaura. Iš Mėnulio ją įžiūrėti būtų tas pats, kas matyti plauką iš kelių kilometrų.",
+   "src": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+  },
+  "H18": {
+   "t": "Aukštakulniai vyrams XVII amžiuje buvo tikra ___",
+   "why": "Kulnas į Europą atėjo su persų raiteliais: jis padėjo laikytis balnakilpėse. Liudvikas XIV mėgo raudonus.",
+   "src": "https://en.wikipedia.org/wiki/High-heeled_shoe"
+  },
+  "V19": {
+   "t": "Audinys, iš kurio siūtos burės ir ant kurio tapomi paveikslai",
+   "why": "Venecijoje burių gamintojų netrūko, o drėgname ore freskos greitai trupėjo. Todėl dailininkai ten anksti perėjo prie šio audinio.",
+   "src": "https://en.wikipedia.org/wiki/Canvas"
+  },
+  "H20": {
+   "t": "Maudymosi kostiumėlis, pavadintas atominių bandymų vietos vardu",
+   "why": "Jį 1946 m. liepą pristatė Louis Réard’as, praėjus kelioms dienoms po bandymo Bikinio atole. Kūrėjas tikėjosi tokio pat sprogimo.",
+   "src": "https://en.wikipedia.org/wiki/Bikini"
+  },
+  "V21": {
+   "t": "Leidimas atvykti į svetimą šalį, klijuojamas arba spaudžiamas į pasą",
+   "why": "Lotyniškai „charta visa“ – patikrintas dokumentas. Dar XX a. pradžioje daug kur Europoje buvo galima keliauti ir be paso.",
+   "src": "https://en.wikipedia.org/wiki/Travel_visa"
+  },
+  "V22": {
+   "t": "Trečioji graikų raidė, kuria pavadinti pavojingi spinduliai",
+   "why": "Pirmosios dvi raidės, alfa ir beta, taip pat žymi spinduliuotę. Šią prasčiausiai sulaiko kliūtys: prireikia švino ar storo betono.",
+   "src": "https://en.wikipedia.org/wiki/Gamma_ray"
+  },
+  "H23": {
+   "t": "Istorija, surašyta metai po metų",
+   "why": "Lietuviai turi Bychovco: ją rado dvarininko Bychovco bibliotekoje, o originalas vėliau dingo.",
+   "src": "https://en.wikipedia.org/wiki/Bychowiec_Chronicle"
+  },
+  "H24": {
+   "t": "Po oda atrodo melsva, nors kraujas joje raudonas",
+   "why": "Mėlyna kraujo spalva – apgaulė: ją sukuria tai, kaip oda praleidžia ir atspindi šviesą.",
+   "src": "https://en.wikipedia.org/wiki/Vein"
+  },
+  "H25": {
+   "t": "Miestas, kuriame senovėje pareigūnus rinko burtais",
+   "why": "Graikai manė, kad burtai teisingesni už rinkimus, kuriuos laimi turtingi. Tam naudotas akmeninis įrenginys su plyšiais kortelėms.",
+   "src": "https://en.wikipedia.org/wiki/Kleroterion"
+  },
+  "H26": {
+   "t": "Valstybė, pirmoji pasaulyje visiems rinkėjams leidusi balsuoti internetu",
+   "why": "Tai buvo 2005 m. savivaldos rinkimai. Balsą galima pakeisti: skaičiuojamas paskutinis.",
+   "src": "https://en.wikipedia.org/wiki/Electronic_voting_in_Estonia"
+  }
+ }
+}

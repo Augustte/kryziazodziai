@@ -1,0 +1,80 @@
+{
+ "id": "mini-9",
+ "title": "Mini Nr. 9",
+ "color": "plum",
+ "theme": {
+  "title": "Prie stalo",
+  "text": "Nusidažė tai, ką galima įsidėti į lėkštę ar į padažą. Kiti du žodžiai irgi susiję su maistu: Latvijoje valgomi pilkieji žirniai, o kaip vaistai kadaise parduotas kečupas.",
+  "colors": {
+   "H1": [
+    "n"
+   ],
+   "H6": [
+    "m"
+   ],
+   "H7": [
+    "n"
+   ],
+   "H8": [
+    "m"
+   ],
+   "V4": [
+    "o"
+   ],
+   "V5": [
+    "o"
+   ]
+  }
+ },
+ "grid": [
+  ".SLYVA.",
+  "A.A.A.S",
+  "CITRINA",
+  "T.V.S.L",
+  "AVIETĖS",
+  "S.J.A.A",
+  ".KARIS."
+ ],
+ "clues": {
+  "H1": {
+   "t": "Vaisius, iš kurio varoma šlivovica",
+   "why": "Gėrimo pavadinimas ir reiškia šį vaisių. Serbijoje jo gamybos papročiai 2022 m. įrašyti į UNESCO paveldo sąrašą.",
+   "src": "https://en.wikipedia.org/wiki/Slivovitz"
+  },
+  "V2": {
+   "t": "Šalis, kurioje per Kalėdas valgomi pilkieji žirniai su spirgais",
+   "why": "Pasak papročio, žirnius reikia suvalgyti visus, kad kitais metais nebūtų ašarų.",
+   "src": "https://3seaseurope.com/the-celebrated-gray-peas-of-latvia/"
+  },
+  "V3": {
+   "t": "XIX amžiaus Amerikoje pomidorų kečupu prekiauta kaip ___ nuo nevirškinimo (daugiskaita)",
+   "why": "Gydytojas Johnas Cookas Bennettas 1834 m. pomidorus skelbė gydant viduriavimą ir nevirškinimą. Netrukus pardavinėtos net pomidorų piliulės.",
+   "src": "https://www.mentalfloss.com/food/when-tomatoes-were-marketed-medicine"
+  },
+  "V4": {
+   "t": "Rūgštus skystis, kuriame kiaušinio lukštas ištirpsta per parą ar dvi",
+   "why": "Rūgštis suardo kalcį ir virsta burbuliukais. Lieka minkštas kiaušinis su plona plėvele, kurį galima švelniai pamėtyti.",
+   "src": "https://en.wikipedia.org/wiki/Vinegar"
+  },
+  "V5": {
+   "t": "Ir aštrus meksikietiškas padažas, ir šokis",
+   "why": "Ispaniškai tai tiesiog „padažas“. Šokio muzika taip pavadinta Niujorke, kur susimaišė kubietiški ir kiti ritmai.",
+   "src": "https://en.wikipedia.org/wiki/Salsa_music"
+  },
+  "H6": {
+   "t": "Vaisius, kurio sultys tinka nematomam rašalui",
+   "why": "Išdžiūvusių sulčių nematyti, bet pašildžius popierių jos paruduoja. Per Pirmąjį pasaulinį karą taip rašė šnipai.",
+   "src": "https://en.wikipedia.org/wiki/Invisible_ink"
+  },
+  "H7": {
+   "t": "Uogos, kurių skonį primenanti medžiaga aptikta Paukščių Tako centre",
+   "why": "Tai etilo formiatas. 2009 m. jo aptiko dujų debesyje Šaulio žvaigždyno kryptimi. Ši medžiaga primena ir romo kvapą.",
+   "src": "https://en.wikipedia.org/wiki/Sagittarius_B2"
+  },
+  "H8": {
+   "t": "Indiškas patiekalas, kurio prieskonių miltelius išpopuliarino britai",
+   "why": "Indijoje prieskonius kiekvienam patiekalui maišo atskirai. Gatavą mišinį pradėjo pardavinėti britams, norėjusiems to paties skonio namuose.",
+   "src": "https://en.wikipedia.org/wiki/Curry_powder"
+  }
+ }
+}

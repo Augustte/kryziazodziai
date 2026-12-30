@@ -1,0 +1,156 @@
+{
+ "id": "midi-7",
+ "title": "Midi Nr. 7",
+ "color": "sea",
+ "theme": {
+  "title": "Kas tai sugalvojo?",
+  "text": "Nusidažė žmonių išradimai: nuo 50 000 metų senumo adatos iki lagamino su ratukais, kuris atsirado tik po kelionės į Mėnulį.",
+  "colors": {
+   "H1": [
+    "n"
+   ],
+   "H9": [
+    "n"
+   ],
+   "H15": [
+    "n"
+   ],
+   "H19": [
+    "n"
+   ],
+   "H20": [
+    "n"
+   ],
+   "V6": [
+    "n"
+   ],
+   "V2": [
+    "n"
+   ],
+   "V3": [
+    "n"
+   ],
+   "V17": [
+    "n"
+   ],
+   "V7": [
+    "n"
+   ]
+  }
+ },
+ "grid": [
+  ".BANKNOTAS.",
+  "S.D.R.Ž.L.L",
+  "PRAHA.KNYGA",
+  "A.T.N.A.V.G",
+  "URANAS.GAMA",
+  "S...S.K...M",
+  "TEMA.ŠARVAI",
+  "U.A.S.U.O.N",
+  "VERBA.LENTA",
+  "Ė.T.G.A.I.S",
+  ".DINAMITAS."
+ ],
+ "clues": {
+  "H1": {
+   "t": "Popierinis pinigas, kuris iš tiesų pagamintas iš medvilnės",
+   "why": "Dėl to eurai atlaiko net skalbyklę. Medvilnės pluoštas tvirtesnis už medienos.",
+   "src": "https://en.wikipedia.org/wiki/Euro_banknotes"
+  },
+  "V2": {
+   "t": "Siuvimo įrankis: seniausiam radiniui apie 50 000 metų",
+   "why": "Ji rasta Denisovos oloje Sibire, padaryta iš paukščio kaulo ir jau turi skylutę siūlui.",
+   "src": "https://en.wikipedia.org/wiki/Denisova_Cave"
+  },
+  "V3": {
+   "t": "Statybų milžinas, kurio pavadinimas kilęs iš gervės",
+   "why": "Vokiečiai kėlimo įrenginį pavadino panašiai kaip šį paukštį, nes abu turi ilgą kaklą. Beje, ir lietuviškai jį galima vadinti gerve.",
+   "src": "https://en.wikipedia.org/wiki/Crane_(machine)"
+  },
+  "V4": {
+   "t": "Ūkio gyvūnas, kurio akių vyzdžiai – stačiakampiai",
+   "why": "Gulsti vyzdžiai leidžia plačiai matyti aplinką ir laiku pastebėti plėšrūną. Ganantis akys pasisuka taip, kad vyzdys liktų lygiagretus žemei.",
+   "src": "https://en.wikipedia.org/wiki/Goat"
+  },
+  "V5": {
+   "t": "Krūmas, kurio kekėse ieškoma laimingo penkialapio žiedelio",
+   "why": "Paprastai žiedelis turi keturis lapelius. Radus penkis, reikia sugalvoti norą, o kai kas tokį žiedą ir suvalgo.",
+   "src": "https://en.wikipedia.org/wiki/Syringa_vulgaris"
+  },
+  "V6": {
+   "t": "Vieta, kur gimsta knygos ir laikraščiai",
+   "why": "Vilniuje pirmąją apie 1522 m. įkūrė Pranciškus Skorina. Tai buvo pirmoji visoje Lietuvos Didžiojoje Kunigaikštystėje.",
+   "src": "https://en.wikipedia.org/wiki/Francysk_Skaryna"
+  },
+  "V7": {
+   "t": "Kelioninis daiktas, kuris ratukus gavo tik po žmogaus kelionės į Mėnulį",
+   "why": "Mėnulyje išsilaipinta 1969 m., o Bernardas Sadow ratukų patentą gavo 1972 m. Parduotuvės iš pradžių netikėjo, kad kas nors pirks.",
+   "src": "https://en.wikipedia.org/wiki/Suitcase"
+  },
+  "H8": {
+   "t": "Miestas, kurio astronominis laikrodis eina nuo 1410 metų",
+   "why": "Tai seniausias pasaulyje veikiantis astronominis laikrodis. Kas valandą pro jo langelius praeina apaštalai.",
+   "src": "https://en.wikipedia.org/wiki/Prague_astronomical_clock"
+  },
+  "H9": {
+   "t": "Įprasta kalėdinė dovana Islandijoje, kurią daug kas pradeda skaityti dar tą patį vakarą",
+   "why": "Paprotys prasidėjo per karą: popierius buvo viena iš nedaugelio neribojamų prekių. Leidyklos didžiąją dalį naujienų išleidžia rudenį.",
+   "src": "https://visiticeland.com/article/book-flood"
+  },
+  "H10": {
+   "t": "Planeta, kuri sukasi paguldyta ant šono",
+   "why": "Manoma, kad ją parvertė smūgis su Žemės dydžio kūnu. Vienas polius maždaug 42 metus apšviestas, paskui tiek pat tamsus.",
+   "src": "https://en.wikipedia.org/wiki/Uranus"
+  },
+  "H11": {
+   "t": "Do, re, mi, fa, sol, la, si",
+   "why": "Tai garsai, sustatyti iš eilės kaip laipteliai. Pradedantieji pianistai ją groja kasdien, kad pramankštintų pirštus.",
+   "src": "https://en.wikipedia.org/wiki/Scale_(music)"
+  },
+  "V12": {
+   "t": "Kūno dalys, kurių kūdikis turi daugiau nei suaugęs",
+   "why": "Gimstame turėdami apie 270, o užaugus lieka 206: dalis jų suauga.",
+   "src": "https://en.wikipedia.org/wiki/Human_skeleton"
+  },
+  "H13": {
+   "t": "Elektroninio laiško eilutė tarp gavėjo adreso ir teksto",
+   "why": "Pirmąjį elektroninį laišką tarp dviejų kompiuterių 1971 m. išsiuntė Ray’us Tomlinsonas. Jis parinko ir ženklą @.",
+   "src": "https://en.wikipedia.org/wiki/Email"
+  },
+  "V14": {
+   "t": "Sūnaus žmona",
+   "why": "Vyro tėvai jai yra anyta ir šešuras, o žmonos tėvai vyrui – uošvė ir uošvis. Lietuvių kalba šiuos giminaičius skiria, o anglų – ne.",
+   "src": "https://www.vle.lt/straipsnis/marti/"
+  },
+  "H15": {
+   "t": "Riterio apranga, su kuria buvo galima ir bėgti, ir versti kūlį",
+   "why": "Pilnas komplektas svėrė apie 15–25 kg, o svoris paskirstytas per visą kūną. Kad riterį ant arklio kėlė kranu, yra prasimanymas.",
+   "src": "https://en.wikipedia.org/wiki/Plate_armour"
+  },
+  "V16": {
+   "t": "Vieta, iš kurios Archimedas esą išbėgo šaukdamas „Eureka!“",
+   "why": "Pasakojama, kad išsiliejęs vanduo jam pakišo mintį, kaip išmatuoti karūnos tūrį. Pats Archimedas to niekur neparašė.",
+   "src": "https://en.wikipedia.org/wiki/Eureka_(word)"
+  },
+  "V17": {
+   "t": "Drabužio užsegtukas, vyrams ir moterims siuvamas skirtingose pusėse",
+   "why": "Viena versija: turtingas moteris rengdavo tarnaitės, tad joms užsegti turėjo būti patogu iš priekio. Tikrosios priežasties niekas nežino.",
+   "src": "https://www.smithsonianmag.com/smart-news/heres-why-mens-and-womens-clothes-button-opposite-sides-180957361/"
+  },
+  "H18": {
+   "t": "Vilniaus krašto džiovintų gėlių puokštė sekmadieniui prieš Velykas",
+   "why": "Jos rišamos iš dešimčių augalų, kurie renkami ir džiovinami visą vasarą. Puokštes parduoda Kaziuko mugėje.",
+   "src": "https://en.wikipedia.org/wiki/Kaziuko_mug%C4%97"
+  },
+  "H19": {
+   "t": "Ant jos klasėje rašoma kreida: iš pradžių buvo juoda, vėliau žalia",
+   "why": "Pirmosios buvo iš skalūno, tamsaus akmens. Žalia akims malonesnė ir mažiau blizga.",
+   "src": "https://en.wikipedia.org/wiki/Blackboard"
+  },
+  "H20": {
+   "t": "Sprogmuo, praturtinęs Nobelio premijų įkūrėją",
+   "why": "Alfredas Nobelis jį užpatentavo 1867 m. Testamentu didžiąją turto dalį jis paliko premijoms.",
+   "src": "https://en.wikipedia.org/wiki/Dynamite"
+  }
+ }
+}

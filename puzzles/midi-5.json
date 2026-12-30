@@ -1,0 +1,153 @@
+{
+ "id": "midi-5",
+ "title": "Midi Nr. 5",
+ "color": "night",
+ "theme": {
+  "title": "Ša, koncertas!",
+  "text": "Nusidažė dešimt muzikos žodžių: instrumentai, natos, stilius ir spektaklis. Dar du žodžiai muzikiniai tik iš klausimo: nugarą publikai rodo dirigentas, o pavasarį sukūrė Vivaldis.",
+  "colors": {
+   "H1": [
+    "o"
+   ],
+   "H8": [
+    "o"
+   ],
+   "V4": [
+    "o"
+   ],
+   "V17": [
+    "o"
+   ],
+   "H9": [
+    "n"
+   ],
+   "H10": [
+    "n"
+   ],
+   "H13": [
+    "n"
+   ],
+   "H18": [
+    "n"
+   ],
+   "V6": [
+    "n"
+   ]
+  }
+ },
+ "grid": [
+  ".TROMBONAS.",
+  "P.Y.U.B.R.P",
+  "ALTAS.OPERA",
+  "R.A.Ė.J.N.P",
+  "TRIO.NUGARA",
+  "I...V.S...R",
+  "TEMPAS.ŪDRA",
+  "Ū.A.P.A.Ū.C",
+  "REGIS.RĖMAI",
+  "A.M.V.F.A.S",
+  ".PAVASARIS."
+ ],
+ "clues": {
+  "H1": {
+   "t": "Varinis pučiamasis, kurio garsą keičia ištraukiamas vamzdis",
+   "why": "Kuo toliau ištrauktas vamzdis, tuo žemesnis garsas. Dauguma kitų varinių turi mygtukus, vadinamus ventiliais.",
+   "src": "https://en.wikipedia.org/wiki/Trombone"
+  },
+  "V2": {
+   "t": "Kryptis, kurioje saulė tiksliai pateka tik du kartus per metus",
+   "why": "Taip būna per lygiadienius. Vasarą Lietuvoje saulė pateka gerokai arčiau šiaurės, o žiemą – pietų.",
+   "src": "https://en.wikipedia.org/wiki/Equinox"
+  },
+  "V3": {
+   "t": "Vabzdys, kuris skonį jaučia kojomis",
+   "why": "Nutūpusi ant torto ji iškart žino, ar verta valgyti: ant kojų yra skonio jutikliai. Todėl ji ir trina jas, kad nusivalytų.",
+   "src": "https://en.wikipedia.org/wiki/Housefly"
+  },
+  "V4": {
+   "t": "Medinis pučiamasis, pagal kurį prieš koncertą derinasi orkestras",
+   "why": "Jis pagroja natą „la“. Šio instrumento garsas skvarbus ir pastovus, todėl kitiems lengva jį girdėti.",
+   "src": "https://en.wikipedia.org/wiki/Oboe"
+  },
+  "V5": {
+   "t": "Varžybų aikštė, kurios pavadinimas lotyniškai reiškia smėlį",
+   "why": "Smėlis gladiatorių kovose sugerdavo kraują.",
+   "src": "https://en.wikipedia.org/wiki/Arena"
+  },
+  "V6": {
+   "t": "Dirigento natos, kuriose surašyta, ką groja visas orkestras",
+   "why": "Muzikantas mato tik savo eilutę, o dirigentas – visas iš karto, kartais daugiau nei dvidešimt.",
+   "src": "https://en.wikipedia.org/wiki/Sheet_music"
+  },
+  "V7": {
+   "t": "Įkyrus žvaigždžių fotografas, pavadintas filmo veikėjo vardu",
+   "why": "Federiko Felinio filme „Saldus gyvenimas“ (1960) fotografo pavardė buvo Paparaco.",
+   "src": "https://en.wikipedia.org/wiki/Paparazzi"
+  },
+  "H8": {
+   "t": "Didesnis smuiko brolis, apie kurį muzikantai kuria anekdotus",
+   "why": "Vienas jų: kaip apsaugoti smuiką nuo vagių? Įdėti jį į šio instrumento dėklą.",
+   "src": "https://en.wikipedia.org/wiki/Viola"
+  },
+  "H9": {
+   "t": "Spektaklis, kuriame net mirdami veikėjai dainuoja",
+   "why": "Pirmosios parašytos Italijoje apie 1600 m.: norėta atkurti senovės graikų teatrą, kuriame, kaip manyta, tekstas buvo dainuojamas.",
+   "src": "https://en.wikipedia.org/wiki/Opera"
+  },
+  "H10": {
+   "t": "Muzikos ansamblis, kuriuo ABBA virstų netekusi vieno nario",
+   "why": "Žodis atėjo iš italų kalbos. ABBA buvo dvi poros, o pavadinimą sudaro pirmosios narių vardų raidės.",
+   "src": "https://en.wikipedia.org/wiki/ABBA"
+  },
+  "H11": {
+   "t": "Kūno dalis, kurią dirigentas visą koncertą rodo publikai",
+   "why": "Žiūrėti turi į orkestrą. XIX a. pradžioje kai kurie dirigentai dar stovėdavo veidu į publiką, nes atsukti jai šią kūno dalį buvo nemandagu.",
+   "src": "https://en.wikipedia.org/wiki/Conducting"
+  },
+  "V12": {
+   "t": "Dryžuotas vabzdys, kuris lizdą lipdo iš savo paties popieriaus",
+   "why": "Jis nugraužia medienos ir sumaišo su seilėmis. XVIII a. tai stebėjęs mokslininkas pasiūlė popierių gaminti iš medžio.",
+   "src": "https://en.wikipedia.org/wiki/Paper_wasp"
+  },
+  "H13": {
+   "t": "Kūrinio greitis: dainos „Stayin’ Alive“ jis tinka širdies masažui",
+   "why": "Krūtinę reikia spausti 100–120 kartų per minutę, o daina turi apie 104 dūžius.",
+   "src": "https://en.wikipedia.org/wiki/Stayin'_Alive"
+  },
+  "V14": {
+   "t": "Lava, kol ji dar po žeme",
+   "why": "Išsiveržusi ji tampa lava. Lėtai atvėsusi giliai po žeme virsta granitu.",
+   "src": "https://en.wikipedia.org/wiki/Magma"
+  },
+  "H15": {
+   "t": "Jūrinė ___ miega ant nugaros ir kartais laiko draugę už letenos",
+   "why": "Taip gyvūnai nenuplaukia vienas nuo kito. Dar jie įsivynioja į jūros dumblius lyg į inkarą.",
+   "src": "https://en.wikipedia.org/wiki/Sea_otter"
+  },
+  "V16": {
+   "t": "Balti jie virš Vatikano praneša, kad išrinktas popiežius",
+   "why": "Juodi reiškia, kad balsuoti teks dar kartą. Kad nekiltų painiavos, prie degančių biuletenių dedama spalvą suteikiančių medžiagų.",
+   "src": "https://en.wikipedia.org/wiki/Conclave"
+  },
+  "V17": {
+   "t": "Instrumentas, kurį rasi ir orkestre, ir Airijos herbe",
+   "why": "Koncertinė turi 47 stygas ir septynis pedalus. „Guinness“ tą patį simbolį naudojo anksčiau, todėl valstybė savąjį pasuko į kitą pusę.",
+   "src": "https://en.wikipedia.org/wiki/Harp"
+  },
+  "H18": {
+   "t": "Jamaikos muzikos stilius, kurį išgarsino Bobas Marlis",
+   "why": "2018 m. UNESCO jį įrašė į pasaulio nematerialaus paveldo sąrašą.",
+   "src": "https://en.wikipedia.org/wiki/Reggae"
+  },
+  "H19": {
+   "t": "Paveikslo kraštai, kuriuos „Monos Lizos“ vagis paliko muziejaus laiptinėje",
+   "why": "Vincenzo Peruggia 1911 m. paveikslą išsinešė po drabužiais. Drobės ten nėra: „Mona Liza“ nutapyta ant tuopos lentos.",
+   "src": "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous"
+  },
+  "H20": {
+   "t": "Pirmasis Vivaldžio „Metų laikų“ koncertas",
+   "why": "Jame smuikai čiulba kaip paukščiai, o altas loja kaip šuo. Tai surašyta prie natų.",
+   "src": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+  }
+ }
+}

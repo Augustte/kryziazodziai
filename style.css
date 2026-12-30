@@ -111,7 +111,7 @@ input,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid 
 .ratebox .info{flex:0 1 auto;min-height:74px;overflow-y:auto;user-select:text;-webkit-user-select:text}.ratebox .info h3{font-size:24px;font-weight:800}.ratebox .info a{display:inline-block;color:var(--acc);padding:6px 0}
 .marks{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:none}.marks button{background:var(--key);border-radius:12px;min-height:46px;padding:6px 10px;font-weight:600}
 .marks button[aria-pressed=true],.marks .go{background:var(--gold);color:#14161f}
-.ratebox textarea{flex:none;font-size:17px;resize:none}
-.writing .ratebox{padding:8px 12px}.writing .ratebox>:not(textarea){display:none}.writing .ratebox textarea{height:62px}
-@media (max-width:759px){.writing header{display:none}.writing .play-area{padding-top:env(safe-area-inset-top);background:var(--field)}}
-@media (min-width:760px){.rating .play-area{flex-direction:row}.rating .ratebox{width:40%;max-width:460px;max-height:none;padding:24px 22px;gap:14px}.writing .ratebox{padding:24px 22px}.writing .ratebox>.info{display:block}.writing .ratebox>.marks{display:grid}}
+.ratebox textarea{flex:none;height:64px;font-size:17px;resize:none}
+/* Telefone tinklelis, klausimas ir pastaba telpa virš klaviatūros (apie 385 px), todėl jai atsidarius niekas nesislenka ir nesikeičia dydžiai. */
+@media (max-width:759px){.rating .board{flex:none;height:max(235px,calc(100dvh - 519px - env(safe-area-inset-top)))}.rating .ratebox{flex:1;max-height:none;min-height:0}.rating .ratebox .info{flex:1;min-height:40px}.rating .cluebar{height:84px}}
+@media (min-width:760px){.rating .play-area{flex-direction:row}.rating .ratebox{width:40%;max-width:460px;max-height:none;padding:24px 22px;gap:14px}}

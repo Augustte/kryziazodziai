@@ -37,7 +37,7 @@
  "clues": {
   "H1": {
    "t": "Smėlio kalnas, kuris gali ir keliauti, ir dūzgti",
-   "why": "Kai smėlis slysta šlaitu, smiltelės virpa kartu ir kyla žemas garsas, girdimas net už kelių kilometrų. Lietuvoje toks smėlis užpustė ne vieną Neringos kaimą.",
+   "why": "Kai smėlis slysta šlaitu, smiltelės virpa kartu ir kyla žemas garsas, kartais net 105 decibelų. Keliaujantis smėlis yra užpustęs ne vieną Neringos kaimą.",
    "src": "https://en.wikipedia.org/wiki/Singing_sand"
   },
   "V1": {
@@ -52,7 +52,7 @@
   },
   "H3": {
    "t": "Sniego audra, per kurią iš debesų gali nė nesnigti",
-   "why": "Kartais vėjas tiesiog pakelia jau iškritusį sniegą. Antarktidoje taip nutinka dažnai.",
+   "why": "Kartais vėjas tiesiog pakelia jau iškritusį sniegą. Tokia pūga vadinama pažemio pūga.",
    "src": "https://en.wikipedia.org/wiki/Blizzard"
   },
   "V4": {
@@ -92,7 +92,7 @@
   },
   "V11": {
    "t": "Ąžuolo vaisius, kurį kėkštas užkasa, o paskui kartais pamiršta",
-   "why": "Vienas paukštis per rudenį paslepia tūkstančius. Iš nerastų išauga nauji ąžuolai, tad kėkštai sodina miškus.",
+   "why": "Vienas paukštis per metus išnešioja daugiau kaip tūkstantį gilių. Iš nerastų išauga nauji ąžuolai, tad kėkštai sodina miškus.",
    "src": "https://en.wikipedia.org/wiki/Eurasian_jay"
   },
   "V12": {
@@ -107,8 +107,8 @@
   },
   "H14": {
    "t": "Gėrimas, kurį kasdien gaudavo Gizos piramidžių statytojai",
-   "why": "Jis buvo tirštas, maistingas ir kartu su duona sudarė dalį atlygio už darbą.",
-   "src": "https://en.wikipedia.org/wiki/Beer_in_Egypt"
+   "why": "Jie gaudavo beveik po keturis litrus per dieną. Gėrimas buvo maistingas, tad jį gėrė ne vien dėl malonumo.",
+   "src": "https://en.wikipedia.org/wiki/History_of_alcoholic_beverages"
   },
   "H15": {
    "t": "Kraujasiurbė, kurią chirurgai kviečiasi, kai prisiuva nukirstą pirštą",

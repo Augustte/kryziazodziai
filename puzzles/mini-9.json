@@ -4,7 +4,7 @@
  "color": "plum",
  "theme": {
   "title": "Prie stalo",
-  "text": "Nusidažė tai, ką galima įsidėti į lėkštę ar į padažą. Kiti du žodžiai irgi susiję su maistu: Latvijoje valgomi pilkieji žirniai, o kaip vaistai kadaise parduotas kečupas.",
+  "text": "Nusidažė tai, ką galima įsidėti į lėkštę ar į padažą. Kiti du žodžiai irgi susiję su maistu: Latvijoje valgomi pilkieji žirniai, o kaip vaistai kadaise siūlyti pomidorai.",
   "colors": {
    "H1": [
     "n"
@@ -47,8 +47,8 @@
    "src": "https://3seaseurope.com/the-celebrated-gray-peas-of-latvia/"
   },
   "V3": {
-   "t": "XIX amžiaus Amerikoje pomidorų kečupu prekiauta kaip ___ nuo nevirškinimo (daugiskaita)",
-   "why": "Gydytojas Johnas Cookas Bennettas 1834 m. pomidorus skelbė gydant viduriavimą ir nevirškinimą. Netrukus pardavinėtos net pomidorų piliulės.",
+   "t": "XIX amžiaus Amerikoje pomidorai siūlyti kaip ___ nuo nevirškinimo (daugiskaita)",
+   "why": "Gydytojas Johnas Cookas Bennettas skelbė, kad pomidorai gydo viduriavimą ir nevirškinimą, ir ragino juos valgyti net kaip kečupą. Netrukus pardavinėtos ir „pomidorų“ piliulės, nors pomidorų kai kuriose nebuvo.",
    "src": "https://www.mentalfloss.com/food/when-tomatoes-were-marketed-medicine"
   },
   "V4": {

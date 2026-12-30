@@ -56,23 +56,23 @@
   },
   "V2": {
    "t": "Dykumų gyvūno „sandėliukas“, kuriame laikomas ne vanduo, o riebalai",
-   "why": "Visi riebalai vienoje vietoje nekaitina likusio kūno. Badaujant ji sumažėja ir nusvyra į šoną.",
-   "src": "https://en.wikipedia.org/wiki/Camel"
+   "why": "Riebalai čia – maisto atsarga kelionei. Kai ji išeikvojama, kupra sumažėja ir nusvyra į šoną, o pailsėjus vėl atsistato.",
+   "src": "https://www.livescience.com/32366-why-do-camels-have-humps.html"
   },
   "V3": {
    "t": "Ponų sodyba su rūmais ir parku",
-   "why": "Pakruojyje išliko vienas didžiausių tokių pastatų ansamblių Lietuvoje, su savo malūnu ir akmeniniu tiltu.",
-   "src": "https://www.lituanistika.lt/content/110179"
+   "why": "Pakruojo dvare per Kruojos upę eina arkinis tiltas-užtvanka iš tašyto dolomito. Kito tokio vėlyvojo klasicizmo statinio Lietuvoje nėra.",
+   "src": "https://pakruojo-dvaras.lt/en/apie-dvara/manor-architecture/"
   },
   "V4": {
-   "t": "Šalis, kurios ilgis – apie 4300 km, o plotis – vidutiniškai tik apie 180 km",
+   "t": "Šalis, kurios ilgis – apie 4300 km, o plotis – vidutiniškai tik apie 175 km",
    "why": "Šiaurėje yra viena sausiausių pasaulio dykumų, o pietuose – ledynai ir pingvinai.",
    "src": "https://en.wikipedia.org/wiki/Chile"
   },
   "V5": {
    "t": "Paukštis, laikraščio melas ir Algirdo Kaušpėdo roko grupė",
    "why": "Grupė 1987 m. garsėjo „Roko maršuose per Lietuvą“ ir šaipėsi iš sovietinės tvarkos.",
-   "src": "https://www.vle.lt/straipsnis/antis/"
+   "src": "https://en.wikipedia.org/wiki/Roko_mar%C5%A1as"
   },
   "V6": {
    "t": "Vėliava, kuri 1988 m. spalio 7 d. vėl iškelta Gedimino pilies bokšte",
@@ -86,8 +86,8 @@
   },
   "H8": {
    "t": "Senovinio kaimo žaidimo diskas, kurį vyrai gainiojo lazdomis",
-   "why": "Iš šio žaidimo kilo sportas ritinis. Diskas anksčiau būdavo medinis, o dabar – kietos gumos.",
-   "src": "https://worldethnosport.org/ripka-ritinis"
+   "why": "Iš šio žaidimo kilo sportas ritinis. Diskas seniau būdavo beržinis arba ąžuolinis, apkaustytas, o dabar – kietos gumos.",
+   "src": "https://www.vle.lt/straipsnis/ritinis/"
   },
   "H9": {
    "t": "Senas pinigas, kurį Lietuvos bankas vis dar iškeičia į eurus",
@@ -100,24 +100,24 @@
    "src": "https://en.wikipedia.org/wiki/Pound_sterling"
   },
   "H11": {
-   "t": "Katei jie padeda nuspręsti, ar ji tilps pro plyšį",
-   "why": "Jie maždaug tokio pločio kaip kūnas ir jaučia net oro judėjimą. Todėl jų negalima kirpti.",
+   "t": "Manoma, kad katei jie padeda nuspręsti, ar ji tilps pro plyšį",
+   "why": "Jie maždaug tokio pločio kaip kūnas. Kad katė jais matuoja plyšius, kol kas tik spėjama, bet žiurkės ūsais angos plotį tikrai įvertina.",
    "src": "https://en.wikipedia.org/wiki/Whiskers"
   },
   "V12": {
    "t": "Lietuviška austa dovana, kuria perrišami svečiai",
-   "why": "Raštai dažnai turi pavadinimus, pavyzdžiui, katpėdėlės ar rožės, o kartais įausti ir žodžiai.",
+   "why": "Puošnios juostos dovanojamos garbingiems svečiams ir jubiliatams. Seniau per vestuves jas jaunoji dalydavo piršliui, kviesliui ir giminėms.",
    "src": "https://www.vle.lt/straipsnis/juosta/"
   },
   "H13": {
    "t": "Iškilminga universiteto salė, kurioje teikiami diplomai",
-   "why": "Senovės Graikijoje taip vadintas kiemas priešais namą, vėliau – rūmų menė.",
-   "src": "https://en.wikipedia.org/wiki/Aula"
+   "why": "Senovės Graikijoje taip vadintas vidinis namo kiemas, kuriame rinkdavosi šeima.",
+   "src": "https://www.vle.lt/straipsnis/aula/"
   },
   "V14": {
    "t": "Augalai, kurie rytais žydi mėlynai, o vėliau tampa drobe",
-   "why": "Kiekvienas žiedas žydi tik vieną dieną ir dažnai nubyra iki vidurdienio. Jų pluoštas šlapias tvirtesnis nei sausas.",
-   "src": "https://en.wikipedia.org/wiki/Flax"
+   "why": "Nauji žiedai išsiskleidžia anksti ryte, o žiedlapiai dažniausiai nubyra jau iki vidurdienio. Iš stiebų pluošto audžiama drobė.",
+   "src": "https://archive.flaxcouncil.ca/wp-content/uploads/2015/02/FCOC-growers-guide-Chapter-4-Growth-and-Development.pdf"
   },
   "H15": {
    "t": "Javai, kurie iš pradžių buvo piktžolė kviečių laukuose, o dabar iš jų kepama juoda duona",
@@ -146,8 +146,8 @@
   },
   "H20": {
    "t": "Aukščiausi pasaulio kalnai, kurie vis dar po truputį auga",
-   "why": "Indijos plokštė tebesispaudžia į Aziją, todėl kai kur kalnai per metus kyla iki centimetro. Everesto viršūnėje randama jūros gyvūnų suakmenėjusių liekanų.",
-   "src": "https://en.wikipedia.org/wiki/Himalayas"
+   "why": "Indijos plokštė tebesispaudžia į Aziją, todėl kalnai per metus kyla keliais milimetrais, o kai kur ir centimetru. Everesto viršūnės klintyje randama jūros gyvūnų liekanų.",
+   "src": "https://montana.edu/everest/facts/summit-limestone.html"
   }
  }
 }

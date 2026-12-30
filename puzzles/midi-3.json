@@ -21,7 +21,7 @@
   },
   "V1": {
    "t": "Dviračio dalys, kurių treko dviračiai neturi",
-   "why": "Treko dviračio pedalai sukasi visada, kai sukasi ratas, tad greitį galima mažinti kojomis. Niekas negali staiga sustoti priešais kitus.",
+   "why": "Jo pedalai sukasi visada, kai sukasi ratas, tad greitį galima mažinti kojomis. Laisvosios eigos, kai rieda neminant, toks dviratis irgi neturi.",
    "src": "https://en.wikipedia.org/wiki/Track_bicycle"
   },
   "V2": {
@@ -31,13 +31,13 @@
   },
   "V3": {
    "t": "Nuojauta, kai žinai, bet negali paaiškinti, iš kur",
-   "why": "Psichologai sako, kad ja verta kliautis ten, kur daug patirties ir greitai matyti klaidos, pavyzdžiui, šachmatuose. Spėjant akcijų kainas ji apgauna.",
-   "src": "https://en.wikipedia.org/wiki/Intuition"
+   "why": "Psichologai sako, kad ja verta kliautis ten, kur aplinka nuspėjama ir žmogus turėjo progų pasimokyti iš klaidų. Vien stiprus jausmas dar nerodo, kad esi teisus.",
+   "src": "https://pubmed.ncbi.nlm.nih.gov/19739881/"
   },
   "V4": {
    "t": "Virvės traukimas kadaise buvo olimpinis ___",
    "why": "Komandos dėl medalių virvę traukė 1900–1920 m. žaidynėse. 1908 m. visus tris medalius laimėjo britai, daugiausia policininkai.",
-   "src": "https://en.wikipedia.org/wiki/Tug_of_war_at_the_Summer_Olympics"
+   "src": "https://en.wikipedia.org/wiki/Tug_of_war_at_the_1908_Summer_Olympics"
   },
   "V5": {
    "t": "Kino apdovanojimas, per karą dalytas iš gipso",

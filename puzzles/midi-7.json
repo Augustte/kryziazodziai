@@ -70,17 +70,17 @@
   "V4": {
    "t": "Ūkio gyvūnas, kurio akių vyzdžiai – stačiakampiai",
    "why": "Gulsti vyzdžiai leidžia plačiai matyti aplinką ir laiku pastebėti plėšrūną. Ganantis akys pasisuka taip, kad vyzdys liktų lygiagretus žemei.",
-   "src": "https://en.wikipedia.org/wiki/Goat"
+   "src": "https://www.eurekalert.org/news-releases/632799"
   },
   "V5": {
    "t": "Krūmas, kurio kekėse ieškoma laimingo penkialapio žiedelio",
    "why": "Paprastai žiedelis turi keturis lapelius. Radus penkis, reikia sugalvoti norą, o kai kas tokį žiedą ir suvalgo.",
-   "src": "https://en.wikipedia.org/wiki/Syringa_vulgaris"
+   "src": "https://looduskalender.ee/n/en/node/3478"
   },
   "V6": {
    "t": "Vieta, kur gimsta knygos ir laikraščiai",
-   "why": "Vilniuje pirmąją apie 1522 m. įkūrė Pranciškus Skorina. Tai buvo pirmoji visoje Lietuvos Didžiojoje Kunigaikštystėje.",
-   "src": "https://en.wikipedia.org/wiki/Francysk_Skaryna"
+   "why": "Vilniuje pirmąją 1522 m. įkūrė Pranciškus Skorina. Joje išėjo pirmoji Lietuvos Didžiojoje Kunigaikštystėje išspausdinta knyga.",
+   "src": "https://www.vle.lt/straipsnis/pranciskus-skorina"
   },
   "V7": {
    "t": "Kelioninis daiktas, kuris ratukus gavo tik po žmogaus kelionės į Mėnulį",
@@ -90,7 +90,7 @@
   "H8": {
    "t": "Miestas, kurio astronominis laikrodis eina nuo 1410 metų",
    "why": "Tai seniausias pasaulyje veikiantis astronominis laikrodis. Kas valandą pro jo langelius praeina apaštalai.",
-   "src": "https://en.wikipedia.org/wiki/Prague_astronomical_clock"
+   "src": "https://en.wikipedia.org/wiki/Old_Town_Square"
   },
   "H9": {
    "t": "Įprasta kalėdinė dovana Islandijoje, kurią daug kas pradeda skaityti dar tą patį vakarą",
@@ -115,7 +115,7 @@
   "H13": {
    "t": "Elektroninio laiško eilutė tarp gavėjo adreso ir teksto",
    "why": "Pirmąjį elektroninį laišką tarp dviejų kompiuterių 1971 m. išsiuntė Ray’us Tomlinsonas. Jis parinko ir ženklą @.",
-   "src": "https://en.wikipedia.org/wiki/Email"
+   "src": "https://en.wikipedia.org/wiki/Ray_Tomlinson"
   },
   "V14": {
    "t": "Sūnaus žmona",
@@ -123,13 +123,13 @@
    "src": "https://www.vle.lt/straipsnis/marti/"
   },
   "H15": {
-   "t": "Riterio apranga, su kuria buvo galima ir bėgti, ir versti kūlį",
-   "why": "Pilnas komplektas svėrė apie 15–25 kg, o svoris paskirstytas per visą kūną. Kad riterį ant arklio kėlė kranu, yra prasimanymas.",
-   "src": "https://en.wikipedia.org/wiki/Plate_armour"
+   "t": "Riterio apranga, su kuria buvo galima ir bėgti, ir pačiam atsikelti nugriuvus",
+   "why": "Pilnas kovinis komplektas svėrė apie 20–25 kg, o svoris paskirstytas per visą kūną. Kad riterį ant arklio kėlė kranu, yra vėlesnis prasimanymas.",
+   "src": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
   },
   "V16": {
    "t": "Vieta, iš kurios Archimedas esą išbėgo šaukdamas „Eureka!“",
-   "why": "Pasakojama, kad išsiliejęs vanduo jam pakišo mintį, kaip išmatuoti karūnos tūrį. Pats Archimedas to niekur neparašė.",
+   "why": "Pasakojama, kad išsiliejęs vanduo jam pakišo mintį, kaip išmatuoti karūnos tūrį. Istoriją pirmasis užrašė romėnas Vitruvijus, praėjus maždaug dviem šimtmečiams.",
    "src": "https://en.wikipedia.org/wiki/Eureka_(word)"
   },
   "V17": {
@@ -144,7 +144,7 @@
   },
   "H19": {
    "t": "Ant jos klasėje rašoma kreida: iš pradžių buvo juoda, vėliau žalia",
-   "why": "Pirmosios buvo iš skalūno, tamsaus akmens. Žalia akims malonesnė ir mažiau blizga.",
+   "why": "Pirmosios buvo iš skalūno, tamsaus akmens. Žaliai emaliuotos plieninės Amerikos mokyklose paplito apie 1950-uosius.",
    "src": "https://en.wikipedia.org/wiki/Blackboard"
   },
   "H20": {

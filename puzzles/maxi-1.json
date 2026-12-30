@@ -28,8 +28,8 @@
  "clues": {
   "H1": {
    "t": "Kompiuterio įtaisas, kurio pirmasis pavyzdys buvo medinis",
-   "why": "Jį 7-ajame dešimtmetyje sugalvojo Douglas Engelbartas. Laidas priminė uodegą.",
-   "src": "https://en.wikipedia.org/wiki/Computer_mouse"
+   "why": "Jį sugalvojo Douglas Engelbartas, o 1964 m. dirbtuvėse pagamino iš sekvojos medienos. Laidas priminė uodegą.",
+   "src": "https://computerhistory.org/sri-mouse-mn052024/"
   },
   "V1": {
    "t": "Ginklas, iš kurio cirke šaudo žmonėmis",
@@ -45,7 +45,7 @@
   "H3": {
    "t": "Paukštis, kuris žemai skraido prieš lietų",
    "why": "Drėgname ore žemiau laikosi vabzdžiai, kuriuos jis gaudo, tad stebėjimas turi pagrindo.",
-   "src": "https://en.wikipedia.org/wiki/Barn_swallow"
+   "src": "https://rmets.org/metmatters/behind-folklore-swallows-flying-high-do-high-flying-swallows-mean-dry-weather"
   },
   "V4": {
    "t": "Pojūtis, kurį tikrina akių gydytojas",
@@ -59,8 +59,8 @@
   },
   "V6": {
    "t": "Šokių muzika, gimusi klubuose po veidrodiniu rutuliu",
-   "why": "1979 m. Čikagos stadione jos priešininkai susprogdino dėžę plokštelių. Kilo riaušės, ir rungtynės neįvyko.",
-   "src": "https://en.wikipedia.org/wiki/Disco"
+   "why": "1979 m. Čikagos stadione tarp dvejų beisbolo rungtynių jos priešininkai susprogdino dėžę plokštelių. Kilo riaušės, ir antrosios rungtynės neįvyko.",
+   "src": "https://en.wikipedia.org/wiki/Disco_Demolition_Night"
   },
   "H7": {
    "t": "„Keep Calm and Carry On“ – karo metų ___, kurio tada beveik niekas nematė",
@@ -69,7 +69,7 @@
   },
   "V8": {
    "t": "Burnos kraštas, kurio raudona oda neprakaituoja",
-   "why": "Joje nėra prakaito ir riebalų liaukų, todėl ji greitai išdžiūsta ir suskeldėja.",
+   "why": "Joje nėra prakaito liaukų, todėl ji greitai išdžiūsta ir suskeldėja.",
    "src": "https://en.wikipedia.org/wiki/Lip"
   },
   "V9": {
@@ -79,13 +79,13 @@
   },
   "V10": {
    "t": "Viena iš dviejų gerklės liaukų, kurias pašalinus vaikams siūloma ledų",
-   "why": "Šaltis malšina skausmą. Ji priklauso imuninei sistemai, tad dabar šalinama rečiau nei anksčiau.",
+   "why": "Šaltis malšina skausmą. Ji priklauso imuninei sistemai, o šalinama tada, kai trukdo kvėpuoti ar ryti.",
    "src": "https://en.wikipedia.org/wiki/Tonsil"
   },
   "V11": {
    "t": "Namo viršus, ant kurio Norvegijoje kartais ganosi ožkos",
-   "why": "Tradicinis norvegų namas dengtas beržo tošimi ir velėna. Žolė sulaiko šilumą, o ožkos ją nupjauna.",
-   "src": "https://en.wikipedia.org/wiki/Sod_roof"
+   "why": "Tradicinis norvegų namas dengtas beržo tošimi ir velėna. Velėna sulaiko šilumą, o žolę kartais nurupšnoja ožkos.",
+   "src": "https://weather.com/photos/news/scandinavians-grow-grass-on-their-roofs"
   },
   "V12": {
    "t": "Kelio pusė, kuria važiuoja britai ir japonai",
@@ -114,7 +114,7 @@
   },
   "H17": {
    "t": "Jūros moliuskas, kuris per gyvenimą gali pakeisti lytį",
-   "why": "Daug jų pradeda kaip patinai, o vėliau tampa patelėmis. Kai kurios keičiasi ne vieną kartą.",
+   "why": "Daug jų pradeda kaip patinai, o po dvejų ar trejų metų tampa patelėmis.",
    "src": "https://en.wikipedia.org/wiki/Oyster"
   },
   "H18": {
@@ -123,7 +123,7 @@
   },
   "H19": {
    "t": "Muzikos instrumentas: vienas seniausių rastas pagamintas iš grifo kaulo",
-   "why": "Jam apie 40 000 metų, rastas oloje Vokietijoje. Turi penkias skylutes pirštams.",
+   "why": "Jam apie 35 000 metų, rastas Hohle Fels oloje Vokietijoje. Turi penkias skylutes pirštams.",
    "src": "https://en.wikipedia.org/wiki/Paleolithic_flute"
   },
   "V20": {
@@ -148,7 +148,7 @@
   "H24": {
    "t": "Paveikslas, sudėliotas iš mažų akmenėlių ar stikliukų",
    "why": "Romėnai taip puošė grindis. Pompėjoje prie įėjimo išliko šuo ir užrašas „Saugokis šuns“.",
-   "src": "https://en.wikipedia.org/wiki/Mosaic"
+   "src": "https://en.wikipedia.org/wiki/House_of_the_Tragic_Poet"
   },
   "V25": {
    "t": "Egipto karalienė, gyvenusi arčiau mūsų laikų nei didžiųjų piramidžių statybų",
@@ -162,7 +162,7 @@
   },
   "V27": {
    "t": "Vandens apsupti sausumos lopai: Švedijoje jų daugiausia pasaulyje",
-   "why": "Suskaičiuota daugiau kaip 200 000, bet gyvenama tik maždaug tūkstantyje.",
+   "why": "Suskaičiuota daugiau kaip 267 000, bet gyvenama mažiau nei tūkstantyje.",
    "src": "https://en.wikipedia.org/wiki/List_of_islands_of_Sweden"
   },
   "V28": {
@@ -192,13 +192,13 @@
   },
   "V33": {
    "t": "Dešimt taikinių boulingo tako gale",
-   "why": "Senesniame žaidime jų buvo devyni. Kai kuriose JAV valstijose devynių žaidimą dėl lažybų uždraudė, ir, pasakojama, todėl pridėtas dešimtas.",
-   "src": "https://en.wikipedia.org/wiki/Bowling_pin"
+   "why": "Senesniame žaidime jų buvo devyni. Kai kuriuose JAV miestuose devynių žaidimą dėl lažybų uždraudė, ir, pasakojama, todėl pridėtas dešimtas.",
+   "src": "https://en.wikipedia.org/wiki/Nine-pin_bowling"
   },
   "V34": {
    "t": "Muzikos užrašai, kurių neskaitė nė vienas iš „The Beatles“",
    "why": "Dainas jie kūrė iš klausos, o orkestrui jas užrašydavo prodiuseris George’as Martinas.",
-   "src": "https://en.wikipedia.org/wiki/The_Beatles"
+   "src": "https://www.cheatsheet.com/entertainment/could-any-members-of-the-beatles-read-music.html/"
   },
   "V35": {
    "t": "Daržovė, kurią 1995 m. NASA užaugino kosmose, o vėliau augino ir filmo „Marsietis“ herojus",
@@ -207,7 +207,7 @@
   },
   "V36": {
    "t": "Kalnas kriauklėje po šventinės vakarienės",
-   "why": "Indaplovė paprastai sunaudoja mažiau vandens nei plovimas rankomis po tekančia srove. Ją 1886 m. ištobulino amerikietė Josephine Cochrane.",
+   "why": "Indaplovė paprastai sunaudoja mažiau vandens nei plovimas rankomis po tekančia srove. Pirmąją tikrai sėkmingą 1886 m. sukūrė amerikietė Josephine Cochrane su mechaniku.",
    "src": "https://en.wikipedia.org/wiki/Dishwasher"
   },
   "H37": {
@@ -233,7 +233,7 @@
   "V41": {
    "t": "Žuvis, kuri turi plaukti visą gyvenimą, kad neuždustų",
    "why": "Ji nepumpuoja vandens pro žiaunas, todėl jis turi tekėti pats. Kita keistenybė: jos kūnas šiltesnis už vandenį.",
-   "src": "https://en.wikipedia.org/wiki/Tuna"
+   "src": "https://biologyinsights.com/do-tuna-die-if-they-stop-swimming/"
   },
   "H42": {
    "t": "Elektrinės varžos vienetas; be paskutinės raidės – vokiečių močiutė",
@@ -252,7 +252,7 @@
   },
   "V45": {
    "t": "Jausminga daina apie meilę, dažnai pritariant gitarai",
-   "why": "Pavadinimas kilęs iš Ispanijos: taip vadintos dainos, dainuotos ne lotyniškai, o paprastų žmonių kalba.",
+   "why": "Ispanijoje taip vadintos pasakojamosios baladės, o XVIII a. šiuo žodžiu imta vadinti paprastus lyriškus kūrinius.",
    "src": "https://en.wikipedia.org/wiki/Romance_(music)"
   },
   "V46": {
@@ -263,7 +263,7 @@
   "V47": {
    "t": "Paukštis, kurį šachtininkai nešdavosi nuodingoms dujoms aptikti",
    "why": "Mažas paukštis dujas pajunta anksčiau už žmogų. Britai paukščius pakeitė prietaisais tik 1986 m.",
-   "src": "https://en.wikipedia.org/wiki/Sentinel_species"
+   "src": "https://www.smithsonianmag.com/smart-news/story-real-canary-coal-mine-180961570/"
   },
   "H48": {
    "t": "Paauglio veido bėda, iššokanti prieš pat šventę",
@@ -302,7 +302,7 @@
   },
   "H55": {
    "t": "Vienas filmo vaizdas: per sekundę jų prabėga 24",
-   "why": "Tiek pasirinkta atsiradus garsiniam kinui, kad garsas skambėtų švariai ir nereikėtų per daug juostos.",
+   "why": "Tiek pasirinkta atsiradus garsiniam kinui: ausis greičio svyravimus pastebi labiau nei akis, todėl prireikė vieno pastovaus greičio.",
    "src": "https://en.wikipedia.org/wiki/Frame_rate"
   },
   "H56": {
@@ -322,8 +322,8 @@
   },
   "V59": {
    "t": "Operos numeris, per kurį solistas dainuoja vienas",
-   "why": "Itališkai šis žodis reiškia ir orą. Garsiausią Pučinio „Nessun dorma“ Lučanas Pavarotis pavertė futbolo čempionato himnu.",
-   "src": "https://en.wikipedia.org/wiki/Aria"
+   "why": "Itališkai šis žodis reiškia ir orą. Pučinio „Nessun dorma“, kurią dainavo Lučanas Pavarotis, tapo 1990 m. pasaulio futbolo čempionato transliacijų melodija per BBC.",
+   "src": "https://en.wikipedia.org/wiki/Nessun_dorma"
   },
   "V60": {
    "t": "Itališkas patiekalas, kurio „havajietišką“ rūšį sugalvojo Kanadoje",
@@ -332,7 +332,7 @@
   },
   "V61": {
    "t": "Oranžinis baldas serialo „Draugai“ kavinėje",
-   "why": "Baldo pavadinimas kilo iš arabų kalbos, kur reiškė pakylą su kilimais ir pagalvėmis.",
+   "why": "Baldo pavadinimas per turkų kalbą atėjo iš arabų, kur reiškė suolą ar pakylą.",
    "src": "https://en.wikipedia.org/wiki/Couch"
   },
   "H62": {
@@ -353,17 +353,17 @@
   "H65": {
    "t": "Pojūtis, kurio pačios smegenys nejaučia",
    "why": "Jose nėra tam skirtų jutiklių, todėl kai kurios operacijos daromos pacientui nemiegant. Galvą skauda dėl aplinkinių audinių.",
-   "src": "https://en.wikipedia.org/wiki/Pain"
+   "src": "https://brainfacts.org/thinking-sensing-and-behaving/pain/2021/why-doesnt-the-brain-have-nociceptors-020321"
   },
   "H66": {
    "t": "Astronautų ___ neturi trupėti, nes trupiniai skraidytų po visą stotį",
    "why": "Todėl vietoj duonos astronautai renkasi paplotėlius. Druska ir pipirai būna skysti.",
-   "src": "https://en.wikipedia.org/wiki/Space_food"
+   "src": "https://www.nasa.gov/wp-content/uploads/2016/07/71426main_fs-2002-10-079-jsc.pdf"
   },
   "H67": {
    "t": "Žalia sala dykumoje: didžiausiose gyvena milijonai žmonių",
    "why": "Ji atsiranda ten, kur požeminis ar upės vanduo pasiekia dykumą. Didžiausia laikoma Nilo slėnio ir deltos žaluma Egipte.",
-   "src": "https://en.wikipedia.org/wiki/Oasis"
+   "src": "https://education.nationalgeographic.org/resource/oasis/"
   }
  }
 }

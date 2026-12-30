@@ -76,8 +76,8 @@
    "src": "https://en.wikipedia.org/wiki/Chandos_portrait"
   },
   "H4": {
-   "t": "Vasaros karštis, nuo kurio Eifelio bokštas paaukštėja keliolika centimetrų",
-   "why": "Šylanti geležis plečiasi. Bokštas dar ir šiek tiek pasvyra, nes viena pusė būna saulėje, o kita pavėsyje.",
+   "t": "Vasaros karštis, nuo kurio Eifelio bokštas šiek tiek paaukštėja ir pakrypsta",
+   "why": "Šylanti geležis plečiasi. Saulė šildo tik vieną pusę, todėl per giedrą dieną bokšto viršūnė apsuka maždaug 15 cm skersmens lanką.",
    "src": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size"
   },
   "V5": {
@@ -133,10 +133,10 @@
   "V14": {
    "t": "1914 m. Fordo ___ automobilį surinkdavo maždaug per pusantros valandos",
    "why": "Prieš konvejerį tam reikėjo daugiau nei 12 valandų. Mintį iš dalies įkvėpė skerdyklos, kur darbas keliavo pas darbininką.",
-   "src": "https://en.wikipedia.org/wiki/Ford_Model_T"
+   "src": "https://en.wikipedia.org/wiki/Assembly_line"
   },
   "H15": {
-   "t": "Japonų šnipas, kuris dažniau persirengdavo valstiečiu, nei vilkėdavo juodai",
+   "t": "Japonų šnipas, kuris apsimesdavo vienuoliu ar pirkliu, užuot vilkėjęs juodai",
    "why": "Juodas apdaras atkeliavo iš teatro: taip vilkėdavo scenos darbininkai, kurių žiūrovai sutardavo nematyti.",
    "src": "https://en.wikipedia.org/wiki/Ninja"
   },
@@ -152,12 +152,12 @@
   },
   "H18": {
    "t": "Aukštakulniai vyrams XVII amžiuje buvo tikra ___",
-   "why": "Kulnas į Europą atėjo su persų raiteliais: jis padėjo laikytis balnakilpėse. Liudvikas XIV mėgo raudonus.",
+   "why": "Kulnas atėjo iš Persijos raitelių: jis padėjo laikytis balnakilpėse. Prancūzijos karaliaus dvare madingi buvo raudoni.",
    "src": "https://en.wikipedia.org/wiki/High-heeled_shoe"
   },
   "V19": {
    "t": "Audinys, iš kurio siūtos burės ir ant kurio tapomi paveikslai",
-   "why": "Venecijoje burių gamintojų netrūko, o drėgname ore freskos greitai trupėjo. Todėl dailininkai ten anksti perėjo prie šio audinio.",
+   "why": "Venecija garsėjo burių audiniu: jis buvo laikomas geriausiu, ir jo lengvai gaudavo dailininkai.",
    "src": "https://en.wikipedia.org/wiki/Canvas"
   },
   "H20": {
@@ -177,7 +177,7 @@
   },
   "H23": {
    "t": "Istorija, surašyta metai po metų",
-   "why": "Lietuviai turi Bychovco: ją rado dvarininko Bychovco bibliotekoje, o originalas vėliau dingo.",
+   "why": "Lietuviai turi Bychovco: 1830 m. ją rado Aleksandro Bychovco dvaro bibliotekoje, o originalas vėliau dingo.",
    "src": "https://en.wikipedia.org/wiki/Bychowiec_Chronicle"
   },
   "H24": {

@@ -1,84 +1,146 @@
 {
  "id": "midi-1",
  "title": "Midi Nr. 1",
+ "color": "night",
  "theme": {
   "art": "door",
   "title": "Per slenkstį",
-  "text": "Vidurnaktis dalija kryžiažodį pusiau. Virš jo horizontaliai guli senieji metai: Kūčios ir eglė. Po juo – naujieji: pradžia ir sausis. Kalendorius, laikrodis, daina ir svečiai pereina iš vienų metų į kitus, o varpas baigiasi tiesiai ties vidurnakčiu. Pačiame kampe laukia sala, kuri naujuosius sutinka viena pirmųjų.",
+  "text": "Vidurnaktis eina per visą plotį ir dalija kryžiažodį pusiau. Vos jam praėjus, šiandiena tampa vakarykšte diena, todėl „vakar“ prasideda ta pačia raide. O pačioje apačioje jau laukia naujųjų metų pirmasis mėnuo.",
   "colors": {
-   "H1": "o",
-   "H7": "m",
-   "H10": "n"
+   "V17": "o",
+   "H17": "m",
+   "H28": "n"
   }
  },
  "grid": [
-  "..KŪČIOS..V",
-  "..A.......A",
-  "EGLĖ.D.L..R",
-  "..E..A.A..P",
-  "S.N..I.I..A",
+  "KLASTA.VEIK",
+  "A.NIEKO.R.O",
+  "I.T.AR.TAIP",
+  ".N.STOVI.TO",
   "VIDURNAKTIS",
-  "E.O..A.R...",
-  "Č.R....O..S",
-  "I.I.PRADŽIA",
-  "A.U....I..L",
-  "I.SAUSIS..A"
+  "AŠ.LEIDO.N.",
+  "KABA.MI.K.M",
+  "A.E.PANDA.U",
+  "RITĖ.SAUSIS"
  ],
  "clues": {
   "H1": {
-   "t": "Vakarienė, kuriai pagal paprotį reikia 12 patiekalų",
-   "why": "Dvylika patiekalų siejama su dvylika apaštalų. Dar anksčiau jų galėjo būti devyni arba trylika, pagal senųjų kalendorių mėnesius.",
-   "src": "https://en.wikipedia.org/wiki/K%C5%AB%C4%8Dios"
+   "t": "Gudri apgaulė, dėl kurios pasakėčios varna neteko sūrio",
+   "why": "Lapė pagyrė varnos balsą, ši pražiojo snapą užgiedoti, ir sūris iškrito. Šią istoriją pasakojo jau Ezopas.",
+   "src": "https://en.wikipedia.org/wiki/The_Fox_and_the_Crow_(Aesop)"
   },
-  "H3": {
-   "t": "Kalėdų medis, dėl kurio ginčijasi Ryga ir Talinas: kas papuošė pirmas?",
-   "why": "Ryga mini 1510 metus, Talinas – 1441-uosius. Dalis istorikų abejoja abiem: Rygos „eglė“ galėjo būti medinė, papuošta džiovintomis gėlėmis ir vaisiais.",
-   "src": "https://www.lrt.lt/en/news-in-english/19/1302535/was-the-first-ever-christmas-tree-put-up-in-the-baltics"
+  "V1": {
+   "t": "___ ateis pavasaris, pražys obelys"
   },
-  "H7": {
-   "t": "Šio kryžiažodžio riba: virš jos – senieji metai, po ja – naujieji",
-   "why": "Tai temos raktas. Pažiūrėk į eilutes virš šio žodžio ir po juo."
+  "V2": {
+   "t": "Katė užšoko ___ stogo"
+  },
+  "V3": {
+   "t": "Septintoji gamos nata"
+  },
+  "V4": {
+   "t": "Pagal seną aktorių prietarą ___ negalima ištarti žodžio „Makbetas“",
+   "why": "Tikima, kad pavadinimas užtraukia nelaimę, todėl aktoriai sako „škotiškoji pjesė“. Prasitaręs turi išeiti laukan ir, pavyzdžiui, tris kartus apsisukti bei nusispjauti per kairį petį.",
+   "src": "https://en.wikipedia.org/wiki/The_Scottish_Play"
+  },
+  "V5": {
+   "t": "Žodis, sudarytas iš kitų žodžių pirmųjų raidžių, kaip NATO",
+   "why": "Toks yra ir „lazeris“: angliškai LASER sutrumpina ilgą šviesos stiprinimo aprašymą.",
+   "src": "https://en.wikipedia.org/wiki/Laser"
+  },
+  "H6": {
+   "t": "Nesėdėk sudėjęs rankų, ___ ką nors!"
+  },
+  "V7": {
+   "t": "Labai ilgas istorijos laikotarpis"
+  },
+  "V8": {
+   "t": "Neringos smėlio kalnai, kadaise užpustę ištisus kaimus",
+   "why": "Iškirtus miškus, smėlis pradėjo slinkti ir palaidojo ištisus kaimus. Nuo 1825 m. nerija vėl apsodinta mišku.",
+   "src": "https://en.wikipedia.org/wiki/Curonian_Spit"
   },
   "H9": {
-   "t": "Jei ji gera, tai jau pusė darbo",
-   "why": "Šią patarlę žinojo jau senovės graikai: Aristotelis ją cituoja „Politikoje“ kaip seną posakį. Naujųjų metų pradžią romėnai siejo su dievu Janu, kuris saugojo duris ir visokias pradžias.",
-   "src": "https://wist.info/aristotle/1339/"
+   "t": "Šaldytuvas tuščias: jame nėra visiškai ___",
+   "why": "Lietuviškai neigiame du kartus: „nieko nėra“. Angliškai pakanka vieno neiginio: „there is nothing“."
   },
   "H10": {
+   "t": "„___ ateisi?“ – klausi draugo"
+  },
+  "H11": {
+   "t": "Jaunikio atsakymas prie altoriaus: „___!“"
+  },
+  "V11": {
+   "t": "Stiklinė kurpaitė Pelenei ___, o įseserėms – ne"
+  },
+  "V12": {
+   "t": "Kitaip tariant, labai: ___ retas gyvūnas"
+  },
+  "V13": {
+   "t": "Įduba sienoje, kurioje gali stovėti statulėlė"
+  },
+  "H14": {
+   "t": "Ilsėdamasis flamingas dažnai ___ ant vienos kojos",
+   "why": "Tyrimas parodė, kad tokiai pozai beveik nereikia raumenų pastangų. O gyvas flamingas ant vienos kojos dar ir mažiau svyruoja.",
+   "src": "https://en.wikipedia.org/wiki/Flamingo"
+  },
+  "V14": {
+   "t": "Iš klevo kamieno pavasarį teka ___, iš kurios verdamas sirupas",
+   "why": "Suloje jau yra ištirpusio cukraus. Sirupui naudojama, pavyzdžiui, cukrinių ir juodųjų klevų sula.",
+   "src": "https://www.vle.lt/straipsnis/sula/"
+  },
+  "V15": {
+   "t": "Liūtą žmonės ___ žvėrių karaliumi",
+   "why": "Nors toks karalius džiunglėse beveik negyvena: jam labiau tinka atviros savanos.",
+   "src": "https://en.wikipedia.org/wiki/Lion"
+  },
+  "H16": {
+   "t": "Nuo ___ laiko praėjo daug metų"
+  },
+  "H17": {
+   "t": "Tarsi slenkstis tarp dviejų dienų: laikas, kai laikrodis rodo 00:00",
+   "why": "Tai temos raktas: jis eina per visą kryžiažodžio plotį."
+  },
+  "V17": {
+   "t": "Šiandien trečiadienis, o ___ buvo antradienis",
+   "why": "Jis prasideda ta pačia raide kaip vidurnaktis: vos dvylikta valanda praeina, diena jau priklauso praeičiai."
+  },
+  "H18": {
+   "t": "„___ esu namie“, – sakai apie save"
+  },
+  "H19": {
+   "t": "Mama ___ vaikams šiandien eiti miegoti vėliau",
+   "why": "Būtasis laikas žodžio „leisti“."
+  },
+  "H20": {
+   "t": "Paveikslas ___ ant sienos"
+  },
+  "V21": {
+   "t": "Norėjau ateiti, ___ susirgau"
+  },
+  "H22": {
+   "t": "Gamos nata tarp re ir fa"
+  },
+  "V23": {
+   "t": "„___ suvalgė mano košę?“ – klausia meškiukas pasakoje"
+  },
+  "V24": {
+   "t": "Mes laukiame svečių: rytoj jie aplankys ___"
+  },
+  "H25": {
+   "t": "Mėsėdžių būrio žvėris, mintantis beveik vien bambukais",
+   "why": "Per dieną suvalgo 9–14 kilogramų bambuko, nes energijos jame mažai. Stiebą prilaiko ataugėle, panašia į nykštį.",
+   "src": "https://en.wikipedia.org/wiki/Giant_panda"
+  },
+  "V26": {
+   "t": "Tiek ratų turi dviratis"
+  },
+  "H27": {
+   "t": "Meškerės dalis, ant kurios vyniojamas valas"
+  },
+  "H28": {
    "t": "Mėnuo, kadaise vadintas ragučiu",
    "why": "Senuosiuose raštuose jis vadintas ir didžiuoju ragučiu, ir pusčiumi. Iš kur kilo dabartinis pavadinimas, tiksliai nežinoma, bet kartais jis siejamas su sausais žiemos orais.",
    "src": "https://www.vle.lt/Straipsnis/sausis"
-  },
-  "V1": {
-   "t": "Lotyniškai šis žodis reiškė skolų knygą",
-   "why": "Romėnai skolas rinkdavo pirmąją mėnesio dieną, vadintą „kalendae“. Todėl sąskaitų knyga vadinosi „calendarium“.",
-   "src": "https://en.wikipedia.org/wiki/Calendar"
-  },
-  "V2": {
-   "t": "Japonijoje per Naujuosius jis suskamba 108 kartus",
-   "why": "Pagal vieną aiškinimą tiek yra žmogaus ydų, nuo kurių reikia apsivalyti. Kai kuriose šventyklose 107 dūžiai skamba senaisiais metais, o paskutinis – jau naujaisiais.",
-   "src": "https://en.wikipedia.org/wiki/Joya_no_Kane"
-  },
-  "V4": {
-   "t": "Taikus Baltijos šalių „ginklas“ prieš sovietus 1988-aisiais",
-   "why": "Todėl šis laikas vadinamas Dainuojančia revoliucija. Pavadinimą sugalvojo estų dailininkas Heinzas Valkas, 1988 m. birželį matęs, kaip Taline naktimis dainuoja minios.",
-   "src": "https://en.wikipedia.org/wiki/Singing_Revolution"
-  },
-  "V5": {
-   "t": "Prietaisas, kurio rodyklės sukasi taip, kaip slinko saulės šešėlis",
-   "why": "Pirmieji laikrodžiai su rodyklėmis sukurti Šiaurės pusrutulyje pagal saulės laikrodžius. Ten šešėlis horizontaliame ciferblate juda būtent į tą pusę.",
-   "src": "https://en.wikipedia.org/wiki/Clockwise"
-  },
-  "V6": {
-   "t": "Pasak Franklino, jie, kaip ir žuvis, po trijų dienų ima dvokti",
-   "why": "Benjaminas Franklinas tai išspausdino savo 1736 m. kalendoriuje „Poor Richard“, pilname patarimų ir juokelių.",
-   "src": "https://founders.archives.gov/documents/Franklin/01-02-02-0019"
-  },
-  "V8": {
-   "t": "Kiritimatis – ___, kuri viena pirmųjų pasaulyje sutinka Naujuosius",
-   "why": "Čia galioja laiko juosta UTC+14, tad metai pasikeičia 12 valandų anksčiau nei Lietuvoje. „Kiritimati“ yra vietine kalba užrašytas angliškas žodis „Christmas“.",
-   "src": "https://en.wikipedia.org/wiki/Kiritimati"
   }
- },
- "color": "night"
+ }
 }

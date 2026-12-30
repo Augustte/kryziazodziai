@@ -1,62 +1,103 @@
 {
  "id": "mini-2",
  "title": "Mini Nr. 2",
+ "color": "leaf",
  "grid": [
-  "BAMBUKAS",
-  "A.Ė...N.",
-  "I.NEONAS",
-  "K.U.D.N.",
-  "AVOKADAS",
-  "L..A..S.",
-  "AITVARAS",
-  "S..A..S."
+  "KAVA.KAS",
+  "I.O.TOLI",
+  "VAKAR.F.",
+  "I.AZOTAS",
+  "SESIJA.V",
+  ".Ž.JAUTĖ",
+  "TYLA.R.R",
+  "ĄSA.DĖDĖ"
  ],
  "clues": {
   "H1": {
-   "t": "Pandų maistas, kuris yra ne medis, o žolė",
-   "why": "Bambukai priklauso miglinių šeimai, kaip ir kviečiai. Kai kurie per parą paauga iki 90 cm.",
-   "src": "https://en.wikipedia.org/wiki/Bamboo"
-  },
-  "H4": {
-   "t": "Dujos, kurių vardas graikiškai reiškia „naujas“",
-   "why": "Neonas atrastas 1898 m. Londone. Tekant elektros srovei jis šviečia ryškia raudonai oranžine spalva.",
-   "src": "https://en.wikipedia.org/wiki/Neon"
-  },
-  "H6": {
-   "t": "Uoga, kurią dažniausiai tepame ant skrebučio",
-   "why": "Botanikai avokadą laiko uoga su viena sėkla. Žodis kilo iš actekų kalbos „āhuacatl“.",
-   "src": "https://en.wikipedia.org/wiki/Avocado"
-  },
-  "H8": {
-   "t": "Žaislas vėjyje, 1901 m. pakėlęs Marconi radijo anteną",
-   "why": "Gruodžio 12 d. Niufaundlande Guglielmo Marconi pranešė išgirdęs per Atlantą atsklidusią Morzės abėcėlės raidę S. Anteną ore laikė aitvaras. Kai kas iki šiol abejoja, ar signalas tikrai buvo girdimas.",
-   "src": "https://www.heritage.nf.ca/society/marconi.html"
-  },
-  "V1": {
-   "t": "Ežeras, kuriame telpa daugiau nei penktadalis pasaulio gėlo paviršinio vandens",
-   "why": "Baikalo gylis siekia 1642 m. Jis laikomas ir seniausiu pasaulio ežeru: jam 25–30 mln. metų.",
-   "src": "https://en.wikipedia.org/wiki/Lake_Baikal"
-  },
-  "V2": {
-   "t": "Kasmet nuo Žemės nutolsta beveik keturiais centimetrais",
-   "why": "Tiksliau, apie 3,8 cm. Tai matuojama lazeriu: spindulys atsispindi nuo Mėnulyje paliktų veidrodinių atšvaitų ir grįžta maždaug per 2,5 sekundės. „Mėnuo“ yra senesnis Mėnulio vardas.",
-   "src": "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments"
-  },
-  "V3": {
-   "t": "Vaisius, susidarantis iš daugybės suaugusių uogų",
-   "why": "Ananaso žiedų mezginės virsta uogomis, o jos suauga į vieną didelį vaisių.",
-   "src": "https://en.wikipedia.org/wiki/Pineapple"
-  },
-  "V5": {
-   "t": "Plona po akimis, stora ant padų",
-   "why": "Po akimis oda yra apie 0,5 mm storio, o ant delnų ir padų – apie 4 mm.",
-   "src": "https://en.wikipedia.org/wiki/Skin"
-  },
-  "V7": {
    "t": "Rytinis gėrimas, kuriam Bachas skyrė visą kantatą",
    "why": "Tėvas grasina neleisti dukrai tekėti, jei ji neatsisakys kavos. Ji slapta nusprendžia tekėti tik už to, kas leis ją gerti. Kantata skambėjo Leipcigo kavinėje apie 1735 m.",
    "src": "https://en.wikipedia.org/wiki/Schweigt_stille,_plaudert_nicht,_BWV_211"
+  },
+  "V1": {
+   "t": "Ir vaisius plaukuota žievele, ir neskraidantis paukštis",
+   "why": "Vaisius kilęs iš Kinijos ir angliškai vadintas kiniškuoju agrastu. 1959 m. Naujosios Zelandijos eksportuotojai jam davė naują pavadinimą.",
+   "src": "https://en.wikipedia.org/wiki/Kiwifruit"
+  },
+  "V2": {
+   "t": "Vienas dengia laišką, kitas – akį",
+   "play": true,
+   "why": "Abu užsiveria ir paslepia tai, kas viduje. Akies vokai per minutę sumirksi maždaug 15 kartų."
+  },
+  "H3": {
+   "t": "„___ ten?“ – klausi, kai kas nors pasibeldžia"
+  },
+  "V3": {
+   "t": "„___ ieškai?“ – klausi, kai kas nors verčia stalčius"
+  },
+  "V4": {
+   "t": "Pirmoji graikų raidė"
+  },
+  "V5": {
+   "t": "Gamos nata po la"
+  },
+  "H6": {
+   "t": "Ne arti, o ___"
+  },
+  "V6": {
+   "t": "Miestas, į kurį graikai pateko pasislėpę mediniame arklyje",
+   "why": "XIX a. jo griuvėsius dabartinėje Turkijoje kasinėjo Heinrichas Schliemannas. Kasdamas jis pats sunaikino daug senojo miesto liekanų, jų net neaprašęs.",
+   "src": "https://en.wikipedia.org/wiki/Troy"
+  },
+  "H7": {
+   "t": "___ buvo pirmadienis, šiandien – antradienis",
+   "why": "Angliškai šis žodis yra „Yesterday“. Taip pavadintą „The Beatles“ dainą Paulas McCartney, kaip pats pasakojo, išgirdo sapne.",
+   "src": "https://en.wikipedia.org/wiki/Yesterday_(song)"
+  },
+  "V8": {
+   "t": "Žemynas, kuriame gyvena daugiau nei pusė pasaulio žmonių",
+   "why": "Vien Indijoje ir Kinijoje jų yra beveik trys milijardai.",
+   "src": "https://en.wikipedia.org/wiki/Asia"
+  },
+  "H9": {
+   "t": "Dujos, kurių ore daugiau nei visų kitų kartu sudėjus",
+   "why": "Jos sudaro apie 78 % oro, o deguonis – apie 21 %. Įkvepiame jų kiekvieną kartą, bet kūnas jų iš oro nepanaudoja.",
+   "src": "https://en.wikipedia.org/wiki/Nitrogen"
+  },
+  "V10": {
+   "t": "1966 m. pavogtą futbolo čempionato trofėjų rado šuo Piklis. Tai buvo paauksuota ___",
+   "why": "Ji gulėjo Londono gatvėje prie automobilio rato, suvyniota į laikraštį. Šuns šeimininkas gavo beveik 5000 svarų atlygį.",
+   "src": "https://en.wikipedia.org/wiki/Pickles_(dog)"
+  },
+  "V11": {
+   "t": "Praėjusį šeštadienį turguje pardavėja obuolius ___ senomis svarstyklėmis",
+   "why": "Būtasis laikas žodžio „sverti“."
+  },
+  "H12": {
+   "t": "Metas, kai studentai nemiega ir laiko egzaminus",
+   "why": "Lotyniškai „sessio“ reiškia sėdėjimą: iš pradžių taip vadinti posėdžiai."
+  },
+  "V13": {
+   "t": "Miško gyvūnas, kuris išsigandęs susisuka į dygliuotą kamuolį"
+  },
+  "H14": {
+   "t": "Praėjusią žiemą slidininkas ___ šaltį net su storomis pirštinėmis",
+   "why": "Būtasis laikas žodžio „jausti“."
+  },
+  "H15": {
+   "t": "Johno Cage’o kūrinyje „4′33″“ pianistas nepaliečia klavišų: iš fortepijono sklinda tik ___",
+   "src": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3"
+  },
+  "V15": {
+   "t": "Dvyniai gimė ___ pačią dieną"
+  },
+  "V16": {
+   "t": "Šeštoji gamos nata"
+  },
+  "H17": {
+   "t": "Puodelio dalis, už kurios jį laikai"
+  },
+  "H18": {
+   "t": "Mamos arba tėčio brolis"
   }
- },
- "color": "leaf"
+ }
 }

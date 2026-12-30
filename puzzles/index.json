@@ -1,5 +1,21 @@
 [
  {
+  "id": "mini-6",
+  "title": "Mini Nr. 6",
+  "size": "8 × 8",
+  "color": "sea",
+  "grid": [
+   "V.REIKIA",
+   "ORAS.A.P",
+   "M.ŠMĖKLA",
+   "BITĖ.T.R",
+   "A.E.GUMA",
+   "TILTAS.T",
+   "A.I.LAVA",
+   "SKONIS.S"
+  ]
+ },
+ {
   "id": "mini-5",
   "title": "Mini Nr. 5",
   "size": "8 × 8",

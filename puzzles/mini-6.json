@@ -1,0 +1,87 @@
+{
+ "id": "mini-6",
+ "title": "Mini Nr. 6",
+ "color": "sea",
+ "grid": [
+  "V.REIKIA",
+  "ORAS.A.P",
+  "M.ŠMĖKLA",
+  "BITĖ.T.R",
+  "A.E.GUMA",
+  "TILTAS.T",
+  "A.I.LAVA",
+  "SKONIS.S"
+ ],
+ "clues": {
+  "H2": {
+   "t": "Kad grupėje bent dviejų žmonių gimtadieniai sutaptų 50 % tikimybe, ___ tik 23 žmonių",
+   "why": "Skaičius mažas, nes iš 23 žmonių susidaro net 253 poros. Susirinkus 57 žmonėms, tikimybė jau viršija 99 %.",
+   "src": "https://math.hmc.edu/funfacts/?p=206"
+  },
+  "H6": {
+   "t": "Traškučių pakelį išpučia ne paprastas ___, o azotas",
+   "why": "Nuo deguonies aliejus apkarsta, o nuo drėgmės traškučiai suminkštėja. Azotas nekenkia: jo yra apie 78 % ir to, kuo kvėpuojame.",
+   "src": "https://www.mentalfloss.com/article/51993/why-are-potato-chip-bags-always-half-empty"
+  },
+  "H7": {
+   "t": "Pamėklė. Vieną tokią laboratorijoje „sukūrė“ negirdimas ventiliatoriaus garsas",
+   "why": "Inžinierius Vicas Tandy akies krašteliu matė pilką figūrą, kol rado kaltininką: naują ventiliatorių. Jis padarė išvadą, kad labai žemas, ausiai negirdimas garsas gali sukelti nerimą ir regėjimus.",
+   "src": "https://en.wikipedia.org/wiki/Vic_Tandy"
+  },
+  "H8": {
+   "t": "Per visą gyvenimą ji pagamina tik dvyliktadalį arbatinio šaukštelio medaus",
+   "why": "Vadinasi, vienam arbatos šaukšteliui medaus reikia maždaug dvylikos darbininkių viso gyvenimo darbo.",
+   "src": "https://www.in.gov/dnr/kids/animals/insects/honeybees"
+  },
+  "H9": {
+   "t": "Akmens amžiaus kramtomoji ___ išsaugojo 5700 metų senumo žmogaus DNR",
+   "why": "Tai buvo beržo tošies derva, rasta Danijoje. Iš jos sužinota, kad moteris buvo tamsiaplaukė, mėlynakė ir neseniai valgė lazdyno riešutų bei antienos.",
+   "src": "https://www.smithsonianmag.com/science-nature/human-genome-recovered-5700-year-old-chewing-gum-180973801/"
+  },
+  "H10": {
+   "t": "Statinys, per kurį kareiviai tyčia eina ne į koją, kad jo neįsiūbuotų",
+   "why": "1831 m. Anglijoje statinys įsiūbavo ir įgriuvo, kai juo koja į koją žygiavo 74 kareiviai. Visi liko gyvi, o armija po to įsakė tokiose vietose eiti ne į taktą.",
+   "src": "https://en.wikipedia.org/wiki/Broughton_Suspension_Bridge"
+  },
+  "H11": {
+   "t": "Išsiveržusi magma. Lempos, pavadintos jos vardu, padeda šifruoti internetą",
+   "why": "Įmonė „Cloudflare“ filmuoja apie šimtą tokių lempų. Jų burbulai juda nenuspėjamai, todėl iš vaizdo gaunami atsitiktiniai skaičiai šifravimo raktams.",
+   "src": "https://cloudflare.com/learning/ssl/lava-lamp-encryption"
+  },
+  "H12": {
+   "t": "Skrendant lėktuvu sūrus ir saldus ___ jaučiamas silpniau",
+   "why": "Taip yra dėl mažesnio oro slėgio ir variklių triukšmo. Sodrus pomidorų sulčių skonis triukšme kaip tik sustiprėja, todėl lėktuvuose jas taip mėgsta.",
+   "src": "https://news.cornell.edu/node/284419"
+  },
+  "V1": {
+   "t": "Australijos gyvūnas, kurio išmatos – kubeliai",
+   "why": "Kampus suformuoja nevienodai standžios žarnos sienelės. Kubeliai nenurieda nuo akmenų, tad, manoma, jais patogu žymėti teritoriją.",
+   "src": "https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/"
+  },
+  "V2": {
+   "t": "Lipniojo ___ istorija prasidėjo nuo klijų, kurie laikė per silpnai",
+   "why": "Klijai sukurti 1968 m. Vėliau kolega jais priklijavo žymeklius giesmyne, kad atsistojus giedoti jie neiškristų, ir taip rado, kam jie tinka.",
+   "src": "https://lemelson.mit.edu/resources/art-fry-spencer-silver"
+  },
+  "V3": {
+   "t": "Kas lieka iš ilgos kalbos, kai išmeti viską, kas nesvarbu",
+   "why": "Rašyti trumpai sunkiau. 1657 m. Blaise’as Pascalis atsiprašė, kad laiškas ilgas, nes neturėjo laiko parašyti trumpesnio.",
+   "src": "https://quoteinvestigator.com/2012/04/28/shorter-letter/"
+  },
+  "V4": {
+   "t": "Dykumos milžinas, kurio pirmoji „ranka“ dažnai išauga tik po 50 metų",
+   "why": "Taip auga saguaras, milžinas iš vesternų. Pirmuosius aštuonerius metus jis paūgėja vos po kelis centimetrus per metus, bet gali išgyventi daugiau nei 150 metų.",
+   "src": "https://www.nps.gov/sagu/learn/nature/how-saguaros-grow.htm"
+  },
+  "V5": {
+   "t": "Prekybos ___: pirmasis prieš 2000 metų už monetą įpildavo šventinto vandens",
+   "why": "Jį aprašė Heronas iš Aleksandrijos. Monetos svoris palenkdavo svirtį, ši atkimšdavo indą, o monetai nuslydus vanduo sustodavo.",
+   "src": "https://www.mentalfloss.com/history/worlds-first-vending-machine-dispensed-holy-water"
+  },
+  "V9": {
+   "t": "Tarakonas be galvos ___ išgyventi dar savaitę ar ilgiau",
+   "why": "Jis kvėpuoja ne per nosį, o per skylutes kūno šonuose, ir smegenys kvėpavimo nevaldo. Galiausiai jis žūva iš bado, nes be galvos negali ėsti.",
+   "src": "https://www.sciencefocus.com/nature/can-a-cockroach-really-live-without-its-head"
+  }
+ }
+}

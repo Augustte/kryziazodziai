@@ -130,3 +130,7 @@ input,textarea{font:inherit;color:inherit;background:var(--bg);border:1px solid 
 .large .pan .grid{padding:6px}
 .large{position:relative}.large:not(.whole) .grid{--s:34px}.rating .large:not(.whole) .grid{--s:26px}
 .zoom{position:absolute;right:10px;bottom:90px;z-index:2;background:var(--ink);color:var(--bg);border-radius:999px;padding:0 16px;min-height:44px;font-size:15px}.rating .zoom{bottom:88px;min-height:36px;padding:0 12px;font-size:14px}
+/* Neišsiųstų įvertinimų burbuliukas pradžios puslapio apačioje. */
+.bubble{position:fixed;z-index:2;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));box-shadow:0 4px 18px #0005;white-space:nowrap}.home:has(.bubble:not([hidden])){padding-bottom:84px}
+.marks button[hidden]+button{grid-column:1/-1}.marks button{line-height:1.2}
+a.primary{display:block;text-align:center;text-decoration:none}

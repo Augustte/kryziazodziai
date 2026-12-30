@@ -84,8 +84,9 @@ async function home() {
       items.length > 60 ? el('p', { className: 'tally' }, `Išspręsta ${solved} iš ${items.length}`)
         : el('div', { className: 'tally', role: 'img', 'aria-label': `Išspręsta ${solved} iš ${items.length}` }, ...items.map((x, i) => el('i', { className: i < solved ? 'on' : '' }))),
       el('a', { className: 'big', href: `#${top.q.id}` }, el('div', { className: 'info' }, el('strong', {}, name(top)), el('span', {}, [top.q.theme && top.q.title, top.begun ? `${top.pr}\u00a0%` : top.note].filter(Boolean).join(', ')), el('span', { className: 'cta' }, top.go)), el('div', { className: 'pic' }, thumb(top))))),
-    el('div', { className: 'wrap body' }, installCard(), nav, out, el('button', { type: 'button', className: 'move', on: { click: transfer } }, 'Perkelti eigą į kitą įrenginį'))));
-  fill();
+    el('div', { className: 'wrap body' }, installCard(), nav, out, el('button', { type: 'button', className: 'move', on: { click: transfer } }, 'Perkelti eigą į kitą įrenginį')),
+    (ui.send = el('button', { type: 'button', className: 'primary bubble', on: { click: sendAll } }))));
+  fill(); bubble();
 }
 const opened = new Set();
 let filter = load('kz-filter', 'Neišspręsti');
@@ -291,36 +292,49 @@ function rate() { if (dlg.open) dlg.close(); setRating(!rating); }
 function rateBox(k) {
   if (rated === k) return; // tas pats klausimas: neperpiešti, kad nedingtų rašoma pastaba
   rated = k;
-  const fb = load(fbKey(), {}), f = () => (fb[k.text] ??= { r: '', n: '' }), i = z.words.indexOf(k), last = i === z.words.length - 1;
-  const has = w => fb[w.text]?.r || fb[w.text]?.n?.trim();
+  let fb = load(fbKey(), {});
+  const f = () => (fb[k.text] ??= { r: '', n: '' }), i = z.words.indexOf(k), last = i === z.words.length - 1;
   const kinds = [['gerai', 'Geras'], ['blogai', 'Netinka']];
-  const bs = kinds.map(([r, t]) => el('button', { type: 'button', on: { click: () => { f().r = f().r === r ? '' : r; put(); } } }, t));
+  const bs = kinds.map(([r, t]) => el('button', { type: 'button', on: { click: () => { fb = load(fbKey(), {}); f().r = f().r === r ? '' : r; put(); } } }, t));
   const paint = () => {
     bs.forEach((x, n) => x.setAttribute('aria-pressed', fb[k.text]?.r === kinds[n][0]));
   };
-  const put = () => { save(fbKey(), fb); paint(); };
+  const put = () => { Object.assign(f(), { k: k.key }); save(fbKey(), fb); paint(); bubble(); };
   const note = el('textarea', { rows: 2, placeholder: 'Pastaba (nebūtina)', 'aria-label': `Pastaba klausimui ${k.n}`, value: fb[k.text]?.n || '',
-    on: { input: e => { f().n = e.target.value; put(); }, blur: () => scrollTo(0, 0) } });
-  const copy = el('button', { type: 'button', className: last ? 'go' : '', on: { click: () => sendRating(fb, has) } }, 'Siųsti į GitHub');
+    on: { input: e => { fb = load(fbKey(), {}); f().n = e.target.value; put(); }, blur: () => scrollTo(0, 0) } });
+  ui.send = el('button', { type: 'button', className: last ? 'go' : '', on: { click: sendAll } });
   ui.box.replaceChildren(note, el('div', { className: 'marks' }, ...bs), el('div', { className: 'info' }, ...(st.done ? whyNodes(k) : [el('p', {}, 'Paaiškinimas pasirodys, kai išspręsi kryžiažodį.')])),
-    el('div', { className: 'marks' }, copy, el('button', { type: 'button', className: last ? '' : 'go', on: { click: () => step(1) } }, last ? 'Į pradžią' : `Kitas (${i + 2} iš ${z.words.length})`)));
-  ui.box.scrollTop = 0; paint();
+    el('div', { className: 'marks' }, ui.send, el('button', { type: 'button', className: last ? '' : 'go', on: { click: () => step(1) } }, last ? 'Į pradžią' : `Kitas (${i + 2} iš ${z.words.length})`)));
+  ui.box.scrollTop = 0; paint(); bubble();
 }
-// Atidaro viešą „GitHub“ įrašo formą su jau surašytu tekstu; žmogui lieka ją pateikti.
-const ISSUES = 'https://github.com/Augustte/kryziazodziai/issues/new';
-async function sendRating(fb, has) {
-  const list = z.words.filter(has);
-  if (!list.length) return toast('Pirma įvertink bent vieną klausimą');
-  const line = (k, full) => { const x = fb[k.text]; return `- ${k.key}${full ? ` „${k.text}“` : ''}: ${[x.r, x.n.trim()].filter(Boolean).join(', ')}`; };
-  const link = body => `${ISSUES}?title=${encodeURIComponent(`Įvertinimas: ${z.title}`)}&body=${encodeURIComponent(body)}`;
-  const texts = [true, false].map(full => [`${z.id}, įvertinta ${list.length} iš ${z.words.length}`, '', ...list.map(k => line(k, full))].join('\n'));
-  // Per ilgos nuorodos „GitHub“ nepriima: tada siunčiama be klausimų tekstų, o jei ir to per daug – tekstas nukopijuojamas.
-  let url = texts.map(link).find(u => u.length < 7500);
-  if (!url) {
-    try { await navigator.clipboard.writeText(texts[0]); } catch { return show('Įvertinimo tekstas', el('textarea', { readOnly: true, rows: 12, value: texts[0] })); }
-    url = link('Tekstas nukopijuotas: įklijuok jį čia.');
-  }
-  el('a', { href: url, target: '_blank', rel: 'noopener' }).click();
+// Neišsiųsti visų kryžiažodžių įvertinimai. Prie kiekvieno saugomas jo klausimo tekstas ir numeris, todėl perdarius kryžiažodį sena pastaba prie naujo klausimo neprikimba.
+const ISSUES = 'https://github.com/Augustte/kryziazodziai/issues/new', LONGEST = 7500; // ilgesnių nuorodų „GitHub“ nepriima
+const said = x => [x.r, x.n?.trim()].filter(Boolean).join(', ');
+const unsent = () => Object.keys(localStorage).filter(k => k.startsWith('kz-fb:')).sort().flatMap(key =>
+  Object.entries(load(key, {})).filter(([, x]) => said(x) && x.sent !== said(x)).map(([text, x]) => ({ key, text, x, said: said(x) })));
+const issueLink = list => {
+  const ids = [...new Set(list.map(e => e.key))].map(k => k.slice(6));
+  const body = ids.map(id => [`**${id}**`, ...list.filter(e => e.key === `kz-fb:${id}`).map(e => `- ${e.x.k ? `${e.x.k} ` : ''}„${e.text}“: ${e.said}`)].join('\n')).join('\n\n');
+  return `${ISSUES}?title=${encodeURIComponent(`Įvertinimai: ${ids.join(', ')}`)}&body=${encodeURIComponent(body)}`;
+};
+const bubble = () => { const n = unsent().length; if (ui.send) { ui.send.hidden = !n; ui.send.textContent = `Siųsti įvertinimus (${n})`; } };
+function sendAll() {
+  const all = unsent();
+  bubble();
+  if (!all.length) return dlg.open ? (dlg.close(), toast('Viskas išsiųsta')) : toast('Naujų įvertinimų nėra');
+  // Kas netelpa į vieną nuorodą, keliauja kitu įrašu.
+  let n = 1;
+  while (n < all.length && issueLink(all.slice(0, n + 1)).length < LONGEST) n++;
+  const part = all.slice(0, n), rest = all.length - n;
+  const done = () => {
+    for (const e of part) { const fb = load(e.key, {}); if (fb[e.text]) { fb[e.text].sent = e.said; save(e.key, fb); } }
+    sendAll();
+  };
+  const ask = () => show('Ar pateikei?', el('p', {}, 'Jei „GitHub“ puslapyje paspaudei pateikimo mygtuką, pažymėsiu šiuos įvertinimus kaip išsiųstus. Jei ne, jie lieka čia.'),
+    el('button', { type: 'button', className: 'primary', on: { click: done } }, 'Taip, pateikiau'),
+    el('button', { type: 'button', className: 'second', on: { click: () => dlg.close() } }, 'Dar ne'));
+  show('Siųsti įvertinimus', el('p', {}, `Atsidarys viešas „GitHub“ įrašas su įvertinimais (${n}). Ten paspausk pateikimo mygtuką ir grįžk čia.${rest ? ` Likę ${rest} netelpa, juos siųsi kitu įrašu.` : ''}`),
+    el('a', { className: 'primary', href: issueLink(part), target: '_blank', rel: 'noopener', on: { click: () => setTimeout(ask, 300) } }, 'Atidaryti GitHub'));
 }
 // Temos spalvos ir paaiškinimas atsiranda tik išsprendus.
 const themeNote = () => z.theme && el('div', { className: 'themebox' }, el('h3', {}, `Tema: ${z.theme.title}`), el('p', {}, z.theme.text));

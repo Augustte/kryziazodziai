@@ -331,7 +331,7 @@ function win() {
     el('button', { type: 'button', className: 'second', on: { click: () => { go(z.words[0]); rate(); } } }, 'Vertinti klausimus'));
 }
 // Paaiškinimai atskleidžia atsakymus, todėl rodomi tik išsprendus.
-const whyNodes = k => [el('h3', {}, k.cells.map(i => z.cells[i]).join('')), el('p', {}, k.why),
+const whyNodes = k => [el('h3', {}, k.cells.map(i => z.cells[i]).join('')), k.why && el('p', {}, k.why),
   k.src && el('a', { href: k.src, target: '_blank', rel: 'noopener' }, 'Šaltinis')].filter(Boolean);
 function explain() {
   show('Paaiškinimai', themeNote(), ...z.words.map(k => el('article', { className: 'why' },

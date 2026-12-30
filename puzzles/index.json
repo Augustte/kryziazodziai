@@ -1,5 +1,21 @@
 [
  {
+  "id": "mini-10",
+  "title": "Mini Nr. 10",
+  "size": "8 × 8",
+  "color": "brick",
+  "grid": [
+   "Š.ŠILUMA",
+   "VĖTRA.O.",
+   "I.A.PERU",
+   "ETIKA.KO",
+   "SI.RIMAS",
+   "APIE.A.T",
+   ".A.TAMSA",
+   "GITARA.S"
+  ]
+ },
+ {
   "id": "mini-9",
   "title": "Mini Nr. 9",
   "size": "7 × 7",

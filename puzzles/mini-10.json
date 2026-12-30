@@ -1,0 +1,104 @@
+{
+ "id": "mini-10",
+ "title": "Mini Nr. 10",
+ "color": "brick",
+ "grid": [
+  "Š.ŠILUMA",
+  "VĖTRA.O.",
+  "I.A.PERU",
+  "ETIKA.KO",
+  "SI.RIMAS",
+  "APIE.A.T",
+  ".A.TAMSA",
+  "GITARA.S"
+ ],
+ "clues": {
+  "V1": {
+   "t": "Iš Saulės iki Žemės ji atkeliauja per 8 minutes ir 20 sekundžių",
+   "why": "Todėl Saulę visada matome tokią, kokia ji buvo prieš aštuonias minutes. Jei ji staiga užgestų, dar tiek laiko nieko nepastebėtume.",
+   "src": "https://en.wikipedia.org/wiki/Sunlight"
+  },
+  "H2": {
+   "t": "Radiatoriaus gėrybė, kurios megztinis negamina, tik neleidžia jai pabėgti",
+   "why": "Tarp vilnos plaukelių įstringa oro, o jis šilumą praleidžia prastai. Todėl megztiniu apvyniotas ledas tirptų lėčiau, o ne greičiau."
+  },
+  "V2": {
+   "t": "„___ ir aš!“ – sušunka svečias tarpduryje",
+   "why": "Šiuo žodeliu parodome tai, kas ką tik atsirado prieš akis."
+  },
+  "V3": {
+   "t": "Duona ___ sviestas"
+  },
+  "V4": {
+   "t": "Jų pilna ir medyje, ir sąsiuvinyje",
+   "play": true,
+   "why": "Pirmieji nukrinta rudenį, o antruosius išplėši pats."
+  },
+  "V5": {
+   "t": "Daržovė, kuri būna ne tik oranžinė, bet ir violetinė ar balta",
+   "why": "Per karą britai skleidė gandą, kad jų lakūnai naktį taip gerai mato dėl jos. Iš tikrųjų priešo lėktuvus jie rasdavo radaru.",
+   "src": "https://en.wikipedia.org/wiki/Carrot"
+  },
+  "H6": {
+   "t": "Vėjas, kuris jau nebešiurena medžius, o laužo jų šakas",
+   "why": "Vėjo stiprumas skaičiuojamas Boforto balais nuo 0 iki 12. Iš pradžių juos nustatydavo ne prietaisu, o pagal tai, kiek burių dar atlaiko laivas.",
+   "src": "https://en.wikipedia.org/wiki/Beaufort_scale"
+  },
+  "H7": {
+   "t": "Pietų Amerikos šalis, kurioje pradėta auginti bulves",
+   "why": "Bulves prieš 7000–10 000 metų prisijaukino žmonės prie Titikakos ežero. Anduose ir dabar auga apie 3000 jų veislių.",
+   "src": "https://en.wikipedia.org/wiki/Potato"
+  },
+  "V8": {
+   "t": "Klaipėdoje jis neužšąla net žiemą, todėl laivai plaukia ištisus metus",
+   "why": "Tai šiauriausias neužšąlantis uostas rytinėje Baltijos jūros pakrantėje.",
+   "src": "https://en.wikipedia.org/wiki/Port_of_Klaip%C4%97da"
+  },
+  "H9": {
+   "t": "Filosofijos sritis, kuri aiškinasi, kas gera ir kas bloga",
+   "why": "Žodis kilo iš graikiško „ethos“, reiškiančio būdą ir papročius. Ji klausia ne kaip žmonės elgiasi, o kaip turėtų elgtis."
+  },
+  "V10": {
+   "t": "Kieme sukiojasi kažkokie įtartini ___",
+   "why": "Taip šnekamojoje kalboje vadinami nepažįstami vyrukai. Graikiškas žodis „typos“ iš pradžių reiškė įspaudą."
+  },
+  "V11": {
+   "t": "Graikijos sala, kurios labirinte, pasak mito, gyveno Minotauras",
+   "why": "Joje stovi Knosas, dažnai vadinamas seniausiu Europos miestu. Painus jo rūmų planas ir galėjo įkvėpti pasakojimą apie labirintą.",
+   "src": "https://en.wikipedia.org/wiki/Knossos"
+  },
+  "H12": {
+   "t": "„___ ieškai?“ – klausi, kai kas nors verčia stalčius"
+  },
+  "H13": {
+   "t": "Septintoji gamos nata"
+  },
+  "H14": {
+   "t": "Eilėraščio sąskambis, siejantis „katė“ ir „lapė“",
+   "why": "Anglų kalboje garsėja žodis „orange“: tikslaus sąskambio jam beveik neįmanoma rasti.",
+   "src": "https://en.wikipedia.org/wiki/Orange_(word)"
+  },
+  "V15": {
+   "t": "Lietuviškai – moteris, o gruziniškai taip vadinamas tėtis",
+   "why": "Kūdikiui lengviausia tarti m, p, b ir a, todėl tėvų vardai daugelyje kalbų panašūs. Gruzinai juos tiesiog sukeitė: jų mama – „deda“.",
+   "src": "https://en.wikipedia.org/wiki/Mama_and_papa"
+  },
+  "H16": {
+   "t": "„Filmas ___ meilę“",
+   "why": "Prielinksnis, po kurio visada eina galininkas: apie ką?"
+  },
+  "H17": {
+   "t": "Ji užplūsta kambarį, kai išjungi lempą",
+   "why": "Akys prie jos pripranta pamažu: akių lazdelėms, kuriomis matome prieblandoje, atsigauti reikia daugiau laiko nei spalvas matantiems kūgeliams.",
+   "src": "https://en.wikipedia.org/wiki/Adaptation_(eye)"
+  },
+  "V18": {
+   "t": "Žodelis klausimo pradžioje: „___ ateisi?“"
+  },
+  "H19": {
+   "t": "Instrumentas, kuriuo astronautas Chrisas Hadfieldas grojo kosmoso stotyje",
+   "why": "2013 m. jis ten atliko Davido Bowie „Space Oddity“. Tai buvo pirmas kosmose nufilmuotas muzikos klipas.",
+   "src": "https://en.wikipedia.org/wiki/Space_Oddity"
+  }
+ }
+}

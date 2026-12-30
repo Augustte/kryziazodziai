@@ -61,10 +61,12 @@ header div{display:flex;justify-content:flex-end}
 .cluebar{width:100%;display:grid;grid-template-columns:48px 1fr 48px;background:var(--tint);color:var(--ink);min-height:70px}
 .cluebar>button{font-size:28px}.cluebar .cluetext{font-size:17px;line-height:1.3;text-align:left;padding:7px 0}
 .lists{display:none}
-.kb{padding:8px 4px 6px;display:grid;gap:6px;background:var(--bg)}
-.kb div{display:flex;justify-content:center;gap:5px}
-.kb button{flex:0 1 calc((100% - 40px)/9);max-width:70px;height:clamp(38px,6.2dvh,54px);border-radius:8px;background:var(--key);font:600 24px/1 var(--disp);padding:0}
-.kb button:active{background:var(--gold);color:#14161f}.kb .wide{flex-basis:18%;max-width:120px}
+/* Klaviatūra: tikras QWERTY išdėstymas 20 stulpelių tinklelyje (raidė = 2 stulpeliai), kad raidės būtų ten pat, kur telefono klaviatūroje. Lietuviškos raidės – atskira juosta viršuje. Q, W, X lieka savo vietose, bet neveikia. */
+.kb{padding:8px 3px 6px;display:grid;gap:7px;background:var(--bg)}
+.kb div{display:grid;grid-template-columns:repeat(20,1fr);width:100%;max-width:700px;margin:auto}
+.kb button{grid-column:span 2;margin:0 2.5px;min-width:0;height:clamp(38px,6.2dvh,54px);border-radius:8px;background:var(--key);font:600 24px/1 var(--disp);padding:0}
+.kb div:nth-child(1) :first-child,.kb div:nth-child(3) :first-child{grid-column:2/span 2}.kb div:nth-child(4) :first-child{grid-column:4/span 2}.kb .wide{grid-column:18/span 3}
+.kb div:nth-child(1) button{background:var(--tint)}.kb button:disabled{opacity:.35}.kb button:active:enabled{background:var(--gold);color:#14161f}
 @media (min-width:760px){
  .lists{display:block;position:relative;width:38%;max-width:430px;overflow-y:auto;padding:10px 14px 20px}
  .lists h2{font-size:24px;margin:14px 10px 6px}

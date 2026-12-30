@@ -124,8 +124,8 @@ async function open(id) {
     el('h2', {}, d === 'H' ? 'Horizontaliai' : 'Vertikaliai'),
     ...z.words.filter(k => k.dir === d).map(k => (ui.items[k.key] = el('button', { type: 'button', on: { click: () => go(k) } },
       el('b', {}, k.n), el('span', {}, clueNode(k), ` (${k.cells.length})`, el('span', { className: 'inwhy' }, k.why))))))));
-  const kb = el('div', { className: 'kb' }, ...['ĄČĘĖĮŠŲŪŽ', 'ERTYUIOP', 'ASDFGHJKL', 'ZCVBNM⌫'].map(r => el('div', {}, ...[...r].map(k =>
-    el('button', { type: 'button', className: k === '⌫' ? 'wide' : '', 'aria-label': k === '⌫' ? 'Ištrinti' : k, on: { click: () => (k === '⌫' ? erase() : type(k)) } }, k)))));
+  const kb = el('div', { className: 'kb' }, ...['ĄČĘĖĮŠŲŪŽ', 'QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM⌫'].map(r => el('div', {}, ...[...r].map(k =>
+    el('button', { type: 'button', className: k === '⌫' ? 'wide' : '', 'aria-label': k === '⌫' ? 'Ištrinti' : k, disabled: k !== '⌫' && !LETTERS.includes(k), on: { click: () => (k === '⌫' ? erase() : type(k)) } }, k)))));
   app.replaceChildren(
     el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, z.title, z.theme && el('small', {}, z.theme.title)),
       el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), el('button', { type: 'button', on: { click: rate } }, 'Vertinti'), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),

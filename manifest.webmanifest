@@ -1,2 +1,29 @@
-{"id":"./","name":"Kryžiažodžiai","short_name":"Kryžiažodžiai","lang":"lt","start_url":"./","scope":"./","display":"standalone","background_color":"#1d2c80","theme_color":"#1d2c80",
-"icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+  "id": "./",
+  "name": "Kryžiažodžiai",
+  "short_name": "Kryžiažodžiai",
+  "lang": "lt",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#8dbbff",
+  "theme_color": "#8dbbff",
+  "icons": [
+    {
+      "src": "icons/veidukas-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/veidukas-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/veidukas-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

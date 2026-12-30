@@ -4,77 +4,93 @@
  "color": "plum",
  "theme": {
   "title": "Prie stalo",
-  "text": "Nusidažė tai, ką galima įsidėti į lėkštę ar į padažą. Kiti du žodžiai irgi susiję su maistu: Latvijoje valgomi pilkieji žirniai, o kaip vaistai kadaise siūlyti pomidorai.",
+  "text": "Nusidažė tai, ką galima rasti ant stalo: arbata, kava, sviestas, košė ir ananasas. Prie jų dera ir vata, tik cukraus.",
   "colors": {
-   "H1": [
-    "n"
-   ],
-   "H6": [
-    "m"
-   ],
    "H7": [
     "n"
    ],
-   "H8": [
+   "H9": [
+    "n"
+   ],
+   "V1": [
+    "m"
+   ],
+   "V9": [
     "m"
    ],
    "V4": [
-    "o"
-   ],
-   "V5": [
     "o"
    ]
   }
  },
  "grid": [
-  ".SLYVA.",
-  "A.A.A.S",
-  "CITRINA",
-  "T.V.S.L",
-  "AVIETĖS",
-  "S.J.A.A",
-  ".KARIS."
+  "S.ATRAMA",
+  "VATA.N.P",
+  "I.ARBATA",
+  "ERKĖ.N.R",
+  "S.U.KAVA",
+  "TVOROS.T",
+  "A.T.ŠAKA",
+  "SLIDĖS.I"
  ],
  "clues": {
-  "H1": {
-   "t": "Vaisius, iš kurio varoma šlivovica",
-   "why": "Gėrimo pavadinimas ir reiškia šį vaisių. Serbijoje jo gamybos papročiai 2022 m. įrašyti į UNESCO paveldo sąrašą.",
-   "src": "https://en.wikipedia.org/wiki/Slivovitz"
+  "V1": {
+   "t": "Riebalai, kurie atsiranda ilgai plakant grietinėlę",
+   "why": "Plakant susidaužo mažyčiai riebalų lašeliai ir sulimpa į gabalą. Lieka skystis – pasukos.",
+   "src": "https://en.wikipedia.org/wiki/Butter"
+  },
+  "H2": {
+   "t": "Stulpas, laikantis tiltą, yra jo ___",
+   "why": "Sakoma, kad Archimedas prašė tik vieno atramos taško: su ilgu svertu jis būtų pajudinęs ir Žemę.",
+   "src": "https://en.wikipedia.org/wiki/Archimedes"
   },
   "V2": {
-   "t": "Šalis, kurioje per Kalėdas valgomi pilkieji žirniai su spirgais",
-   "why": "Pasak papročio, žirnius reikia suvalgyti visus, kad kitais metais nebūtų ašarų.",
-   "src": "https://3seaseurope.com/the-celebrated-gray-peas-of-latvia/"
+   "t": "Pradėti puolimą",
+   "why": "Bendratis: ką daryti? Jis atakuoja, jis atakavo."
   },
   "V3": {
-   "t": "XIX amžiaus Amerikoje pomidorai siūlyti kaip ___ nuo nevirškinimo (daugiskaita)",
-   "why": "Gydytojas Johnas Cookas Bennettas skelbė, kad pomidorai gydo viduriavimą ir nevirškinimą, ir ragino juos valgyti net kaip kečupą. Netrukus pardavinėtos ir „pomidorų“ piliulės, nors pomidorų kai kuriose nebuvo.",
-   "src": "https://www.mentalfloss.com/food/when-tomatoes-were-marketed-medicine"
+   "t": "„Sezamai, atsiverk!“ – ___ Ali Baba"
   },
   "V4": {
-   "t": "Rūgštus skystis, kuriame kiaušinio lukštas ištirpsta per parą ar dvi",
-   "why": "Rūgštis suardo kalcį ir virsta burbuliukais. Lieka minkštas kiaušinis su plona plėvele, kurį galima švelniai pamėtyti.",
-   "src": "https://en.wikipedia.org/wiki/Vinegar"
+   "t": "Vaisius, kurį XVIII a. turtuoliai ne valgė, o statė ant stalo pasipuikuoti",
+   "why": "Šiltnamiuose auginti vaisiai buvo labai brangūs. Tą patį rodydavo vienose vaišėse po kitų, kol pradėdavo pūti.",
+   "src": "https://en.wikipedia.org/wiki/Pineapple"
   },
   "V5": {
-   "t": "Ir aštrus meksikietiškas padažas, ir šokis",
-   "why": "Ispaniškai tai tiesiog „padažas“. Šokio muzika taip pavadinta Niujorke, kur susimaišė kubietiški ir kiti ritmai.",
-   "src": "https://en.wikipedia.org/wiki/Salsa_music"
+   "t": "Stotyje stovi keli bilietų ir gėrimų ___",
+   "why": "Vienas – aparatas. I a. Aleksandrijoje Heronas aprašė įrenginį, kuris už monetą įpildavo vyno arba švęsto vandens.",
+   "src": "https://en.wikipedia.org/wiki/Vending_machine"
   },
   "H6": {
-   "t": "Vaisius, kurio sultys tinka nematomam rašalui",
-   "why": "Išdžiūvusių sulčių nematyti, bet pašildžius popierių jos paruduoja. Per Pirmąjį pasaulinį karą taip rašė šnipai.",
-   "src": "https://en.wikipedia.org/wiki/Invisible_ink"
+   "t": "Cukraus ___ – dantisto sugalvotas saldus debesis ant pagaliuko",
+   "why": "Mašiną jai gaminti 1897 m. sukūrė dantistas Williamas Morrisonas ir konditeris Johnas Whartonas.",
+   "src": "https://en.wikipedia.org/wiki/Cotton_candy"
   },
   "H7": {
-   "t": "Uogos, kurių skonį primenanti medžiaga aptikta Paukščių Tako centre",
-   "why": "Tai etilo formiatas. 2009 m. jo aptiko dujų debesyje Šaulio žvaigždyno kryptimi. Ši medžiaga primena ir romo kvapą.",
-   "src": "https://en.wikipedia.org/wiki/Sagittarius_B2"
+   "t": "Gėrimas, dėl kurio mokesčių 1773 m. sukilo Bostonas",
+   "why": "Naktį kolonistai į uostą išmetė daugiau nei 300 dėžių arbatžolių. 1775 m. prasidėjo karas dėl Amerikos nepriklausomybės.",
+   "src": "https://en.wikipedia.org/wiki/Boston_Tea_Party"
   },
   "H8": {
-   "t": "Indiškas patiekalas, kurio prieskonių miltelius išpopuliarino britai",
-   "why": "Indijoje prieskonius kiekvienam patiekalui maišo atskirai. Gatavą mišinį pradėjo pardavinėti britams, norėjusiems to paties skonio namuose.",
-   "src": "https://en.wikipedia.org/wiki/Curry_powder"
+   "t": "Mažas kraujasiurbis, dėl kurio skiepijamės nuo encefalito"
+  },
+  "H9": {
+   "t": "Ir espresas, ir latė, ir kapučinas"
+  },
+  "V9": {
+   "t": "Pusryčių patiekalas iš avižų arba grikių"
+  },
+  "H10": {
+   "t": "Aplink sodybas stovi medinės ___",
+   "why": "Viena tokia – tvora, kelios – jau daugiskaita."
+  },
+  "H11": {
+   "t": "Medžio ___, kurioje paukštis susisuko lizdą"
+  },
+  "H12": {
+   "t": "Dvi ilgos lentos, su kuriomis leidžiamasi nuo snieguoto kalno",
+   "why": "Seniausių liekanos rastos Rusijoje. Joms bent 7000 metų, taigi jos senesnės už ratą.",
+   "src": "https://en.wikipedia.org/wiki/Ski"
   }
  }
 }

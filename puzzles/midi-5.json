@@ -4,150 +4,154 @@
  "color": "night",
  "theme": {
   "title": "Ša, koncertas!",
-  "text": "Nusidažė dešimt muzikos žodžių: instrumentai, natos, stilius ir spektaklis. Dar du žodžiai muzikiniai tik iš klausimo: nugarą publikai rodo dirigentas, o pavasarį sukūrė Vivaldis.",
+  "text": "Nusidažė penki muzikos žodžiai: gama, sonata, opera, gitara ir arfa.",
   "colors": {
-   "H1": [
+   "H15": [
     "o"
    ],
-   "H8": [
+   "V3": [
     "o"
-   ],
-   "V4": [
-    "o"
-   ],
-   "V17": [
-    "o"
-   ],
-   "H9": [
-    "n"
-   ],
-   "H10": [
-    "n"
-   ],
-   "H13": [
-    "n"
-   ],
-   "H18": [
-    "n"
    ],
    "V6": [
+    "o"
+   ],
+   "V15": [
+    "n"
+   ],
+   "V21": [
     "n"
    ]
   }
  },
  "grid": [
-  ".TROMBONAS.",
-  "P.Y.U.B.R.P",
-  "ALTAS.OPERA",
-  "R.A.Ė.J.N.P",
-  "TRIO.NUGARA",
-  "I...V.S...R",
-  "TEMPAS.ŪDRA",
-  "Ū.A.P.A.Ū.C",
-  "REGIS.RĖMAI",
-  "A.M.V.F.A.S",
-  ".PAVASARIS."
+  "ALUS.DINGO",
+  "Š.ŽOLĖ.U.P",
+  "IŠ.NAMUOSE",
+  "SUPA.Ė.V.R",
+  ".KATĖ.GAMA",
+  "JĖGA.NIDA.",
+  "A.A.A.TADA",
+  "VALIUTA.AR",
+  "A.V.GORI.F",
+  "IDĖJA.ARBA"
  ],
  "clues": {
   "H1": {
-   "t": "Varinis pučiamasis, kurio garsą keičia ištraukiamas vamzdis",
-   "why": "Kuo toliau ištrauktas vamzdis, tuo žemesnis garsas. Dauguma kitų varinių turi mygtukus, vadinamus ventiliais.",
-   "src": "https://en.wikipedia.org/wiki/Trombone"
+   "t": "Putojantis gėrimas iš salyklo ir apynių"
+  },
+  "V1": {
+   "t": "Įsivaizduojama linija, apie kurią sukasi Žemė",
+   "src": "https://en.wikipedia.org/wiki/Axial_tilt"
   },
   "V2": {
-   "t": "Kryptis, kurioje saulė tiksliai pateka tik du kartus per metus",
-   "why": "Taip būna per lygiadienius. Vasarą Lietuvoje saulė pateka gerokai arčiau šiaurės, o žiemą – pietų.",
-   "src": "https://en.wikipedia.org/wiki/Equinox"
+   "t": "Kas ten slepiasi ___ durų?"
   },
   "V3": {
-   "t": "Vabzdys, kuris skonį jaučia kojomis",
-   "why": "Nutūpusi ant torto ji iškart žino, ar verta valgyti: ant kojų yra skonio jutikliai. Todėl ji ir trina jas, kad nusivalytų.",
-   "src": "https://en.wikipedia.org/wiki/Housefly"
+   "t": "Beethoveno „Mėnesienos ___“",
+   "why": "Pavadinimą sugalvojo ne pats Beethovenas. Poetas Ludwigas Rellstabas 1824 m. apsakyme šią muziką palygino su mėnesiena virš ežero.",
+   "src": "https://en.wikipedia.org/wiki/Piano_Sonata_No._14_(Beethoven)"
+  },
+  "H4": {
+   "t": "Laukinis Australijos šuo",
+   "why": "Jis loja retai, dažniau staugia. Į Australiją jo protėviai atkeliavo su žmonėmis prieš kelis tūkstančius metų.",
+   "src": "https://en.wikipedia.org/wiki/Dingo"
   },
   "V4": {
-   "t": "Medinis pučiamasis, pagal kurį prieš koncertą derinasi orkestras",
-   "why": "Jis pagroja natą „la“. Šio instrumento garsas skvarbus ir pastovus, todėl kitiems lengva jį girdėti.",
-   "src": "https://en.wikipedia.org/wiki/Oboe"
+   "t": "Jupiterio Didžioji raudonoji ___ yra audra, platesnė už visą Žemę",
+   "src": "https://en.wikipedia.org/wiki/Great_Red_Spot"
   },
   "V5": {
-   "t": "Varžybų aikštė, kurios pavadinimas lotyniškai reiškia smėlį",
-   "why": "Smėlis gladiatorių kovose sugerdavo kraują.",
-   "src": "https://en.wikipedia.org/wiki/Arena"
+   "t": "Policijos skyrius, į kurį atvedamas sulaikytas vagis",
+   "why": "Anksčiau taip vadinosi beveik kiekvienas miesto policijos skyrius."
   },
   "V6": {
-   "t": "Dirigento natos, kuriose surašyta, ką groja visas orkestras",
-   "why": "Muzikantas mato tik savo eilutę, o dirigentas – visas iš karto, kartais daugiau nei dvidešimt.",
-   "src": "https://en.wikipedia.org/wiki/Sheet_music"
+   "t": "Muzikinis spektaklis, kuriame dainuojami net pokalbiai",
+   "why": "Lietuvoje pirmasis toks spektaklis parodytas jau XVII a. Vilniaus Valdovų rūmuose.",
+   "src": "https://en.wikipedia.org/wiki/Palace_of_the_Grand_Dukes_of_Lithuania"
   },
-  "V7": {
-   "t": "Įkyrus žvaigždžių fotografas, pavadintas filmo veikėjo vardu",
-   "why": "Federiko Felinio filme „Saldus gyvenimas“ (1960) fotografo pavardė buvo Paparaco.",
-   "src": "https://en.wikipedia.org/wiki/Paparazzi"
+  "H7": {
+   "t": "Danga, dėl kurios futbolo aikštė yra žalia"
   },
-  "H8": {
-   "t": "Didesnis smuiko brolis, apie kurį muzikantai kuria anekdotus",
-   "why": "Vienas jų: kaip apsaugoti smuiką nuo vagių? Įdėti jį į šio instrumento dėklą.",
-   "src": "https://en.wikipedia.org/wiki/Viola"
+  "V8": {
+   "t": "Nata, pagal kurią derinamos stygos"
   },
   "H9": {
-   "t": "Spektaklis, kuriame net mirdami veikėjai dainuoja",
-   "why": "Pirmosios parašytos Italijoje apie 1600 m.: norėta atkurti senovės graikų teatrą, kuriame, kaip manyta, tekstas buvo dainuojamas.",
-   "src": "https://en.wikipedia.org/wiki/Opera"
+   "t": "Vaikas iššoko ___ lovos"
   },
-  "H10": {
-   "t": "Muzikos ansamblis, kuriuo ABBA virstų netekusi vieno nario",
-   "why": "Žodis atėjo iš italų kalbos. ABBA buvo dvi poros, o pavadinimą sudaro pirmosios narių vardų raidės.",
-   "src": "https://en.wikipedia.org/wiki/ABBA"
+  "V10": {
+   "t": "Aštrus sudužusio stiklo gabalas"
   },
   "H11": {
-   "t": "Kūno dalis, kurią dirigentas visą koncertą rodo publikai",
-   "why": "Žiūrėti turi į orkestrą. Anksčiau stovėti nusisukus nuo publikos galėjo atrodyti nemandagu: dar 1873 m. Londone Jules’is Rivière’as dirigavo sėdėdamas veidu į ją.",
-   "src": "https://www.classical-music.com/features/articles/first-conductor/"
+   "t": "Per karantiną daug kas dirbo savo ___, o ne biure",
+   "why": "Vietininkas: kur? Namuose."
   },
-  "V12": {
-   "t": "Dryžuotas vabzdys, kuris lizdą lipdo iš savo paties popieriaus",
-   "why": "Jis nugraužia medienos ir sumaišo su seilėmis. XVIII a. tai stebėjęs mokslininkas pasiūlė popierių gaminti iš medžio.",
-   "src": "https://engines.egr.uh.edu/episode/1052"
+  "H12": {
+   "t": "Mama lopšyje ___ kūdikį"
   },
-  "H13": {
-   "t": "Kūrinio greitis: dainos „Stayin’ Alive“ jis tinka širdies masažui",
-   "why": "Krūtinę reikia spausti 100–120 kartų per minutę, o daina turi apie 103 dūžius.",
-   "src": "https://en.wikipedia.org/wiki/Stayin'_Alive"
+  "V13": {
+   "t": "Senovės Egipte ___ buvo kieta, iš akmens ar medžio",
+   "why": "Tokias atramas dažnai dėdavo po mirusiųjų galvomis kapuose.",
+   "src": "https://en.wikipedia.org/wiki/Pillow"
   },
-  "V14": {
-   "t": "Lava, kol ji dar po žeme",
-   "why": "Išsiveržusi ji tampa lava. Lėtai atvėsusi giliai po žeme virsta granitu.",
-   "src": "https://en.wikipedia.org/wiki/Magma"
+  "H14": {
+   "t": "Namų gyvūnas, kuris patenkintas murkia"
   },
   "H15": {
-   "t": "Jūrinė ___ miega ant nugaros ir kartais laiko draugę už letenos",
-   "why": "Taip gyvūnai nenuplaukia vienas nuo kito. Dar jie įsivynioja į jūros dumblius lyg į inkarą.",
-   "src": "https://en.wikipedia.org/wiki/Sea_otter"
+   "t": "Do, re, mi, fa, sol, la, si – visa ___"
+  },
+  "V15": {
+   "t": "Šešiastygis instrumentas, be kurio neįsivaizduojamas laužas",
+   "why": "Kairiarankis Jimi Hendrixas dešiniarankiams skirtą instrumentą laikė apverstą ir pats perstatė stygas.",
+   "src": "https://en.wikipedia.org/wiki/Jimi_Hendrix"
   },
   "V16": {
-   "t": "Balti jie virš Vatikano praneša, kad išrinktas popiežius",
-   "why": "Juodi reiškia, kad balsuoti teks dar kartą. Kad nekiltų painiavos, prie degančių biuletenių dedama spalvą suteikiančių medžiagų.",
-   "src": "https://en.wikipedia.org/wiki/Conclave"
+   "t": "Tai, kas šiemet stilinga, o kitąmet gal jau juokinga"
+  },
+  "H17": {
+   "t": "Fizikoje ji matuojama niutonais"
   },
   "V17": {
-   "t": "Instrumentas, kurį rasi ir orkestre, ir Airijos herbe",
-   "why": "„Guinness“ savąją prekių ženklu įregistravo 1862 m. Kai 1922 m. simbolio prireikė valstybei, ji pasirinko tą patį instrumentą, tik atsuktą į kitą pusę.",
-   "src": "https://ireland-calling.com/lifestyle/harp-guinness"
+   "t": "Rugiai, kviečiai ir miežiai",
+   "why": "Iš jų kepama duona. Rugių varpos ilgiausios ir pilkšvos, o miežių – su ilgais akuotais."
   },
   "H18": {
-   "t": "Jamaikos muzikos stilius, kurį išgarsino Bobas Marlis",
-   "why": "2018 m. UNESCO jį įrašė į pasaulio nematerialaus paveldo sąrašą.",
-   "src": "https://en.wikipedia.org/wiki/Reggae"
+   "t": "Neringos gyvenvietė, kurioje vasarojo rašytojas Thomas Mannas",
+   "src": "https://en.wikipedia.org/wiki/Nida,_Lithuania"
   },
-  "H19": {
-   "t": "Paveikslo kraštai, kuriuos „Monos Lizos“ vagis paliko muziejaus laiptinėje",
-   "why": "Vincenzo Peruggia 1911 m. paveikslą išsinešė po drabužiais. Drobės ten nėra: „Mona Liza“ nutapyta ant tuopos lentos.",
-   "src": "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous"
+  "V19": {
+   "t": "Nagai ir plaukai ___ visą gyvenimą"
   },
   "H20": {
-   "t": "Pirmasis Vivaldžio „Metų laikų“ koncertas",
-   "why": "Jame smuikai čiulba kaip paukščiai, o altas loja kaip šuo. Tai surašyta prie natų.",
-   "src": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+   "t": "Pirma pavalgyk, o ___ eisi žaisti"
+  },
+  "V21": {
+   "t": "Instrumentas, turintis 47 stygas ir 7 pedalus",
+   "src": "https://en.wikipedia.org/wiki/Pedal_harp"
+  },
+  "H22": {
+   "t": "Euras, doleris ir jena – kiekvienas jų yra ___",
+   "why": "Žodis giminiškas lotynų „valere“ – būti vertam."
+  },
+  "V23": {
+   "t": "Nuo ___ vakaro viskas pasikeitė"
+  },
+  "H24": {
+   "t": "Labas, ___ girdi mane?"
+  },
+  "H25": {
+   "t": "Sakartvelo miestas, kuriame gimė Stalinas",
+   "src": "https://en.wikipedia.org/wiki/Gori,_Georgia"
+  },
+  "V26": {
+   "t": "Druska ___ pipirai"
+  },
+  "H27": {
+   "t": "Lemputė, užsidegusi virš komikso herojaus galvos, reiškia: gimė ___",
+   "why": "Graikiškai šis žodis iš pradžių reiškė pavidalą, tai, kas matoma.",
+   "src": "https://en.wikipedia.org/wiki/Idea"
+  },
+  "H28": {
+   "t": "Dabar ___ niekada!"
   }
  }
 }

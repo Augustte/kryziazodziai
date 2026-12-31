@@ -4,153 +4,161 @@
  "color": "sea",
  "theme": {
   "title": "Kas tai sugalvojo?",
-  "text": "Nusidažė žmonių išradimai: nuo 50 000 metų senumo adatos iki lagamino su ratukais, kuris atsirado tik po kelionės į Mėnulį.",
+  "text": "Nusidažė žmonių išradimai: ratas, burė ir vinis. O Danija nusidažė dėl LEGO kaladėlių.",
   "colors": {
-   "H1": [
-    "n"
-   ],
-   "H9": [
-    "n"
-   ],
-   "H15": [
-    "n"
-   ],
-   "H19": [
-    "n"
-   ],
-   "H20": [
-    "n"
-   ],
-   "V6": [
+   "H23": [
     "n"
    ],
    "V2": [
     "n"
    ],
-   "V3": [
+   "V11": [
     "n"
    ],
-   "V17": [
-    "n"
-   ],
-   "V7": [
+   "H16": [
     "n"
    ]
   }
  },
  "grid": [
-  ".BANKNOTAS.",
-  "S.D.R.Ž.L.L",
-  "PRAHA.KNYGA",
-  "A.T.N.A.V.G",
-  "URANAS.GAMA",
-  "S...S.K...M",
-  "TEMA.ŠARVAI",
-  "U.A.S.U.O.N",
-  "VERBA.LENTA",
-  "Ė.T.G.A.I.S",
-  ".DINAMITAS."
+  "KABO.TVYRO",
+  "E.UPĖ.E.IR",
+  "LYRA.VIŠTA",
+  "I.Ė.TIK.MI",
+  "SI.DANIJA.",
+  ".ŠAUKIA.SU",
+  "AR.KAS.P.T",
+  "RATAS.MUSĖ",
+  "AŠ.R.BET.L",
+  "SĖSTI.SALĖ"
  ],
  "clues": {
   "H1": {
-   "t": "Popierinis pinigas, kuris iš tiesų pagamintas iš medvilnės",
-   "why": "Dėl to eurai atlaiko net skalbyklę. Medvilnės pluoštas tvirtesnis už medienos.",
-   "src": "https://en.wikipedia.org/wiki/Euro_banknotes"
+   "t": "Kieme ant virvės ___ skalbiniai"
+  },
+  "V1": {
+   "t": "Kojos sąnarys, kurį dengia girnelė",
+   "why": "Tai didžiausias žmogaus kūno sąnarys.",
+   "src": "https://en.wikipedia.org/wiki/Knee"
   },
   "V2": {
-   "t": "Siuvimo įrankis: seniausiam radiniui apie 50 000 metų",
-   "why": "Ji rasta Denisovos oloje Sibire, padaryta iš paukščio kaulo ir jau turi skylutę siūlui.",
-   "src": "https://en.wikipedia.org/wiki/Denisova_Cave"
+   "t": "Išradimas, leidęs vėjui varyti laivus"
   },
   "V3": {
-   "t": "Statybų milžinas, kurio pavadinimas kilęs iš gervės",
-   "why": "Vokiečiai kėlimo įrenginį pavadino panašiai kaip šį paukštį, nes abu turi ilgą kaklą. Beje, ir lietuviškai jį galima vadinti gerve.",
-   "src": "https://en.wikipedia.org/wiki/Crane_(machine)"
+   "t": "„___!“ – šokteli per balą vaikas"
   },
-  "V4": {
-   "t": "Ūkio gyvūnas, kurio akių vyzdžiai – stačiakampiai",
-   "why": "Gulsti vyzdžiai leidžia plačiai matyti aplinką ir laiku pastebėti plėšrūną. Ganantis akys pasisuka taip, kad vyzdys liktų lygiagretus žemei.",
-   "src": "https://www.eurekalert.org/news-releases/632799"
+  "H4": {
+   "t": "Prieš egzaminą klasėje ___ įtampa",
+   "why": "Žodžio „tvyroti“ esamasis laikas. Taip sakoma apie tai, kas laikosi ore: rūką, kvapą, įtampą."
   },
   "V5": {
-   "t": "Krūmas, kurio kekėse ieškoma laimingo penkialapio žiedelio",
-   "why": "Paprastai žiedelis turi keturis lapelius. Radus penkis, reikia sugalvoti norą, o kai kas tokį žiedą ir suvalgo.",
-   "src": "https://looduskalender.ee/n/en/node/3478"
+   "t": "Liftas pataisytas ir vėl ___",
+   "why": "Priešingai – neveikia arba sugedęs."
   },
   "V6": {
-   "t": "Vieta, kur gimsta knygos ir laikraščiai",
-   "why": "Vilniuje pirmąją 1522 m. įkūrė Pranciškus Skorina. Joje išėjo pirmoji Lietuvos Didžiojoje Kunigaikštystėje išspausdinta knyga.",
-   "src": "https://www.vle.lt/straipsnis/pranciskus-skorina"
+   "t": "Muzikos pulsas, kurį muša būgnininkas",
+   "why": "Pagal jį patys pradedame trepsėti koja. Taip vadinamas ir širdies plakimas.",
+   "src": "https://en.wikipedia.org/wiki/Rhythm"
   },
   "V7": {
-   "t": "Kelioninis daiktas, kuris ratukus gavo tik po žmogaus kelionės į Mėnulį",
-   "why": "Mėnulyje išsilaipinta 1969 m., o Bernardas Sadow ratukų patentą gavo 1972 m. Parduotuvės iš pradžių netikėjo, kad kas nors pirks.",
-   "src": "https://en.wikipedia.org/wiki/Suitcase"
+   "t": "Saulė, lietus, vėjas – vienu žodžiu"
   },
   "H8": {
-   "t": "Miestas, kurio astronominis laikrodis eina nuo 1410 metų",
-   "why": "Tai seniausias pasaulyje veikiantis astronominis laikrodis. Kas valandą pro jo langelius praeina apaštalai.",
-   "src": "https://en.wikipedia.org/wiki/Old_Town_Square"
+   "t": "Nemunas, Dunojus arba Nilas"
   },
   "H9": {
-   "t": "Įprasta kalėdinė dovana Islandijoje, kurią daug kas pradeda skaityti dar tą patį vakarą",
-   "why": "Paprotys prasidėjo per karą: popierius buvo viena iš nedaugelio neribojamų prekių. Leidyklos didžiąją dalį naujienų išleidžia rudenį.",
-   "src": "https://visiticeland.com/article/book-flood"
+   "t": "Adomas ___ Ieva"
   },
   "H10": {
-   "t": "Planeta, kuri sukasi paguldyta ant šono",
-   "why": "Manoma, kad ją parvertė smūgis su Žemės dydžio kūnu. Vienas polius maždaug 42 metus apšviestas, paskui tiek pat tamsus.",
-   "src": "https://en.wikipedia.org/wiki/Uranus"
+   "t": "Senovės graikų styginis instrumentas, tapęs poezijos simboliu",
+   "why": "Pagal jį eilės dainuotos, todėl jausmingus eilėraščius iki šiol vadiname lyrika.",
+   "src": "https://en.wikipedia.org/wiki/Lyre"
   },
   "H11": {
-   "t": "Do, re, mi, fa, sol, la, si",
-   "why": "Tai garsai, sustatyti iš eilės kaip laipteliai. Pradedantieji pianistai ją groja kasdien, kad pramankštintų pirštus.",
-   "src": "https://en.wikipedia.org/wiki/Scale_(music)"
+   "t": "Naminis paukštis, tolimas dinozaurų giminaitis",
+   "why": "Visi paukščiai yra kilę iš dinozaurų. Todėl galima sakyti, kad dinozaurai neišnyko: pusryčiams valgome jų palikuonių kiaušinius.",
+   "src": "https://en.wikipedia.org/wiki/Origin_of_birds"
+  },
+  "V11": {
+   "t": "Smailas metalinis strypelis, plaktuku kalamas į lentą",
+   "why": "Kol juos kaldavo rankomis, jie buvo brangūs. Amerikos kolonijose apleistus namus kartais sudegindavo, kad iš pelenų išrinktų vinis.",
+   "src": "https://en.wikipedia.org/wiki/Nail_(fastener)"
+  },
+  "H12": {
+   "t": "Neskubėk, dar ___ trečia valanda"
   },
   "V12": {
-   "t": "Kūno dalys, kurių kūdikis turi daugiau nei suaugęs",
-   "why": "Gimstame turėdami apie 270, o užaugus lieka 206: dalis jų suauga.",
-   "src": "https://en.wikipedia.org/wiki/Human_skeleton"
+   "t": "Siauras pėsčiųjų kelias per mišką",
+   "why": "Dažnai jį pramina patys žmonės, eidami trumpiausiu keliu."
   },
   "H13": {
-   "t": "Elektroninio laiško eilutė tarp gavėjo adreso ir teksto",
-   "why": "Pirmąjį elektroninį laišką tarp dviejų kompiuterių 1971 m. išsiuntė Ray’us Tomlinsonas. Jis parinko ir ženklą @.",
-   "src": "https://en.wikipedia.org/wiki/Ray_Tomlinson"
+   "t": "Gamos nata tarp re ir fa"
   },
-  "V14": {
-   "t": "Sūnaus žmona",
-   "why": "Vyro tėvai jai yra anyta ir šešuras, o žmonos tėvai vyrui – uošvė ir uošvis. Lietuvių kalba šiuos giminaičius skiria, o anglų – ne.",
-   "src": "https://www.vle.lt/straipsnis/marti/"
+  "H14": {
+   "t": "Gamos nata po la"
   },
-  "H15": {
-   "t": "Riterio apranga, su kuria buvo galima ir bėgti, ir pačiam atsikelti nugriuvus",
-   "why": "Pilnas kovinis komplektas svėrė apie 20–25 kg, o svoris paskirstytas per visą kūną. Kad riterį ant arklio kėlė kranu, yra vėlesnis prasimanymas.",
-   "src": "https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions"
+  "V15": {
+   "t": "Gydytoja apžiūrėjo ligonį ir ___ vaistų",
+   "why": "Žodžio „išrašyti“ būtasis laikas."
+  },
+  "H16": {
+   "t": "Šalis, kurioje sugalvotos LEGO kaladėlės",
+   "why": "Pavadinimas sudėtas iš daniškų žodžių „leg godt“ – „žaisk gerai“. Įmonę Bilunde įkūrė stalius Ole Kirkas Christiansenas.",
+   "src": "https://en.wikipedia.org/wiki/Lego"
   },
   "V16": {
-   "t": "Vieta, iš kurios Archimedas esą išbėgo šaukdamas „Eureka!“",
-   "why": "Pasakojama, kad išsiliejęs vanduo jam pakišo mintį, kaip išmatuoti karūnos tūrį. Istoriją pirmasis užrašė romėnas Vitruvijus, praėjus maždaug dviem šimtmečiams.",
-   "src": "https://en.wikipedia.org/wiki/Eureka_(word)"
+   "t": "___ du yra keturi",
+   "why": "Tas pats, kas „du kartus“. Taip pat sakome „triskart“ ir „šimtąkart“."
   },
-  "V17": {
-   "t": "Drabužio užsegtukas, vyrams ir moterims siuvamas skirtingose pusėse",
-   "why": "Viena versija: turtingas moteris rengdavo tarnaitės, tad joms užsegti turėjo būti patogu iš priekio. Tikrosios priežasties niekas nežino.",
-   "src": "https://www.smithsonianmag.com/smart-news/heres-why-mens-and-womens-clothes-button-opposite-sides-180957361/"
+  "H17": {
+   "t": "Mama pro langą ___ vaikus vakarienės",
+   "why": "Žodžio „šaukti“ esamasis laikas."
   },
   "H18": {
-   "t": "Vilniaus krašto džiovintų gėlių puokštė sekmadieniui prieš Velykas",
-   "why": "Jos rišamos iš dešimčių augalų, kurie renkami ir džiovinami visą vasarą. Puokštes parduoda Kaziuko mugėje.",
-   "src": "https://en.wikipedia.org/wiki/Kaziuko_mug%C4%97"
+   "t": "Arbata ___ medumi"
   },
-  "H19": {
-   "t": "Ant jos klasėje rašoma kreida: iš pradžių buvo juoda, vėliau žalia",
-   "why": "Pirmosios buvo iš skalūno, tamsaus akmens. Žaliai emaliuotos plieninės Amerikos mokyklose paplito apie 1950-uosius.",
-   "src": "https://en.wikipedia.org/wiki/Blackboard"
+  "V19": {
+   "t": "Mažas parazitas, gyvenantis žmogaus plaukuose",
+   "why": "Drabužinė jos atmaina gyvena drabužių siūlėse, todėl mokslininkai pagal ją bandė spėti, kada žmonės ėmė rengtis. Naujesni tyrimai tokiu skaičiavimu abejoja.",
+   "src": "https://en.wikipedia.org/wiki/Body_louse"
   },
   "H20": {
-   "t": "Sprogmuo, praturtinęs Nobelio premijų įkūrėją",
-   "why": "Alfredas Nobelis jį užpatentavo 1867 m. Testamentu didžiąją turto dalį jis paliko premijoms.",
-   "src": "https://en.wikipedia.org/wiki/Dynamite"
+   "t": "Nežinau, ___ parduotuvė dirba sekmadienį"
+  },
+  "V20": {
+   "t": "Kitas erelio pavadinimas, trumpas ir iškilmingas",
+   "src": "https://www.vle.lt/straipsnis/kilnusis-erelis/"
+  },
+  "H21": {
+   "t": "Spėk, ___ šiandien atėjo!"
+  },
+  "V22": {
+   "t": "Balta kapučino „kepurė“"
+  },
+  "H23": {
+   "t": "Išradimas, be kurio neriedėtų nei vežimas, nei dviratis",
+   "why": "Seniausias išlikęs medinis rastas Slovėnijoje, Liublianos pelkėse. Jam daugiau nei 5000 metų.",
+   "src": "https://en.wikipedia.org/wiki/Ljubljana_Marshes_Wheel"
+  },
+  "H24": {
+   "t": "Vabzdys, kuris maistą ragauja kojomis",
+   "src": "https://en.wikipedia.org/wiki/Housefly"
+  },
+  "V24": {
+   "t": "___ laimėjome, o jie pralaimėjo"
+  },
+  "H25": {
+   "t": "Tu eik pirmas, o ___ paskui"
+  },
+  "H26": {
+   "t": "Paprasta, ___ skanu"
+  },
+  "H27": {
+   "t": "Laisvų kėdžių nebuvo, tad neturėjome kur ___",
+   "why": "Bendratis: ką daryti? Jis sėda, jis sėdo."
+  },
+  "H28": {
+   "t": "Didelė patalpa koncertams arba sportui"
   }
  }
 }

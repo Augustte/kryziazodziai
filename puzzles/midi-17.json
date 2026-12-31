@@ -44,7 +44,7 @@
  "clues": {
   "H1": {
    "t": "Prietaisas, kuriuo audinių pirklys Levenhukas XVII amžiuje pamatė bakterijas",
-   "why": "Lęšius jis šlifavo pats, o mikrobų rado net ant savo dantų.",
+   "why": "Lęšius jis gaminosi pats, o mikrobų rado net ant savo dantų.",
    "src": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
   },
   "V1": {
@@ -59,8 +59,8 @@
   },
   "V3": {
    "t": "Gydymas skalpeliu, prieš kurį paprastai neleidžiama valgyti",
-   "why": "Iki XIX amžiaus vidurio ligoniai jos metu nemiegodavo. Eterio narkozė viešai parodyta 1846 m.",
-   "src": "https://en.wikipedia.org/wiki/History_of_general_anesthesia"
+   "why": "1846 m. Bostone viešai parodyta, kaip operuoti eteriu užmigdytą ligonį.",
+   "src": "https://en.wikipedia.org/wiki/William_T._G._Morton"
   },
   "V4": {
    "t": "Piktnaudžiavimas valdžia, kai sprendimus lemia kyšiai",
@@ -79,7 +79,7 @@
   },
   "H7": {
    "t": "Lūžus kojai, ją kelias savaites tenka laikyti ___",
-   "why": "Gipsas – minkštas mineralas. Sumaišyti su vandeniu jo milteliai greitai sukietėja.",
+   "why": "Su vandeniu sumaišyti gipso milteliai sukietėja, todėl tvarstis laiko lūžusį kaulą.",
    "src": "https://en.wikipedia.org/wiki/Plaster"
   },
   "H8": {
@@ -102,7 +102,8 @@
   },
   "H12": {
    "t": "Didelė skepeta, kuria gaubiami pečiai ir galva",
-   "why": "Lietuvių moterys ją ryšėdavo ir į bažnyčią, ir į turgų."
+   "why": "Dažniausiai būna vilnonė, todėl gerai šildo.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Skara"
   },
   "H13": {
    "t": "„___ mano akiniai?“ – klausi, nors jie tau ant galvos"

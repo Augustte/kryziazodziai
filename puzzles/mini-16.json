@@ -14,17 +14,17 @@
  "clues": {
   "H1": {
    "t": "Mažiausias strykinis orkestro instrumentas. Kai kurios jo stygos gaminamos iš avių žarnų",
-   "why": "Meistrai stygoms naudoja ir plieną. Nuo žemiausios iki aukščiausios jos derinamos taip: sol, re, la, mi.",
-   "src": "https://www.vle.lt/straipsnis/smuikas/"
+   "why": "Pirmosios smuiko stygos buvo iš avių žarnų, dabar jos gali būti ir plieninės. Nuo žemiausios iki aukščiausios jos derinamos taip: sol, re, la, mi.",
+   "src": "https://en.wikipedia.org/wiki/Violin"
   },
   "V1": {
    "t": "Ledo kristalai, kurių ūkininkas Bentlis nufotografavo daugiau nei penkis tūkstančius",
-   "why": "Jis dirbo šaltyje, kad modeliai neištirptų.",
+   "why": "Snaigę jis gaudydavo ant tamsaus pagrindo ir skubėdavo nufotografuoti, kol neištirpo.",
    "src": "https://en.wikipedia.org/wiki/Wilson_Bentley"
   },
   "V2": {
    "t": "Į gyvatę panaši žuvis, iš Europos upių neršti plaukianti į Sargaso jūrą",
-   "why": "Kelionė trunka tūkstančius kilometrų.",
+   "why": "Ten gimusių jauniklių kelionė atgal į Europą trunka maždaug trejus metus.",
    "src": "https://en.wikipedia.org/wiki/Sargasso_Sea"
   },
   "V3": {
@@ -39,13 +39,13 @@
   },
   "H5": {
    "t": "Šalis, kurioje 1863 metais surašytos pirmosios bendros futbolo taisyklės",
-   "why": "Iki tol kiekviena mokykla žaidė savaip: vienur kamuolį leista nešti rankomis, kitur – ne.",
+   "why": "Iki tol mokyklos ir klubai žaidė pagal skirtingas taisykles: vienur kamuolį leista nešti rankomis, kitur – ne.",
    "src": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
   },
   "H6": {
    "t": "Jonas moka visas grupės dainas ir vadina save didžiausiu jos ___",
    "why": "Angliškai gerbėjas – „fan“. Manoma, kad tai sutrumpintas žodis „fanatikas“.",
-   "src": "https://en.wikipedia.org/wiki/Fan_(person)"
+   "src": "https://www.etymonline.com/word/fan"
   },
   "H7": {
    "t": "Saulės ___ turi aštuonias planetas: Plutono nuo 2006 metų tarp jų nebėra",

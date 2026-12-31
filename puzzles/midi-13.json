@@ -1,0 +1,161 @@
+{
+ "id": "midi-13",
+ "title": "Midi",
+ "color": "leaf",
+ "theme": {
+  "art": "bridge",
+  "title": "Nuo kranto iki kranto",
+  "text": "Tušti langeliai sudėlioja tiltą. Žodis TILTAI stovi stačias jo pakraštyje, ARKA yra lankas, kuris laiko senus akmeninius tiltus, o UPĖSE – vieta, kur jų daugiausia.",
+  "pic": [
+   "...........",
+   "...........",
+   "...........",
+   "...........",
+   "....###....",
+   ".###...###.",
+   ".#.......#.",
+   ".#.......#.",
+   ".#.......#.",
+   "..........."
+  ],
+  "colors": {
+   "V13": [
+    "m"
+   ],
+   "V20": [
+    "m"
+   ],
+   "V2": [
+    "o"
+   ]
+  }
+ },
+ "grid": [
+  "ŠUNĮ.P.SAGA",
+  ".PETRAŽOLĖ.",
+  "MĖSA.T.TURI",
+  ".SUKČIAUJI.",
+  "TEKA...SESE",
+  "I...JŪS...S",
+  "L.STUDIJA.T",
+  "T.A.ORE.R.I",
+  "A.V.DAR.K.J",
+  "IKONA.ATAKA"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Maskvos gatvėje rastą benamį ___ 1957 m. paleido į Žemės orbitą",
+   "why": "Tai buvo Laika, pirmasis Žemę apskriejęs gyvūnas. Grįžti ji neturėjo kaip: tokios technikos dar nebuvo.",
+   "src": "https://en.wikipedia.org/wiki/Laika"
+  },
+  "V2": {
+   "t": "Lašiša užauga jūroje, bet neršia ___",
+   "why": "Neršti ji paprastai grįžta ten, kur pati išsirito.",
+   "src": "https://en.wikipedia.org/wiki/Atlantic_salmon"
+  },
+  "V3": {
+   "t": "„___ galvos: viskas išsispręs!“",
+   "why": "„Sukti galvą“ reiškia rūpintis ar ilgai galvoti, kaip ką nors padaryti."
+  },
+  "V4": {
+   "t": "Reklamos arba draugų poveikis žmogui",
+   "why": "Iš angliško jos atitikmens „influence“ kilo ir žodis „influenceris“."
+  },
+  "V5": {
+   "t": "Mažoji dukra jau moka apsirengti ___"
+  },
+  "H6": {
+   "t": "Smulkmena, kuri nuo palto nukrinta pačiu netinkamiausiu metu"
+  },
+  "V6": {
+   "t": "„___ alkano neužjaučia“",
+   "why": "Patarlė apie tai, kad vargo nepatyrusiam sunku suprasti vargstantį."
+  },
+  "V7": {
+   "t": "Kartumą ___ sukuria apyniai",
+   "why": "Apyniai dar ir saugo: aludariai pastebėjo, kad su jais gėrimas lėčiau genda.",
+   "src": "https://en.wikipedia.org/wiki/Hops"
+  },
+  "V8": {
+   "t": "Žodžio „blogis“ priešingybė",
+   "why": "Pasakose jis paprastai nugali."
+  },
+  "H9": {
+   "t": "Žaluma sriubai, kurios sėklos dygsta labai lėtai, net kelias savaites",
+   "why": "Dygti trunka maždaug 4–6 savaites: dygimą stabdo medžiagos pačios sėklos luobelėje.",
+   "src": "https://en.wikipedia.org/wiki/Parsley"
+  },
+  "H10": {
+   "t": "Kotleto pagrindas, kurio nevalgo vegetarai"
+  },
+  "H11": {
+   "t": "Voras ___ aštuonias kojas"
+  },
+  "H12": {
+   "t": "Aš kortomis žaidžiu sąžiningai, o tu ___",
+   "why": "Bendratis – „sukčiauti“, o taip žaidžiantis žmogus yra sukčius."
+  },
+  "H13": {
+   "t": "Nemunas ___ per Kauną ir Birštoną"
+  },
+  "V13": {
+   "t": "Statiniai, kurių Hamburge apie 2500 – daugiau nei Londone, Amsterdame ir Venecijoje kartu",
+   "why": "Hamburgas stovi prie Elbės ir yra išvagotas kanalų.",
+   "src": "https://en.wikipedia.org/wiki/Hamburg"
+  },
+  "H14": {
+   "t": "Į brolį kreipiesi „broli“, o į jo seserį – „___“",
+   "why": "Tai šnekamosios kalbos žodžio „sesė“ šauksmininkas."
+  },
+  "V15": {
+   "t": "Valstybė, pirmoji pasaulyje visiems rinkėjams leidusi balsuoti internetu",
+   "why": "Tai buvo 2005 m. savivaldos rinkimai. Balsą galima pakeisti: skaičiuojamas paskutinis.",
+   "src": "https://en.wikipedia.org/wiki/Electronic_voting_in_Estonia"
+  },
+  "H16": {
+   "t": "Mandagus kreipinys į nepažįstamą žmogų vietoj „tu“"
+  },
+  "V16": {
+   "t": "Baltojo lokio oda po kailiu yra ___",
+   "why": "Tamsi oda sugeria saulės šilumą. Kailis tik atrodo baltas: jame nėra dažančių medžiagų.",
+   "src": "https://en.wikipedia.org/wiki/Polar_bear"
+  },
+  "V17": {
+   "t": "Jūrinė ___ miega ant nugaros ir kartais laiko draugę už letenos",
+   "why": "Taip gyvūnai nenuplaukia vienas nuo kito. Dar jie įsivynioja į jūros dumblius lyg į inkarą.",
+   "src": "https://en.wikipedia.org/wiki/Sea_otter"
+  },
+  "V18": {
+   "t": "Geltona medžiaga prie ugnikalnių, kurios junginiai dvokia supuvusiais kiaušiniais",
+   "why": "Taip kvepia jos junginys su vandeniliu, o gryna ji beveik bekvapė.",
+   "src": "https://en.wikipedia.org/wiki/Hydrogen_sulfide"
+  },
+  "H19": {
+   "t": "Patalpa muzikos įrašams",
+   "why": "Taip vadinamas ir butas, kuriame virtuvė ir miegamasis telpa viename kambaryje."
+  },
+  "V19": {
+   "t": "Kiekvienas eina ___ keliu"
+  },
+  "V20": {
+   "t": "Paryžiaus Triumfo ___: 1919 m. pro ją praskrido lėktuvas",
+   "why": "Lakūnas Charles’is Godefroy praskrido slapta. Sparnams iš šonų liko vos po kelis metrus. Tokiu pat lanku laikosi ir seni akmeniniai tiltai.",
+   "src": "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+  },
+  "H21": {
+   "t": "Vaikai visą dieną žaidžia gryname ___"
+  },
+  "H22": {
+   "t": "Dangus niūrus, bet lietus ___ neprasidėjo"
+  },
+  "H23": {
+   "t": "Šventas paveikslas arba piešinėlis kompiuterio ekrane",
+   "why": "Graikiškai šis žodis tiesiog reiškia atvaizdą. Kompiuterio piešinėlis dar vadinamas piktograma.",
+   "src": "https://en.wikipedia.org/wiki/Icon"
+  },
+  "H24": {
+   "t": "Puolimas futbole, šachmatuose arba kare",
+   "why": "Lietuviškai galima sakyti „puolimas“ arba „antpuolis“."
+  }
+ }
+}

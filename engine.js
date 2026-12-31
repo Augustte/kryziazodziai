@@ -27,7 +27,10 @@ export function parse(p) {
   // Temos spalvą gauna tik nurodyti žodžiai. [spalva, nuo] nuspalvina žodžio dalį nuo tos raidės.
   const tint = {};
   for (const [key, c] of Object.entries(p.theme?.colors ?? {})) for (const i of words.find(k => k.key === key).cells.slice(c[1] ?? 0)) tint[i] = c[0];
-  return { id: p.id, tint, title: p.title, theme: p.theme, color: p.color || 'night', w, h, cells, words, numbers };
+  // Temos piešinys iš tuščių langelių: theme.pic eilutėse „#“ žymi langelius, kurie nudažomi.
+  const pic = picOf(p.theme?.pic, w);
+  if ([...pic].some(i => cells[i] !== null)) throw new Error(`${p.id}: piešinys uždengia raidę`);
+  return { id: p.id, tint, pic, title: p.title, theme: p.theme, color: p.color || 'night', w, h, cells, words, numbers };
 }
 
 export const wordAt = (z, i, dir) => z.words.find(k => k.dir === dir && k.cells.includes(i));
@@ -42,6 +45,7 @@ export const progress = (z, v) => {
 const answer = (z, k) => k.cells.map(i => z.cells[i]).join('');
 const gridText = z => z.cells.map(c => c ?? '.').join('');
 // Versijos žymė: keičiasi pakeitus raides arba klausimo tekstą, bet ne paaiškinimą.
+export const picOf = (rows, w) => new Set((rows ?? []).flatMap((row, r) => [...row].flatMap((ch, c) => ch === '#' ? [r * w + c] : [])));
 export const rev = z => {
   let h = 5381;
   for (const ch of gridText(z) + z.words.map(k => k.key + k.text).join('|')) h = (h * 33 ^ ch.codePointAt(0)) >>> 0;

@@ -306,9 +306,14 @@ function type(ch) {
   finish();
 }
 function erase() {
-  const c = wordAt(z, cur, dir).cells, at = c.indexOf(cur);
-  if (!st.v[cur] || locked(cur)) cur = c.slice(0, at).reverse().find(i => !locked(i)) ?? cur;
-  if (!locked(cur)) { delete st.v[cur]; delete st.bad[cur]; }
+  const k = wordAt(z, cur, dir), c = k.cells;
+  if (!st.v[cur] || locked(cur)) {
+    const back = c.slice(0, c.indexOf(cur)).reverse().find(i => !locked(i));
+    // Žodžio pradžioje nebėra ką trinti: grįžta į ankstesnio žodžio paskutinę raidę, o ją ištrina tik kitas paspaudimas.
+    if (back === undefined) { const p = z.words[z.words.indexOf(k) - 1]; if (p) { dir = p.dir; cur = p.cells.at(-1); draw(); } return; }
+    cur = back;
+  }
+  delete st.v[cur]; delete st.bad[cur];
   st.done = false; keep();
 }
 function finish() {

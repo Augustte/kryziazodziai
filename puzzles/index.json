@@ -1,5 +1,21 @@
 [
  {
+  "id": "mini-14",
+  "title": "Mini Nr. 10",
+  "size": "7 × 7",
+  "color": "plum",
+  "rev": "12txsq3",
+  "grid": [
+   "SACHARA",
+   "A.I.V.V",
+   "LATVIJA",
+   "O.R.E.N",
+   "TRINTIS",
+   "O.N.Ė.A",
+   "SEANSAS"
+  ]
+ },
+ {
   "id": "midi-13",
   "title": "Midi",
   "size": "11 × 10",

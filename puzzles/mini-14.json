@@ -1,0 +1,55 @@
+{
+ "id": "mini-14",
+ "title": "Mini Nr. 10",
+ "color": "plum",
+ "grid": [
+  "SACHARA",
+  "A.I.V.V",
+  "LATVIJA",
+  "O.R.E.N",
+  "TRINTIS",
+  "O.N.Ė.A",
+  "SEANSAS"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Dykuma, kurios dulkės per Atlantą atkeliauja iki Amazonės miškų ir juos patręšia",
+   "why": "Daug dulkių atkeliauja iš Bodelės įdubos Čade.",
+   "src": "https://en.wikipedia.org/wiki/Amazon_rainforest"
+  },
+  "V1": {
+   "t": "„Cezario“ ___ pavadintos ne Romos valdovo, o restorano savininko vardu",
+   "why": "Cezaris Kardinis buvo italas, turėjęs restoraną Meksikos mieste Tichuanoje.",
+   "src": "https://en.wikipedia.org/wiki/Caesar_salad"
+  },
+  "V2": {
+   "t": "Vaisius, kurio sultimis galima rašyti nematomas žinutes",
+   "why": "Išdžiūvusių sulčių nematyti, bet pašildžius popierių jos paruduoja. Per Pirmąjį pasaulinį karą taip rašė šnipai.",
+   "src": "https://en.wikipedia.org/wiki/Invisible_ink"
+  },
+  "V3": {
+   "t": "Uogos, kurių skonį primena Paukščių Tako centre aptikta medžiaga",
+   "why": "Tai etilo formiatas. 2009 m. jo aptiko dujų debesyje Šaulio žvaigždyno kryptimi. Ši medžiaga primena ir romo kvapą.",
+   "src": "https://en.wikipedia.org/wiki/Sagittarius_B2"
+  },
+  "V4": {
+   "t": "Atlyginimo dalis, sumokama dar nebaigus darbo",
+   "why": "Žodis kilęs iš prancūzų „avance“. Remonto meistrai jo dažnai prašo medžiagoms."
+  },
+  "H5": {
+   "t": "Kaimyninė šalis, kurioje per Kalėdas valgomi pilkieji žirniai su spirgais",
+   "why": "Pasak papročio, žirnius reikia suvalgyti visus, kad kitais metais nebūtų ašarų.",
+   "src": "https://3seaseurope.com/the-celebrated-gray-peas-of-latvia/"
+  },
+  "H6": {
+   "t": "Jėga, dėl kurios nuo kalno nučiuožusios rogės pagaliau sustoja",
+   "why": "Dėl jos įšyla ir trinami delnai. Ant ledo ji maža, todėl ten taip lengva paslysti.",
+   "src": "https://en.wikipedia.org/wiki/Friction"
+  },
+  "H7": {
+   "t": "Kino rodymas, prancūziškai pažodžiui – sėdėjimas",
+   "why": "Prancūzų „séance“ kilo iš senojo veiksmažodžio „seoir“, sėdėti. Tas pats žodis tinka ir posėdžiui, ir susitikimui su hipnotizuotoju.",
+   "src": "https://www.etymonline.com/word/seance"
+  }
+ }
+}

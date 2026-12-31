@@ -1,0 +1,59 @@
+{
+ "id": "mini-17",
+ "title": "Mini Nr. 13",
+ "color": "brick",
+ "grid": [
+  "POMIDORAS",
+  "Y.A.E.A.T",
+  "RENTGENUI",
+  "A.T.T.K.L",
+  "GRIAUČIAI",
+  "A.J.K.N.U",
+  "SVAJONĖMS"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Vaisius, kurį JAV Aukščiausiasis Teismas 1893 metais paskelbė daržove",
+   "why": "Ginčas kilo dėl muito, kurį reikėjo mokėti už daržoves.",
+   "src": "https://en.wikipedia.org/wiki/Nix_v._Hedden"
+  },
+  "V1": {
+   "t": "Kepinys, kurio tuščias formas Jeilio studentai, kaip pasakojama, mėtydavo vieni kitiems",
+   "why": "Kepykla vadinosi „Frisbie Pie Company“. Iš čia kilo skraidančiosios lėkštės vardas – „Frisbee“.",
+   "src": "https://en.wikipedia.org/wiki/Frisbee"
+  },
+  "V2": {
+   "t": "Teisėjo arba karaliaus apsiaustas, o kartu ir Žemės sluoksnis po pluta",
+   "why": "Graikų „mantion“ reiškia apsiaustą. Žemės sluoksnis taip pavadintas, nes gaubia branduolį.",
+   "src": "https://www.vle.lt/straipsnis/mantija/"
+  },
+  "V3": {
+   "t": "Visoms torto žvakutėms uždegti kartais užtenka vieno ___",
+   "why": "Žiebtuvėlis senesnis už įprastą degtuką: chemikas Döbereineris jį sukūrė 1823 metais, o anglo Walkerio brūkštelimi degtukai pradėti pardavinėti tik 1827 metais.",
+   "src": "https://en.wikipedia.org/wiki/Match"
+  },
+  "V4": {
+   "t": "Moteriškas krepšys, kurio pačiame dugne visada atsiduria raktai",
+   "why": "Pavadinta pagal ranką, kurioje nešama, kaip ir rankinis laikrodis."
+  },
+  "V5": {
+   "t": "Savitas rengimosi arba rašymo būdas",
+   "why": "Lotyniškai „stilus“ buvo smaila lazdelė, kuria rašyta ant vaškuotų lentelių.",
+   "src": "https://www.etymonline.com/word/style"
+  },
+  "H6": {
+   "t": "Pirmoji Nobelio fizikos premija 1901 metais atiteko Vilhelmui Konradui ___",
+   "why": "Jis atrado spindulius, kuriais peršviečiami kaulai, ir šio atradimo nepatentavo.",
+   "src": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+  },
+  "H7": {
+   "t": "Visi žmogaus kaulai kartu. Suaugusiojo jų – 206",
+   "why": "Naujagimio kaulų daugiau: apie 270. Augant dalis jų suauga.",
+   "src": "https://en.wikipedia.org/wiki/Human_skeleton"
+  },
+  "H8": {
+   "t": "Kai kurioms ___ lemta išsipildyti",
+   "why": "Sakoma, kad norą reikia sugalvoti pamačius krintančią žvaigždę."
+  }
+ }
+}

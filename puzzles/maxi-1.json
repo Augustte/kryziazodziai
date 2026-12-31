@@ -37,7 +37,7 @@
    "src": "https://en.wikipedia.org/wiki/Human_cannonball"
   },
   "V2": {
-   "t": "Ir akinių stiklas, ir sriubos grūdelis",
+   "t": "Ir akinių stiklas, ir maža plokščia sėkla sriuboje",
    "play": true,
    "why": "Akinių stiklas pavadintas pagal pupinio augalo sėklą, nes yra tokios pat išgaubtos formos.",
    "src": "https://en.wikipedia.org/wiki/Lens"
@@ -48,7 +48,7 @@
    "src": "https://rmets.org/metmatters/behind-folklore-swallows-flying-high-do-high-flying-swallows-mean-dry-weather"
   },
   "V4": {
-   "t": "Pojūtis, kurį tikrina akių gydytojas",
+   "t": "Jutimas, kurį tikrina raidžių lentele",
    "why": "Garsioji raidžių lentelė su didele raide viršuje sukurta 1862 m.",
    "src": "https://en.wikipedia.org/wiki/Snellen_chart"
   },
@@ -68,8 +68,8 @@
    "src": "https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On"
   },
   "V8": {
-   "t": "Burnos kraštas, kurio raudona oda neprakaituoja",
-   "why": "Joje nėra prakaito liaukų, todėl ji greitai išdžiūsta ir suskeldėja.",
+   "t": "Veido dalis, kuri neprakaituoja, todėl žiemą greitai suskeldėja",
+   "why": "Joje nėra prakaito liaukų, todėl nėra ir drėgną odą saugančio sluoksnio.",
    "src": "https://en.wikipedia.org/wiki/Lip"
   },
   "V9": {
@@ -78,8 +78,8 @@
    "src": "https://en.wikipedia.org/wiki/King_(chess)"
   },
   "V10": {
-   "t": "Viena iš dviejų gerklės liaukų, kurias pašalinus vaikams siūloma ledų",
-   "why": "Šaltis malšina skausmą. Ji priklauso imuninei sistemai, o šalinama tada, kai trukdo kvėpuoti ar ryti.",
+   "t": "Kitas gerklės migdolo pavadinimas. Jų uždegimas – angina",
+   "why": "Pašalinus migdolus siūloma ledų: šaltis malšina skausmą. Migdolai priklauso imuninei sistemai, o šalinami tada, kai trukdo kvėpuoti ar dažnai serga.",
    "src": "https://en.wikipedia.org/wiki/Tonsil"
   },
   "V11": {
@@ -93,17 +93,17 @@
    "src": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
   },
   "V13": {
-   "t": "Desertas, nuo kurio greitai valgant ima skaudėti galvą",
+   "t": "Vaniliniai ___: suvalgysi per greitai, ir ims skaudėti galvą",
    "why": "Šaltis staiga atvėsina gomurį, ir kraujagyslės išsiplečia. Padeda prie gomurio prispaustas liežuvis.",
    "src": "https://en.wikipedia.org/wiki/Cold-stimulus_headache"
   },
   "H14": {
-   "t": "Būsima duona, kurią išpučia mielių dujos",
+   "t": "Būsima duona, kurią iškelia mielės arba raugas",
    "why": "Mielės ėda cukrų ir išskiria anglies dioksidą. Kepant jos žūva, o burbuliukų skylutės lieka.",
    "src": "https://en.wikipedia.org/wiki/Dough"
   },
   "H15": {
-   "t": "DNR atkarpa. Nuo vienos tokios gali priklausyti, ar kalendra tau kvepia muilu",
+   "t": "DNR atkarpa. Viena iš jų siejama su tuo, kad kai kam kalendra kvepia muilu",
    "why": "Jis susijęs su uosle: dalis žmonių itin jautriai užuodžia medžiagas, kurių yra ir kalendroje, ir muile.",
    "src": "https://en.wikipedia.org/wiki/OR6A2"
   },
@@ -118,12 +118,13 @@
    "src": "https://en.wikipedia.org/wiki/Oyster"
   },
   "H18": {
-   "t": "Pailgas baltas kepinys, kurio pavadinimas prancūziškai reiškia lazdą",
-   "why": "Prancūzai savo ilgąjį kepinį vadina bagete, o šis žodis pas juos tinka lazdai, lazdelei ir dirigento batutai."
+   "t": "Pailgas baltas kepinys, storesnis už prancūzišką bagetę",
+   "why": "Prancūzų kalboje „baguette“ reiškia lazdelę: taip vadinami ir valgomieji pagaliukai, ir burtų lazdelė.",
+   "src": "https://en.wikipedia.org/wiki/Baguette"
   },
   "H19": {
-   "t": "Muzikos instrumentas: vienas seniausių rastas pagamintas iš grifo kaulo",
-   "why": "Jam apie 35 000 metų, rastas Hohle Fels oloje Vokietijoje. Turi penkias skylutes pirštams.",
+   "t": "Muzikos instrumentas, kurį žmonės jau prieš 35 000 metų darė iš paukščių kaulų",
+   "why": "Seniausios rastos olose Vokietijoje. Viena, iš grifo kaulo, turi penkias skylutes pirštams.",
    "src": "https://en.wikipedia.org/wiki/Paleolithic_flute"
   },
   "V20": {
@@ -156,8 +157,8 @@
    "src": "https://en.wikipedia.org/wiki/Cleopatra"
   },
   "H26": {
-   "t": "Palmių vaisiai. Iš 2000 metų senumo jų sėklos išaugo medis",
-   "why": "Sėkla rasta Masados tvirtovėje Izraelyje, o 2005 m. pasodinta sudygo. Medis pavadintas Metušelachu.",
+   "t": "Palmių vaisiai. Iš 2000 metų senumo kauliuko išaugo medis",
+   "why": "Kauliukas rastas Masados tvirtovėje Izraelyje, o 2005 m. pasodintas sudygo. Medis pavadintas Metušelachu.",
    "src": "https://en.wikipedia.org/wiki/Judean_date_palm"
   },
   "V27": {
@@ -181,14 +182,14 @@
    "src": "https://en.wikipedia.org/wiki/Mona_Lisa"
   },
   "H31": {
-   "t": "Senovės Romos taryba, kurios pavadinimas kilęs iš lotyniško „senis“",
+   "t": "Senovės Romos taryba. Jos pavadinimas kilęs iš lotyniško žodžio, reiškiančio senį",
    "why": "Lotyniškai senis – „senex“. Iš to paties žodžio kilo ir „senjoras“.",
    "src": "https://en.wikipedia.org/wiki/Roman_Senate"
   },
   "H32": {
-   "t": "Stručio jos didesnės už smegenis",
-   "why": "Viena yra maždaug 5 cm skersmens, didžiausia tarp sausumos gyvūnų. Taip strutis plėšrūną pamato iš labai toli.",
-   "src": "https://www.livescience.com/27433-ostriches.html"
+   "t": "Chameleono ___ sukasi atskirai: viena gali žiūrėti pirmyn, kita atgal",
+   "why": "Taip chameleonas stebi artėjantį daiktą ir tuo pat metu dairosi aplink.",
+   "src": "https://en.wikipedia.org/wiki/Chameleon"
   },
   "V33": {
    "t": "Dešimt taikinių boulingo tako gale",
@@ -196,7 +197,7 @@
    "src": "https://en.wikipedia.org/wiki/Nine-pin_bowling"
   },
   "V34": {
-   "t": "Muzikos užrašai, kurių neskaitė nė vienas iš „The Beatles“",
+   "t": "Muzikos ženklai, kurių nemokėjo skaityti nė vienas iš „The Beatles“",
    "why": "Dainas jie kūrė iš klausos, o orkestrui jas užrašydavo prodiuseris George’as Martinas.",
    "src": "https://www.cheatsheet.com/entertainment/could-any-members-of-the-beatles-read-music.html/"
   },
@@ -211,13 +212,13 @@
    "src": "https://en.wikipedia.org/wiki/Dishwasher"
   },
   "H37": {
-   "t": "Javai, iš kurių daromi ir dribsniai, ir „pienas“",
+   "t": "Javai, kuriuos mėgsta arkliai, o jų dribsnius pusryčiams valgome ir mes",
    "why": "Anglas Samuelis Johnsonas žodyne pasišaipė, kad Anglijoje jomis šeria arklius, o Škotijoje – žmones.",
    "src": "https://en.wikipedia.org/wiki/Oat"
   },
   "H38": {
-   "t": "Mažas paukštis, dedantis mažyčius taškuotus kiaušinius",
-   "why": "Vieną vištos kiaušinį atstoja maždaug penki. Kiekviena patelė turi savą dėmių raštą.",
+   "t": "Mažas paukštis: vieną vištos kiaušinį atstoja maždaug penki jo",
+   "why": "Kiaušiniai taškuoti, ir kiekviena patelė turi savą dėmių raštą.",
    "src": "https://en.wikipedia.org/wiki/Japanese_quail"
   },
   "H39": {
@@ -241,8 +242,8 @@
    "src": "https://en.wikipedia.org/wiki/Ohm"
   },
   "H43": {
-   "t": "Jūrų gyvūnėlis: viena rūšis žnyple spragteli garsiau už šūvį",
-   "why": "Žnyplė užsidaro taip greitai, kad vandenyje susidaro burbulas. Jam sprogus grobis apsvaigsta.",
+   "t": "Jūrų gyvūnėlis: viena jo rūšis grobį apsvaigina žnyplės spragtelėjimu",
+   "why": "Žnyplė užsidaro taip greitai, kad vandenyje susidaro burbulas. Jam sprogus pasigirsta garsus pokštelėjimas.",
    "src": "https://en.wikipedia.org/wiki/Alpheidae"
   },
   "H44": {
@@ -251,12 +252,12 @@
    "src": "https://en.wikipedia.org/wiki/Tsunami"
   },
   "V45": {
-   "t": "Jausminga daina apie meilę, dažnai pritariant gitarai",
+   "t": "Jausminga daina apie meilę, dažnai nelaimingą",
    "why": "Ispanijoje taip vadintos pasakojamosios baladės, o XVIII a. šiuo žodžiu imta vadinti paprastus lyriškus kūrinius.",
-   "src": "https://en.wikipedia.org/wiki/Romance_(music)"
+   "src": "https://www.vle.lt/straipsnis/romansas-1/"
   },
   "V46": {
-   "t": "Viesulas, kurio dažniausiai sulaukia JAV",
+   "t": "Viesulas, kokių daugiausia kyla JAV",
    "why": "Ten jų kasmet užfiksuojama daugiau kaip tūkstantis. Šaltas sausas oras nuo kalnų susiduria su šiltu drėgnu oru nuo Meksikos įlankos.",
    "src": "https://en.wikipedia.org/wiki/Tornado"
   },
@@ -276,12 +277,12 @@
    "src": "https://www.guinnessworldrecords.com/world-records/100909-largest-tyre-manufacture-per-annum"
   },
   "H50": {
-   "t": "Žemo garso medinis pučiamasis, itališkai pavadintas ryšulio vardu",
+   "t": "Žemo garso medinis pučiamasis, kurio itališkas pavadinimas reiškia ryšulį",
    "why": "Jo vamzdis perlenktas pusiau. Ištiesintas jis būtų apie du su puse metro.",
    "src": "https://en.wikipedia.org/wiki/Bassoon"
   },
   "H51": {
-   "t": "Gėrimas, kuris rauginamas iš juodos duonos",
+   "t": "Gėrimas, raugiamas iš juodos duonos",
    "why": "Jame lieka šiek tiek alkoholio, paprastai apie procentą. Pirmą kartą paminėta prieš daugiau kaip tūkstantį metų.",
    "src": "https://en.wikipedia.org/wiki/Kvass"
   },
@@ -296,7 +297,7 @@
    "src": "https://en.wikipedia.org/wiki/Rubik's_Cube"
   },
   "V54": {
-   "t": "Garsas, kurį tardamas gali dainuoti plačiai išsižiojęs: A, E arba O",
+   "t": "Garsas, kurį dainininkas gali ilgai tęsti plačiai išsižiojęs: A, E arba O",
    "why": "Lietuvių abėcėlėje jų dvylika, jei skaičiuosi ir nosines. Garsas joms tariamas oro niekur neužtvėrus.",
    "src": "https://en.wikipedia.org/wiki/Vowel"
   },
@@ -321,12 +322,12 @@
    "src": "https://en.wikipedia.org/wiki/Savanna"
   },
   "V59": {
-   "t": "Operos numeris, per kurį solistas dainuoja vienas",
+   "t": "Operos dalis, kurią solistas dainuoja vienas",
    "why": "Itališkai šis žodis reiškia ir orą. Pučinio „Nessun dorma“, kurią dainavo Lučanas Pavarotis, tapo 1990 m. pasaulio futbolo čempionato transliacijų melodija per BBC.",
    "src": "https://en.wikipedia.org/wiki/Nessun_dorma"
   },
   "V60": {
-   "t": "Itališkas patiekalas, kurio „havajietišką“ rūšį sugalvojo Kanadoje",
+   "t": "Itališkas patiekalas, kurio „havajietišką“ variantą sugalvojo Kanadoje",
    "why": "Ananasą 1962 m. uždėjo iš Graikijos atvykęs Samas Panopoulosas. Pavadinimą davė konservuotų ananasų prekės ženklas.",
    "src": "https://en.wikipedia.org/wiki/Hawaiian_pizza"
   },
@@ -341,12 +342,12 @@
    "src": "https://en.wikipedia.org/wiki/Imperial_House_of_Japan"
   },
   "H63": {
-   "t": "Metas, kai lapai ne nusidažo geltonai, o netenka žalios spalvos",
+   "t": "Metas, kai lapai pagelsta, nes netenka žalios spalvos",
    "why": "Geltonų dažų lape yra visą vasarą, tik juos užgožia chlorofilas. Raudoni gaminami jau vėsiomis dienomis.",
    "src": "https://en.wikipedia.org/wiki/Autumn_leaf_color"
   },
   "H64": {
-   "t": "Žiemos sporto lenta, naudota jau prieš 8000 metų",
+   "t": "Viena iš dviejų siaurų lentų, kuriomis per sniegą keliauta jau prieš 8000 metų",
    "why": "Seniausios rastos Rusijoje. Jomis medžiota ir keliauta, o ne sportuota.",
    "src": "https://en.wikipedia.org/wiki/History_of_skiing"
   },
@@ -361,8 +362,8 @@
    "src": "https://www.nasa.gov/wp-content/uploads/2016/07/71426main_fs-2002-10-079-jsc.pdf"
   },
   "H67": {
-   "t": "Žalia sala dykumoje: didžiausiose gyvena milijonai žmonių",
-   "why": "Ji atsiranda ten, kur požeminis ar upės vanduo pasiekia dykumą. Didžiausia laikoma Nilo slėnio ir deltos žaluma Egipte.",
+   "t": "Žalia vieta dykumoje, kur yra vandens ir auga palmės",
+   "why": "Ji atsiranda ten, kur požeminis ar upės vanduo pasiekia dykumą. Didžiausia laikoma Nilo slėnio ir deltos žaluma Egipte, kur gyvena milijonai žmonių.",
    "src": "https://education.nationalgeographic.org/resource/oasis/"
   }
  }

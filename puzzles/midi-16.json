@@ -16,7 +16,7 @@
  "clues": {
   "H1": {
    "t": "Kavinėje gėrimus prie staliukų padavėjai neša su ___",
-   "why": "Padėklą patogiau nešti ant delno, kai sunkiausios stiklinės stovi viduryje."
+   "why": "Padėklas – plokščias indas maistui ir gėrimams nešti."
   },
   "V1": {
    "t": "Spalva tarp juodos ir baltos",
@@ -51,17 +51,17 @@
   },
   "V7": {
    "t": "Pastato dalis, kurios numerį spaudžiame lifte",
-   "why": "Kai kuriuose viešbučiuose tryliktas praleidžiamas: po dvylikto iškart eina keturioliktas.",
+   "why": "Kai kuriuose pastatuose tryliktas praleidžiamas: po dvylikto iškart eina keturioliktas.",
    "src": "https://en.wikipedia.org/wiki/Thirteenth_floor"
   },
   "V8": {
    "t": "„Ačiū, ___! Siuntą atvežėte pačiu laiku“",
-   "why": "Žodis kilęs iš lotynų „currere“ – bėgti: kadaise žinias nešdavo bėgikai.",
+   "why": "Žodis kilęs iš lotynų „currere“ – bėgti.",
    "src": "https://www.etymonline.com/word/courier"
   },
   "H9": {
    "t": "Kaimo ___ užsidarius, duonos tenka važiuoti į miestelį",
-   "why": "Tas pats, kas parduotuvė. Žodis kilęs iš „krauti“: joje sukrautos prekės."
+   "why": "Tai tas pats, kas parduotuvė."
   },
   "V10": {
    "t": "Didžiausia pasaulio valstybė, turinti vienuolika laiko juostų",
@@ -74,7 +74,7 @@
   },
   "H12": {
    "t": "Pirštus puošiame žiedais, o ausis – ___",
-   "why": "Papuošalas pavadintas paprastai: tai, kas kabo ausyje."
+   "why": "Taip vadinami ir nosyje ar antakyje nešiojami papuošalai."
   },
   "H13": {
    "t": "Rausvas vidus tinka jautienos kepsniui, bet ne ___",
@@ -83,8 +83,8 @@
   },
   "H14": {
    "t": "XIX amžiuje amerikiečiai atsigerti gazuoto vandens eidavo į ___",
-   "why": "Burbuliukai laikyti sveikais. Vienoje tokioje įstaigoje 1886 m. pradėta pardavinėti ir „Coca-Cola“.",
-   "src": "https://en.wikipedia.org/wiki/Soda_fountain"
+   "why": "Gazuotas vanduo laikytas sveiku. Vienoje Atlantos vaistinėje 1886 m. pradėta pardavinėti ir „Coca-Cola“.",
+   "src": "https://en.wikipedia.org/wiki/Coca-Cola"
   }
  }
 }

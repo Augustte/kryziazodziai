@@ -183,9 +183,8 @@ const paint = (cls, isHome) => {
   edge();
   document.querySelectorAll('meta[name=theme-color]').forEach(m => (m.content = field));
 };
-// Patempus pradžios puslapį žemyn, už krašto matosi <html> fonas: viršuje jis turi būti tokios spalvos kaip viršutinis laukas, apačioje – kaip puslapis.
-const edge = () => { document.documentElement.style.background = document.body.classList.contains('solving') || scrollY > innerHeight / 2 ? 'var(--bg)' : getComputedStyle(document.body).getPropertyValue('--field'); };
-addEventListener('scroll', edge, { passive: true });
+// Už krašto matomas <html> ir <body> fonas (iPhone ima <body>, žr. style.css): pradžios puslapyje jis tokios spalvos kaip viršutinis laukas.
+const edge = () => { document.documentElement.style.background = document.body.classList.contains('solving') ? 'var(--bg)' : getComputedStyle(document.body).getPropertyValue('--field'); };
 
 /* ---------- Sprendimas ---------- */
 async function open(id) {

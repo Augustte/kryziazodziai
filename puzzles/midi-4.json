@@ -4,116 +4,139 @@
  "color": "leaf",
  "theme": {
   "title": "Po atviru dangumi",
-  "text": "Nusidažė tai, ką rasi išėjęs į lauką: smėlio kopa, pūga, upė, rasa ir ąžuolo gilė.",
+  "text": "Nusidažė tai, ką rasi išėjęs į lauką: uola, rasa, taiga, elniai ir rožė.",
   "colors": {
-   "H1": [
+   "H12": [
     "m"
    ],
-   "H3": [
-    "o"
+   "H15": [
+    "m"
    ],
-   "H8": [
-    "o"
-   ],
-   "V9": [
-    "o"
+   "V3": [
+    "m"
    ],
    "V11": [
-    "m"
+    "o"
+   ],
+   "V15": [
+    "o"
    ]
   }
  },
  "grid": [
-  "KOPA.PŪGA",
-  "E.Ė.L.K.Š",
-  "KĖDAINIAI",
-  "Ė.A.E.S.S",
-  "...UPĖ...",
-  "R.I.S.G.K",
-  "ARGENTINA",
-  "S.L.A.L.T",
-  "ALUS.DĖLĖ"
+  "AŠ.TEISĖS",
+  "NAMAI.K.T",
+  "TU.IGUANA",
+  ".DEGA.N.T",
+  "UOLA.PUSĖ",
+  "O.N.RASA.",
+  "DAINOS.KĄ",
+  "A.A.ŽALOS",
+  "SEILĖS.TA"
  ],
  "clues": {
   "H1": {
-   "t": "Smėlio kalnas, kuris gali ir keliauti, ir dūzgti",
-   "why": "Kai smėlis slysta šlaitu, smiltelės virpa kartu ir kyla žemas garsas, kartais net 105 decibelų. Keliaujantis smėlis yra užpustęs ne vieną Neringos kaimą.",
-   "src": "https://en.wikipedia.org/wiki/Singing_sand"
+   "t": "„Ne jis tai padarė, o ___“, – prisipažįsti"
   },
   "V1": {
-   "t": "Japonijoje viena vynuogių ___ aukcione parduota už tūkstančius eurų",
-   "why": "„Ruby Roman“ uogos būna beveik stalo teniso kamuoliuko dydžio. 2016 m. už 26 uogas sumokėta 1,1 mln. jenų.",
-   "src": "https://en.wikipedia.org/wiki/Ruby_Roman"
+   "t": "Katė snaudžia ___ palangės"
   },
   "V2": {
-   "t": "Kojos dalis ir 30,48 centimetro",
-   "why": "Šis ilgio matas anksčiau kiekvienoje šalyje skyrėsi. Vienodai dėl jo susitarta tik 1959 m.",
-   "src": "https://en.wikipedia.org/wiki/Foot_(unit)"
+   "t": "Biatlonininkai lekia slidėmis ir ___ į taikinius",
+   "why": "Pataikyti sunku, nes širdis po slidinėjimo daužosi kaip pašėlusi. Už nepataikytą šūvį skiriamas baudos ratas arba pridedamas laikas.",
+   "src": "https://en.wikipedia.org/wiki/Biathlon"
   },
   "H3": {
-   "t": "Sniego audra, per kurią iš debesų gali nė nesnigti",
-   "why": "Kartais vėjas tiesiog pakelia jau iškritusį sniegą. Tokia pūga vadinama pažemio pūga.",
-   "src": "https://en.wikipedia.org/wiki/Blizzard"
+   "t": "Vairuotojo ___ gaunamos išlaikius egzaminą",
+   "why": "Vienaskaita „teisė“ reiškia ir leidimą, ir mokslą apie įstatymus. O vairuotojo dokumentas visada daugiskaitinis."
+  },
+  "V3": {
+   "t": "Spygliuočių miškas, juosiantis pasaulio šiaurę",
+   "why": "Jis driekiasi per Kanadą, Skandinaviją ir Rusiją. Tai didžiausias sausumos biomas pasaulyje.",
+   "src": "https://en.wikipedia.org/wiki/Taiga"
   },
   "V4": {
-   "t": "Vertikalusis ___ salotas augina lentynose, be saulės ir be žemės",
-   "why": "Augalus apšviečia lempos, o šaknis maitina vanduo su trąšomis. Vandens sunaudojama daug mažiau nei lauke.",
-   "src": "https://en.wikipedia.org/wiki/Vertical_farming"
+   "t": "Darbo ___: pradžia, vidurys ir pabaiga"
   },
   "V5": {
-   "t": "Menama linija, aplink kurią sukasi Žemė",
-   "why": "Ji pasvirusi maždaug 23,4 laipsnio. Jei stovėtų tiesiai, neturėtume metų laikų.",
-   "src": "https://en.wikipedia.org/wiki/Axial_tilt"
+   "t": "„Ar pyragas ___?“ – „Labai, duok dar gabalėlį!“",
+   "why": "Vyriška giminė. Pyragas skanus, sriuba skani."
   },
   "V6": {
-   "t": "Kosmoso stotyje žvakės ___ yra apvali ir melsva",
-   "why": "Žemėje karštas oras kyla ir ją ištempia. Be svorio jis nekyla, todėl lieka rutuliukas.",
-   "src": "https://www.nasa.gov/image-article/candle-flame-1g-vs-microgravity/"
+   "t": "Didžiąją Gizos piramidę egiptiečiai ___ maždaug du dešimtmečius",
+   "why": "Antikos autoriai mini 20 metų, šiuolaikiniai skaičiavimai – apie 26.",
+   "src": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
   },
   "H7": {
-   "t": "Miestas, vadinamas Lietuvos agurkų sostine",
-   "why": "Agurkus čia augino daržininkai, daugiausia žydai, o vėliau visas kraštas. Mieste rengiama ir agurkų šventė.",
-   "src": "https://lt.wikipedia.org/wiki/K%C4%97dainiai"
-  },
-  "H8": {
-   "t": "Kolumbijoje teka penkiaspalvė ___, kurią nudažo vandens augalai",
-   "why": "Tai Kanjo Kristales. Kelis mėnesius per metus jos dugno augalai būna ryškiai raudoni, o šalia matyti geltonas smėlis ir žalias vanduo.",
-   "src": "https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales"
-  },
-  "V9": {
-   "t": "Lašeliai ant ryto žolės, nors niekas nelijo",
-   "why": "Vanduo nusėda iš paties oro: per naktį žolė atvėsta labiau nei oras, ir ant jos kondensuojasi garai.",
-   "src": "https://en.wikipedia.org/wiki/Dew"
-  },
-  "V10": {
-   "t": "Sniego namas, kuriame gali būti net 40 laipsnių šilčiau nei lauke",
-   "why": "Sniege daug oro, todėl jis gerai sulaiko šilumą. Lauke spaudžiant −45 °C, viduje gali būti nuo −7 iki +16 °C.",
+   "t": "Šilti sniego ___, vadinami iglu",
+   "why": "Sniege daug oro, todėl jis sulaiko šilumą. Lauke gali būti minus 45 laipsniai, o viduje, vien nuo žmonių kūnų, – nuo minus 7 iki 16 laipsnių šilumos.",
    "src": "https://en.wikipedia.org/wiki/Igloo"
   },
+  "H8": {
+   "t": "„Kaip ___ jautiesi?“ – klausi sergančio draugo"
+  },
+  "H9": {
+   "t": "Didelis Amerikos driežas, kuris gelbėdamasis gali numesti uodegą",
+   "why": "Priešui lieka uodega, o driežas pasprunka ir užsiaugina naują.",
+   "src": "https://en.wikipedia.org/wiki/Green_iguana"
+  },
+  "H10": {
+   "t": "Krosnyje ___ malkos"
+  },
   "V11": {
-   "t": "Ąžuolo vaisius, kurį kėkštas užkasa, o paskui kartais pamiršta",
-   "why": "Vienas paukštis per metus išnešioja daugiau kaip tūkstantį gilių. Iš nerastų išauga nauji ąžuolai, tad kėkštai sodina miškus.",
-   "src": "https://en.wikipedia.org/wiki/Eurasian_jay"
+   "t": "Miško žvėrys, kurių patinai kasmet numeta ragus ir užsiaugina naujus",
+   "why": "Tai vieni greičiausiai augančių gyvūnų audinių.",
+   "src": "https://en.wikipedia.org/wiki/Antler"
+  },
+  "H12": {
+   "t": "Uluru Australijoje – milžiniška raudona ___",
+   "src": "https://en.wikipedia.org/wiki/Uluru"
   },
   "V12": {
-   "t": "Naminis gyvūnas, kuris nejaučia saldumo",
-   "why": "Jos saldumo jutiklio genas sugedęs. Gyvūnui, kuris minta mėsa, saldumo jausti ir nereikia.",
-   "src": "https://www.scientificamerican.com/article/strange-but-true-cats-cannot-taste-sweets/"
+   "t": "Zyziantis vabzdys, kurio tik patelės geria kraują",
+   "why": "Kraujo joms reikia kiaušinėliams subrandinti. Patinai minta nektaru.",
+   "src": "https://en.wikipedia.org/wiki/Mosquito"
   },
   "H13": {
-   "t": "Pietų Amerikos šalis, pavadinta sidabro vardu",
-   "why": "Lotyniškai sidabras – „argentum“. Europiečiai tikėjosi čia rasti sidabro kalnų, bet jų nerado.",
-   "src": "https://en.wikipedia.org/wiki/Argentina"
+   "t": "Viena iš dviejų lygių dalių"
   },
-  "H14": {
-   "t": "Gėrimas, kurį kasdien gaudavo Gizos piramidžių statytojai",
-   "why": "Jie gaudavo beveik po keturis litrus per dieną. Gėrimas buvo maistingas, tad jį gėrė ne vien dėl malonumo.",
-   "src": "https://en.wikipedia.org/wiki/History_of_alcoholic_beverages"
+  "V13": {
+   "t": "Dokumentas, be kurio neįskrisi į Japoniją",
+   "why": "Lietuvio Japonijai pakanka paties dokumento: trumpai turistinei kelionei vizos nereikia."
+  },
+  "V14": {
+   "t": "Garsiau! Ką jūs ten ___? (trumpesnė forma)",
+   "why": "Trumpesnė žodžio „sakote“ forma, dažna šnekamojoje kalboje."
   },
   "H15": {
-   "t": "Kraujasiurbė, kurią chirurgai kviečiasi, kai prisiuva nukirstą pirštą",
-   "why": "Ji ištraukia užsistovėjusį kraują, kol atauga smulkios venos. JAV vaistų priežiūros tarnyba 2004 m. pripažino ją medicinos priemone.",
-   "src": "https://www.nationalgeographic.com/magazine/article/leeches-still-used-modern-medicine"
+   "t": "Rytiniai lašeliai ant žolės, nuo kurių sušlampa basos kojos"
+  },
+  "V15": {
+   "t": "Gėlė, kurią Mažasis princas paliko savo planetoje",
+   "src": "https://en.wikipedia.org/wiki/The_Little_Prince"
+  },
+  "H16": {
+   "t": "Karaokės vakare skamba visiems žinomos ___",
+   "why": "Žodis „karaokė“ japoniškai reiškia „tuščias orkestras“: muzika yra, o dainininko trūksta.",
+   "src": "https://en.wikipedia.org/wiki/Karaoke"
+  },
+  "H17": {
+   "t": "___ veiksi šį vakarą?"
+  },
+  "V18": {
+   "t": "Krepšio arba puodelio rankenėlė"
+  },
+  "H19": {
+   "t": "Kruša padarė daug ___ daržams",
+   "why": "Kilmininkas: ko? Žalos."
+  },
+  "H20": {
+   "t": "Pamačius citriną, burnoje kaupiasi ___",
+   "why": "Per parą jų pasigamina iki pusantro litro, nors dėl tikslaus kiekio mokslininkai ginčijasi. Miegant jų gerokai mažiau.",
+   "src": "https://en.wikipedia.org/wiki/Saliva"
+  },
+  "H21": {
+   "t": "Ne ši mergaitė, o ana, ___, kuri stovi prie durų"
   }
  }
 }

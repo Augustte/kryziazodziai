@@ -1,0 +1,81 @@
+{
+ "id": "mini-15",
+ "title": "Mini Nr. 11",
+ "color": "slate",
+ "grid": [
+  "KILIMAS",
+  "R.Ą.E.T",
+  "ATSARGA",
+  "N.T.G.L",
+  "AMERIKA",
+  "SALONAS",
+  ".RĖMAI.",
+  ".T.E.N.",
+  "PILOTAS"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Kas guli ant grindų, o pasakose skraidina žmones?",
+   "play": true,
+   "why": "Pasakų herojui užtenka ant jo atsisėsti ir pasakyti, kur nori nukeliauti."
+  },
+  "V1": {
+   "t": "Statybų aikštelės milžinas. Angliškai jis vadinamas taip pat kaip gervė",
+   "why": "Abu turi ilgą kaklą: angliškai ir mašina, ir paukštis yra „crane“. Beje, ir lietuviškai šį įrenginį galima vadinti gerve.",
+   "src": "https://en.wikipedia.org/wiki/Crane_(machine)"
+  },
+  "V2": {
+   "t": "Mažytė gyvo organizmo dalis. Žmogaus raudonoji kraujo ___ neturi branduolio",
+   "why": "Be branduolio joje lieka daugiau vietos deguonį nešančiam hemoglobinui.",
+   "src": "https://en.wikipedia.org/wiki/Red_blood_cell"
+  },
+  "V3": {
+   "t": "Vestuvėse nuotakos puokštę pagavusi ___, sakoma, ištekės pirmoji",
+   "why": "Taip vadinama ir jauna moteris, ir vaikino širdies draugė."
+  },
+  "V4": {
+   "t": "Baldas, prie kurio karaliaus Artūro riteriai sėdėjo ratu, kad visi būtų lygūs",
+   "why": "Apvalus stalas neturi galo, todėl niekas nesėdi garbingesnėje vietoje. Pirmasis jį aprašė poetas Wace’as 1155 m.",
+   "src": "https://en.wikipedia.org/wiki/Round_Table"
+  },
+  "H5": {
+   "t": "„___ gėdos nedaro“",
+   "why": "Patarlė sako, kad būti atsargiam ne gėda. Tas pats žodis reiškia ir tai, kas sukaupta ateičiai, pavyzdžiui, maisto atsargą."
+  },
+  "H6": {
+   "t": "Pasaulio dalis, kurią Kolumbas palaikė Azija",
+   "why": "Jis ieškojo kelio į Indiją, todėl vietos gyventojus pavadino indėnais. Vardą pasaulio daliai davė kitas keliautojas – Amerigo Vespučis.",
+   "src": "https://en.wikipedia.org/wiki/Christopher_Columbus"
+  },
+  "V7": {
+   "t": "Sūnaus žmona",
+   "why": "Vyro tėvai jai yra anyta ir šešuras, o žmonos tėvai vyrui – uošvė ir uošvis. Lietuvių kalba šiuos giminaičius skiria, o anglų – ne.",
+   "src": "https://www.vle.lt/straipsnis/marti/"
+  },
+  "V8": {
+   "t": "Montekių sūnus, kuris stovėjo po Džuljetos balkonu",
+   "why": "Šekspyras balkono neminėjo: pjesėje Džuljeta pasirodo lange.",
+   "src": "https://en.wikipedia.org/wiki/List_of_Shakespearean_settings"
+  },
+  "V9": {
+   "t": "Prekės ___ dažnai baigiasi 99 centais",
+   "why": "Pirkėjas labiau atkreipia dėmesį į pirmą skaičių, todėl 9,99 atrodo gerokai mažiau už 10.",
+   "src": "https://en.wikipedia.org/wiki/Psychological_pricing"
+  },
+  "H10": {
+   "t": "Vieta, kur daromas manikiūras arba parduodami automobiliai",
+   "why": "XIX amžiuje taip vadinti ir rašytojų bei muzikantų susibūrimai kieno nors namuose.",
+   "src": "https://en.wikipedia.org/wiki/Salon_(gathering)"
+  },
+  "H11": {
+   "t": "Paveikslo ___: „Monos Lizos“ vagis juos paliko muziejaus laiptinėje",
+   "why": "Vincenzo Peruggia 1911 m. paveikslą išsinešė po drabužiais. Drobės ten nėra: „Mona Liza“ nutapyta ant tuopos lentos.",
+   "src": "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous"
+  },
+  "H12": {
+   "t": "Lėktuvą valdantis žmogus, dažnai valgantis kitokį patiekalą nei kolega kabinoje",
+   "why": "Jei vienas apsinuodytų maistu, kitas galėtų saugiai nutupdyti lėktuvą.",
+   "src": "https://sg.news.yahoo.com/why-pilots-eat-different-meals-133510292.html"
+  }
+ }
+}

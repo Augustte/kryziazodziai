@@ -1,5 +1,23 @@
 [
  {
+  "id": "mini-15",
+  "title": "Mini Nr. 11",
+  "size": "7 × 9",
+  "color": "slate",
+  "rev": "imb5lg",
+  "grid": [
+   "KILIMAS",
+   "R.Ą.E.T",
+   "ATSARGA",
+   "N.T.G.L",
+   "AMERIKA",
+   "SALONAS",
+   ".RĖMAI.",
+   ".T.E.N.",
+   "PILOTAS"
+  ]
+ },
+ {
   "id": "mini-14",
   "title": "Mini Nr. 10",
   "size": "7 × 7",

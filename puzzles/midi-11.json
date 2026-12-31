@@ -1,0 +1,144 @@
+{
+ "id": "midi-11",
+ "title": "Midi Nr. 4",
+ "color": "night",
+ "grid": [
+  "ERA.ANŪKAS",
+  "SENELĖ.E.R",
+  "U.T.KRAPAI",
+  ".J.LIANA.T",
+  "SUMOS.T.ŠI",
+  "PO.B.RIKIS",
+  "A.VIDUS.S.",
+  "REISAS.J.K",
+  "T.Z.RAGANA",
+  "AŠAROS.MES"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Dinozaurų laikai – mezozojaus ___"
+  },
+  "V1": {
+   "t": "Aš ___, tu esi, jis yra"
+  },
+  "V2": {
+   "t": "Gamos nata tarp do ir mi"
+  },
+  "V3": {
+   "t": "Lėkštė stovi ___ stalo"
+  },
+  "H4": {
+   "t": "Sūnaus arba dukters berniukas",
+   "why": "Senelių akimis jis visada per mažai suvalgė."
+  },
+  "V4": {
+   "t": "Jausmas, kai gurgia pilvas",
+   "why": "Pilvas gurgia ir pavalgius: garsą kelia žarnynu judantys skysčiai ir dujos.",
+   "src": "https://en.wikipedia.org/wiki/Stomach_rumble"
+  },
+  "V5": {
+   "t": "Namuose nieko ___, visi išėję"
+  },
+  "V6": {
+   "t": "Skanu kvepia: močiutė dabar ___ pyragą"
+  },
+  "V7": {
+   "t": "Medicina, teisė arba menas: žinių ar veiklos ___",
+   "why": "Taip vadinama ir didelė teritorijos dalis."
+  },
+  "H8": {
+   "t": "Vilko praryta Raudonkepuraitės giminaitė",
+   "why": "1697 m. išspausdintoje Šarlio Pero pasakoje vilkas suryja abi ir niekas jų neišgelbsti. Gelbėtojas atsirado vėlesniuose variantuose, pavyzdžiui, brolių Grimų.",
+   "src": "https://en.wikipedia.org/wiki/Little_Red_Riding_Hood"
+  },
+  "H9": {
+   "t": "Kvapni žaluma, dedama į šaltibarščius ir raugiamus agurkus",
+   "why": "Valgomi ir jų lapai, ir sėklos, o į raugiamų agurkų stiklainį dedami žydintys skėčiai.",
+   "src": "https://en.wikipedia.org/wiki/Dill"
+  },
+  "V10": {
+   "t": "Paukštis, laikraščio melas ir Algirdo Kaušpėdo roko grupė",
+   "play": true,
+   "why": "Grupė 1987 m. garsėjo „Roko maršuose per Lietuvą“ ir šaipėsi iš sovietinės tvarkos.",
+   "src": "https://en.wikipedia.org/wiki/Roko_mar%C5%A1as"
+  },
+  "V11": {
+   "t": "Turiu dviratį ir kasdien ___ važiuoju į darbą"
+  },
+  "H12": {
+   "t": "Džiunglių augalas, į kurį įsikibęs supasi Tarzanas",
+   "why": "Ji įsišaknijusi žemėje, o medžiais lipa aukštyn, ieškodama saulės šviesos.",
+   "src": "https://en.wikipedia.org/wiki/Liana"
+  },
+  "V12": {
+   "t": "Piratų turtas, kurio jie beveik niekada neužkasdavo",
+   "why": "Grobį piratai greitai išleisdavo. Žemėlapį su kryžiuku išgarsino Roberto Luiso Stivensono romanas.",
+   "src": "https://en.wikipedia.org/wiki/Buried_treasure"
+  },
+  "H13": {
+   "t": "Skaičių sudėties rezultatai",
+   "why": "Atimties rezultatas vadinamas skirtumu, o daugybos – sandauga."
+  },
+  "V13": {
+   "t": "Graikijos miestas, garsėjęs kariais ir trumpais jų atsakymais",
+   "why": "Jo kraštas vadinosi Lakonija: iš čia kilo žodis „lakoniškas“.",
+   "src": "https://en.wikipedia.org/wiki/Laconic_phrase"
+  },
+  "H14": {
+   "t": "Ne ana gatvė, o ___, kurioje dabar stovime"
+  },
+  "V14": {
+   "t": "Ne anas namas, o ___, prie kurio stovime"
+  },
+  "H15": {
+   "t": "Katė pasislėpė ___ stalu"
+  },
+  "H16": {
+   "t": "Šachmatų figūra, kuri visą partiją lieka tos pačios spalvos langeliuose",
+   "why": "Ji eina tik įstrižai, todėl vienas žaidėjo rikis visada vaikšto baltais langeliais, o kitas – juodais.",
+   "src": "https://en.wikipedia.org/wiki/Bishop_(chess)"
+  },
+  "V16": {
+   "t": "Žmogus, kuriam gimtoji Puškino ir Tolstojaus kalba",
+   "why": "Puškinas laikomas šiuolaikinės rusų literatūros pradininku.",
+   "src": "https://en.wikipedia.org/wiki/Alexander_Pushkin"
+  },
+  "H17": {
+   "t": "Žodžio „išorė“ priešingybė",
+   "why": "Šaltinuką ar striukę galima išversti taip, kad jis atsidurtų lauke."
+  },
+  "V17": {
+   "t": "Leidimas atvykti į svetimą šalį, klijuojamas arba spaudžiamas į pasą"
+  },
+  "V18": {
+   "t": "Ką ___ katė? Miega"
+  },
+  "H19": {
+   "t": "Vienas lėktuvo skrydis, turintis savo numerį",
+   "why": "Numerį sudaro dviejų ženklų oro linijų kodas ir iki keturių skaitmenų.",
+   "src": "https://en.wikipedia.org/wiki/Flight_number"
+  },
+  "V20": {
+   "t": "Tėtis švenčia gimtadienį, todėl dovanoju ___ knygą"
+  },
+  "V21": {
+   "t": "„___ nerizikuoja, tas negeria šampano“"
+  },
+  "H22": {
+   "t": "Pasakos burtininkė, skraidanti su šluota",
+   "why": "Jonuką ir Grytutę ji viliojo meduolių nameliu.",
+   "src": "https://en.wikipedia.org/wiki/Hansel_and_Gretel"
+  },
+  "V23": {
+   "t": "„Taip“ priešingybė"
+  },
+  "H24": {
+   "t": "Krokodilai jas lieja ėsdami, o žmonės – pjaustydami svogūnus",
+   "why": "Floridoje stebėti septyni kaimanai, krokodilų giminaičiai: penki iš jų valgydami „verkė“. Liūdesys čia niekuo dėtas.",
+   "src": "https://en.wikipedia.org/wiki/Crocodile_tears"
+  },
+  "H25": {
+   "t": "Aš ir tu – tai ne „jūs“, o „___“"
+  }
+ }
+}

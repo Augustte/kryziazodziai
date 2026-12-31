@@ -92,7 +92,9 @@
    "t": "„Aš ir ___ – puiki komanda“, – sakai draugui į akis"
   },
   "H13": {
-   "t": "Apskritimo ilgio ir skersmens santykis"
+   "t": "Apskritimo ilgio ir skersmens santykis",
+   "why": "Tai apskritimo ilgio ir skersmens santykis. Jo skaitmenys po kablelio niekada nesibaigia ir nesikartoja ta pačia tvarka.",
+   "src": "https://en.wikipedia.org/wiki/Pi"
   },
   "V13": {
    "t": "___ gydytojų, suaugusiajam reikia bent septynių valandų miego",
@@ -107,7 +109,9 @@
    "t": "Orų prognozė savaitgaliui ___ lietų"
   },
   "H15": {
-   "t": "Paleozojaus, mezozojaus arba kainozojaus ___"
+   "t": "Paleozojaus, mezozojaus arba kainozojaus ___",
+   "why": "Tai trys paskutiniai dideli Žemės istorijos laikotarpiai. Dabar gyvename kainozojuje.",
+   "src": "https://en.wikipedia.org/wiki/Cenozoic"
   },
   "H16": {
    "t": "Pono sodyba su rūmais, tarnais ir parku",

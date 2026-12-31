@@ -3,7 +3,8 @@
  "title": "Midi",
  "color": "plum",
  "theme": {
-  "art": "temple", "title": "Seni laikai",
+  "art": "temple",
+  "title": "Seni laikai",
   "text": "Nusidažė žodžiai, atkeliavę iš senovės: Roma, toga, scena ir piratas. Su piratais teko susidurti net Cezariui.",
   "colors": {
    "V3": [
@@ -42,7 +43,8 @@
   },
   "H7": {
    "t": "Sportas, kurį žaidžia raiteliai su ilgomis lazdomis",
-   "src": "https://en.wikipedia.org/wiki/Polo"
+   "src": "https://en.wikipedia.org/wiki/Polo",
+   "why": "Viena seniausių žinomų komandinių sporto šakų pasaulyje. Lazda mušamas kamuolys, o žaidėjai sėdi ant žirgų."
   },
   "H8": {
    "t": "Tarp žvaigždžių beveik nieko nėra, tik ___",
@@ -87,7 +89,9 @@
    "src": "https://en.wikipedia.org/wiki/Julius_Caesar"
   },
   "H24": {
-   "t": "Antroji graikų abėcėlės raidė"
+   "t": "Antroji graikų abėcėlės raidė",
+   "why": "Pirmoji raidė yra alfa. Iš šių dviejų pavadinimų sudarytas žodis „alfabetas“.",
+   "src": "https://en.wikipedia.org/wiki/Alphabet"
   },
   "H25": {
    "t": "Rutulio paviršius geometrijoje",
@@ -105,10 +109,13 @@
   },
   "V3": {
    "t": "Miestas, į kurį, pasak posakio, veda visi keliai",
-   "src": "https://en.wikipedia.org/wiki/All_roads_lead_to_Rome"
+   "src": "https://en.wikipedia.org/wiki/All_roads_lead_to_Rome",
+   "why": "Posakį dar 1175 m. lotyniškai užrašė Alainas de Lille’is. Jis primena, kad didieji imperijos keliai tikrai vedė į sostinę."
   },
   "V4": {
-   "t": "Batsiuvio įrankis skylutėms odoje durti"
+   "t": "Batsiuvio įrankis skylutėms odoje durti",
+   "why": "Smailus metalinis įrankis su kotu. Taip pat vadinamas ir ežio spyglys.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Yla"
   },
   "V5": {
    "t": "Iki ___ laiko viskas buvo ramu"
@@ -120,7 +127,8 @@
   },
   "V7": {
    "t": "Kavos ___ iš tikrųjų yra vaisiaus sėkla",
-   "src": "https://en.wikipedia.org/wiki/Coffee_bean"
+   "src": "https://en.wikipedia.org/wiki/Coffee_bean",
+   "why": "Kavamedžio vaisiuje dažniausiai slepiasi dvi sėklos, suglaustos plokščiomis pusėmis. Pupelėmis jos vadinamos tik dėl išvaizdos."
   },
   "V9": {
    "t": "Kitaip sakant „ta“: ne ši, o ___ moteris"
@@ -129,7 +137,9 @@
    "t": "Ženklas penklinėje, žymintis garsą"
   },
   "V13": {
-   "t": "Kitaip sakant, beveik"
+   "t": "Kitaip sakant, beveik",
+   "why": "Žodynas jį aiškina vienu žodžiu: „beveik“.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Kone"
   },
   "V14": {
    "t": "Sūnui penkeri, bet jis jau ___ skaityti"
@@ -139,7 +149,9 @@
    "why": "Per 48 valandas Žemė apsisuka maždaug du kartus."
   },
   "V17": {
-   "t": "Buteliai, dėžės ir kitos pakuotės bendru žodžiu"
+   "t": "Buteliai, dėžės ir kitos pakuotės bendru žodžiu",
+   "why": "Tai daiktas prekei sudėti, supilti, laikyti ar gabenti. Taip vadinamas ir pačios pakuotės svoris.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Tara"
   },
   "V18": {
    "t": "Garsiausia Palangos pasivaikščiojimų vieta – Basanavičiaus ___",

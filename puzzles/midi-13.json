@@ -65,7 +65,9 @@
    "t": "Mažoji dukra jau moka apsirengti ___"
   },
   "H6": {
-   "t": "Smulkmena, kuri nuo palto nukrinta pačiu netinkamiausiu metu"
+   "t": "Smulkmena, kuri nuo palto nukrinta pačiu netinkamiausiu metu",
+   "why": "Vyrams ir moterims ji siuvama skirtingose drabužio pusėse.",
+   "src": "https://en.wikipedia.org/wiki/Dress_shirt"
   },
   "V6": {
    "t": "„___ alkano neužjaučia“",

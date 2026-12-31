@@ -35,7 +35,9 @@
    "t": "„___ ieškai?“ – klausi, kai kas nors verčia stalčius"
   },
   "V4": {
-   "t": "Pirmoji graikų raidė"
+   "t": "Pirmoji graikų raidė",
+   "why": "Antroji raidė yra beta. Iš šių dviejų pavadinimų sudarytas žodis „alfabetas“.",
+   "src": "https://en.wikipedia.org/wiki/Alphabet"
   },
   "V5": {
    "t": "Gamos nata po la"
@@ -85,7 +87,8 @@
   },
   "H15": {
    "t": "Johno Cage’o kūrinyje „4′33″“ pianistas nepaliečia klavišų: iš fortepijono sklinda tik ___",
-   "src": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3"
+   "src": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3",
+   "why": "Kūrinys parašytas 1952 m. ir turi net tris dalis. Klausomasi to, kas tuo metu girdėti salėje."
   },
   "V15": {
    "t": "Dvyniai gimė ___ pačią dieną"
@@ -94,7 +97,8 @@
    "t": "Šeštoji gamos nata"
   },
   "H17": {
-   "t": "Puodelio dalis, už kurios jį laikai"
+   "t": "Puodelio dalis, už kurios jį laikai",
+   "why": "Tai puodelio, krepšio ar kito indo rankenėlė."
   },
   "H18": {
    "t": "Mamos arba tėčio brolis"

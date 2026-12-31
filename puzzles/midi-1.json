@@ -76,7 +76,9 @@
    "t": "Kitaip tariant, labai: ___ retas gyvūnas"
   },
   "V13": {
-   "t": "Įduba sienoje, kurioje gali stovėti statulėlė"
+   "t": "Įduba sienoje, kurioje gali stovėti statulėlė",
+   "why": "Sienoje padarytas įdubimas kam nors pastatyti.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Nisa"
   },
   "H14": {
    "t": "Ilsėdamasis flamingas dažnai ___ ant vienos kojos",
@@ -135,7 +137,8 @@
    "t": "Tiek ratų turi dviratis"
   },
   "H27": {
-   "t": "Meškerės dalis, ant kurios vyniojamas valas"
+   "t": "Meškerės dalis, ant kurios vyniojamas valas",
+   "why": "Taip pat vadinamas ir ritinėlis, ant kurio suvynioti siūlai."
   },
   "H28": {
    "t": "Mėnuo, kadaise vadintas ragučiu",

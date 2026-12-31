@@ -38,18 +38,23 @@
    "src": "https://en.wikipedia.org/wiki/Mistletoe"
   },
   "V5": {
-   "t": "Stiprus, maudžiantis skausmas, pavyzdžiui, sąnariuose"
+   "t": "Stiprus, maudžiantis skausmas, pavyzdžiui, sąnariuose",
+   "why": "Tikras lietuvių kalbos žodis: žodynas jį aiškina kaip didelį skausmą.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Gela"
   },
   "V6": {
    "t": "Šventė buvo ___: visi juokėsi ir šoko",
    "why": "Vyriška giminė būtų „smagus“: vakarėlis smagus."
   },
   "H7": {
-   "t": "Skaičius, kuris prasideda 3,14 ir niekada nesibaigia"
+   "t": "Skaičius, kuris prasideda 3,14 ir niekada nesibaigia",
+   "why": "Tai apskritimo ilgio ir skersmens santykis. Jo skaitmenys po kablelio niekada nesibaigia ir nesikartoja ta pačia tvarka.",
+   "src": "https://en.wikipedia.org/wiki/Pi"
   },
   "H8": {
    "t": "Vienintelė mums žinoma planeta, kurioje yra gyvybė",
-   "src": "https://en.wikipedia.org/wiki/Earth"
+   "src": "https://en.wikipedia.org/wiki/Earth",
+   "why": "Ji vienintelė Saulės sistemoje turi skysto vandens paviršiuje: vandenynas dengia apie 71 % planetos."
   },
   "H9": {
    "t": "Knyga guli ___ stalo"
@@ -79,7 +84,9 @@
    "why": "Tai reiškia „šį rytą“, tik sudėta į vieną žodį."
   },
   "H15": {
-   "t": "Vienetų sistema, kuriai priklauso metras ir kilogramas"
+   "t": "Vienetų sistema, kuriai priklauso metras ir kilogramas",
+   "why": "Santrumpa kilo iš prancūziško pavadinimo „Système international“.",
+   "src": "https://en.wikipedia.org/wiki/International_System_of_Units"
   },
   "V15": {
    "t": "Tiek riešutų, kiek telpa į delną",
@@ -111,7 +118,8 @@
    "t": "Gamos nata tarp fa ir la"
   },
   "H22": {
-   "t": "Moteris, priklausanti klubui arba partijai"
+   "t": "Moteris, priklausanti klubui arba partijai",
+   "why": "Moteriškos giminės žodis: vyras yra narys, moteris – narė."
   },
   "H23": {
    "t": "Tomas serga, tad nunešk mokytojai ___ sąsiuvinį"

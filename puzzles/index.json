@@ -1,5 +1,21 @@
 [
  {
+  "id": "mini-16",
+  "title": "Mini Nr. 12",
+  "size": "7 × 7",
+  "color": "leaf",
+  "rev": "2e9bip",
+  "grid": [
+   "SMUIKAS",
+   "N.N.R.T",
+   "ANGLIJA",
+   "I.U.Z.T",
+   "GERBĖJU",
+   "Ė.Y.J.L",
+   "SISTEMA"
+  ]
+ },
+ {
   "id": "midi-15",
   "title": "Midi",
   "size": "11 × 11",

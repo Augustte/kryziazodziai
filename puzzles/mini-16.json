@@ -1,0 +1,56 @@
+{
+ "id": "mini-16",
+ "title": "Mini Nr. 12",
+ "color": "leaf",
+ "grid": [
+  "SMUIKAS",
+  "N.N.R.T",
+  "ANGLIJA",
+  "I.U.Z.T",
+  "GERBĖJU",
+  "Ė.Y.J.L",
+  "SISTEMA"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Mažiausias strykinis orkestro instrumentas. Kai kurios jo stygos gaminamos iš avių žarnų",
+   "why": "Meistrai stygoms naudoja ir plieną. Nuo žemiausios iki aukščiausios jos derinamos taip: sol, re, la, mi.",
+   "src": "https://www.vle.lt/straipsnis/smuikas/"
+  },
+  "V1": {
+   "t": "Ledo kristalai, kurių ūkininkas Bentlis nufotografavo daugiau nei penkis tūkstančius",
+   "why": "Jis dirbo šaltyje, kad modeliai neištirptų.",
+   "src": "https://en.wikipedia.org/wiki/Wilson_Bentley"
+  },
+  "V2": {
+   "t": "Į gyvatę panaši žuvis, iš Europos upių neršti plaukianti į Sargaso jūrą",
+   "why": "Kelionė trunka tūkstančius kilometrų.",
+   "src": "https://en.wikipedia.org/wiki/Sargasso_Sea"
+  },
+  "V3": {
+   "t": "Įmonė nebemoka algų ir atleidžia žmones: ji atsidūrė finansinėje ___",
+   "why": "Graikiškas žodis, iš kurio kilo „krizė“, reiškė sprendimą arba lūžio tašką.",
+   "src": "https://www.etymonline.com/word/crisis"
+  },
+  "V4": {
+   "t": "Laisvės ___ Niujorke – prancūzų dovana amerikiečiams",
+   "why": "Ji pagaminta iš vario, todėl iš pradžių buvo rausvai ruda, o pažaliavo vėliau.",
+   "src": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+  },
+  "H5": {
+   "t": "Šalis, kurioje 1863 metais surašytos pirmosios bendros futbolo taisyklės",
+   "why": "Iki tol kiekviena mokykla žaidė savaip: vienur kamuolį leista nešti rankomis, kitur – ne.",
+   "src": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+  },
+  "H6": {
+   "t": "Jonas moka visas grupės dainas ir vadina save didžiausiu jos ___",
+   "why": "Angliškai gerbėjas – „fan“. Manoma, kad tai sutrumpintas žodis „fanatikas“.",
+   "src": "https://en.wikipedia.org/wiki/Fan_(person)"
+  },
+  "H7": {
+   "t": "Saulės ___ turi aštuonias planetas: Plutono nuo 2006 metų tarp jų nebėra",
+   "why": "Astronomai Plutoną priskyrė nykštukinėms planetoms.",
+   "src": "https://en.wikipedia.org/wiki/Pluto"
+  }
+ }
+}

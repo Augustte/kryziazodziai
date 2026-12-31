@@ -1,7 +1,7 @@
 [
  {
   "id": "mini-12",
-  "title": "Mini Nr. 12",
+  "title": "Mini Nr. 8",
   "size": "8 × 8",
   "color": "brick",
   "grid": [
@@ -17,7 +17,7 @@
  },
  {
   "id": "midi-10",
-  "title": "Midi Nr. 10",
+  "title": "Midi Nr. 3",
   "size": "9 × 9",
   "color": "leaf",
   "grid": [
@@ -34,7 +34,7 @@
  },
  {
   "id": "mini-11",
-  "title": "Mini Nr. 11",
+  "title": "Mini Nr. 7",
   "size": "8 × 8",
   "color": "sea",
   "grid": [
@@ -50,7 +50,7 @@
  },
  {
   "id": "midi-9",
-  "title": "Midi Nr. 9",
+  "title": "Midi Nr. 2",
   "size": "9 × 9",
   "color": "sea",
   "grid": [
@@ -67,7 +67,7 @@
  },
  {
   "id": "mini-10",
-  "title": "Mini Nr. 10",
+  "title": "Mini Nr. 6",
   "size": "8 × 8",
   "color": "brick",
   "grid": [
@@ -83,7 +83,7 @@
  },
  {
   "id": "mini-9",
-  "title": "Mini Nr. 9",
+  "title": "Mini",
   "size": "8 × 8",
   "color": "plum",
   "grid": [
@@ -129,7 +129,7 @@
  },
  {
   "id": "mini-8",
-  "title": "Mini Nr. 8",
+  "title": "Mini",
   "size": "8 × 8",
   "color": "leaf",
   "grid": [
@@ -165,7 +165,7 @@
  },
  {
   "id": "mini-7",
-  "title": "Mini Nr. 7",
+  "title": "Mini Nr. 5",
   "size": "5 × 5",
   "color": "brick",
   "grid": [
@@ -178,7 +178,7 @@
  },
  {
   "id": "midi-8",
-  "title": "Midi Nr. 8",
+  "title": "Midi",
   "size": "13 × 13",
   "color": "plum",
   "grid": [
@@ -257,7 +257,7 @@
  },
  {
   "id": "midi-7",
-  "title": "Midi Nr. 7",
+  "title": "Midi",
   "size": "10 × 10",
   "color": "sea",
   "grid": [
@@ -297,7 +297,7 @@
  },
  {
   "id": "midi-6",
-  "title": "Midi Nr. 6",
+  "title": "Midi",
   "size": "11 × 11",
   "color": "brick",
   "grid": [
@@ -369,7 +369,7 @@
  },
  {
   "id": "midi-5",
-  "title": "Midi Nr. 5",
+  "title": "Midi",
   "size": "10 × 10",
   "color": "night",
   "grid": [
@@ -413,7 +413,7 @@
  },
  {
   "id": "midi-4",
-  "title": "Midi Nr. 4",
+  "title": "Midi",
   "size": "9 × 9",
   "color": "leaf",
   "grid": [
@@ -453,7 +453,7 @@
  },
  {
   "id": "midi-3",
-  "title": "Midi Nr. 3",
+  "title": "Midi Nr. 1",
   "size": "9 × 9",
   "color": "slate",
   "grid": [
@@ -499,7 +499,7 @@
  },
  {
   "id": "mini-6",
-  "title": "Mini Nr. 6",
+  "title": "Mini Nr. 4",
   "size": "8 × 8",
   "color": "sea",
   "grid": [
@@ -515,7 +515,7 @@
  },
  {
   "id": "mini-5",
-  "title": "Mini Nr. 5",
+  "title": "Mini",
   "size": "8 × 8",
   "color": "leaf",
   "grid": [
@@ -558,7 +558,7 @@
  },
  {
   "id": "mini-4",
-  "title": "Mini Nr. 4",
+  "title": "Mini Nr. 3",
   "size": "8 × 8",
   "color": "slate",
   "grid": [
@@ -574,7 +574,7 @@
  },
  {
   "id": "mini-3",
-  "title": "Mini Nr. 3",
+  "title": "Mini",
   "size": "7 × 7",
   "color": "brick",
   "grid": [
@@ -592,7 +592,7 @@
  },
  {
   "id": "midi-2",
-  "title": "Midi Nr. 2",
+  "title": "Midi",
   "size": "8 × 9",
   "color": "sea",
   "grid": [
@@ -627,7 +627,7 @@
  },
  {
   "id": "midi-1",
-  "title": "Midi Nr. 1",
+  "title": "Midi",
   "size": "11 × 9",
   "color": "night",
   "grid": [

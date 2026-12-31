@@ -18,6 +18,8 @@ const toast = m => { const t = $('#toast'); t.textContent = m; t.className = 'on
 
 // Eiga susieta su tinkleliu: pataisius klausimą ji lieka, pakeitus žodžius prasideda iš naujo.
 const stateKey = z => `kz:${z.id}:${z.cells.map(c => c ?? '.').join('')}`;
+// Teminis vadinamas temos vardu, kiti – „Mini Nr. 3“.
+const nameOf = z => z.theme?.title ?? z.title;
 const blank = () => ({ v: {}, bad: {}, shown: {}, ok: {}, done: false });
 // Atskleistos ir patikrintos teisingos raidės užrakintos: jų nei ištrinsi, nei perrašysi.
 const locked = i => st.shown[i] || st.ok[i];
@@ -164,7 +166,7 @@ async function open(id) {
     board.append(zoom);
   } else ui.pan = null;
   app.replaceChildren(
-    el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, z.title, z.theme && el('small', {}, z.theme.title)),
+    el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, nameOf(z), z.theme && el('small', {}, z.title)),
       el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), (ui.rate = el('button', { type: 'button', on: { click: rate } }, 'Vertinti')), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
     el('div', { className: 'play-area' }, board, lists, (ui.box = el('section', { className: 'ratebox', 'aria-label': 'Klausimo vertinimas' }))), kb, (ui.fact = el('section', { className: 'fact', 'aria-live': 'polite' })));
   setRating(false);
@@ -261,6 +263,7 @@ addEventListener('keydown', e => {
 
 /* ---------- Langai ---------- */
 function show(title, ...body) {
+  dlg.className = '';
   dlg.replaceChildren(el('div', { className: 'dlg-head' }, el('h2', { id: 'dlg-title' }, title),
     el('button', { type: 'button', on: { click: () => dlg.close() } }, 'Uždaryti')), ...body.filter(Boolean));
   if (!dlg.open) dlg.showModal();
@@ -307,7 +310,7 @@ function rateBox(k) {
   const paint = () => {
     bs.forEach((x, n) => x.setAttribute('aria-pressed', fb[k.text]?.r === kinds[n][0]));
   };
-  const put = () => { Object.assign(f(), { k: k.key }); save(fbKey(), fb); paint(); bubble(); };
+  const put = () => { Object.assign(f(), { k: k.key, t: nameOf(z) }); save(fbKey(), fb); paint(); bubble(); };
   const note = el('textarea', { rows: 2, placeholder: 'Pastaba (nebūtina)', 'aria-label': `Pastaba klausimui ${k.n}`, value: fb[k.text]?.n || '',
     on: { input: e => { fb = load(fbKey(), {}); f().n = e.target.value; put(); }, blur: () => scrollTo(0, 0) } });
   ui.send = el('button', { type: 'button', className: last ? 'go' : '', on: { click: sendAll } });
@@ -322,8 +325,9 @@ const said = x => [x.r, x.n?.trim()].filter(Boolean).join(', ');
 const unsent = () => Object.keys(localStorage).filter(k => k.startsWith('kz-fb:')).sort().flatMap(key =>
   Object.entries(load(key, {})).filter(([, x]) => said(x) && x.posted !== said(x)).map(([text, x]) => ({ key, text, x, said: said(x) })));
 const idsOf = list => [...new Set(list.map(e => e.key))].map(k => k.slice(6));
-const issueText = list => idsOf(list).map(id => [`**${id}**`, ...list.filter(e => e.key === `kz-fb:${id}`).map(e => `- ${e.x.k ? `${e.x.k} ` : ''}„${e.text}“: ${e.said}`)].join('\n')).join('\n\n');
-const issueLink = (list, body) => `${ISSUES}?title=${encodeURIComponent(`Įvertinimai: ${idsOf(list).join(', ')}`)}${body ? `&body=${encodeURIComponent(body)}` : ''}`;
+const titleIn = (list, id) => list.find(e => e.key === `kz-fb:${id}` && e.x.t)?.x.t ?? id;
+const issueText = list => idsOf(list).map(id => [`**${titleIn(list, id)}** (${id})`, ...list.filter(e => e.key === `kz-fb:${id}`).map(e => `- ${e.x.k ? `${e.x.k} ` : ''}„${e.text}“: ${e.said}`)].join('\n')).join('\n\n');
+const issueLink = (list, body) => `${ISSUES}?title=${encodeURIComponent(`Įvertinimai: ${idsOf(list).map(id => titleIn(list, id)).join(', ')}`)}${body ? `&body=${encodeURIComponent(body)}` : ''}`;
 const bubble = () => { const n = unsent().length; if (ui.send) { ui.send.hidden = !n; ui.send.textContent = `Siųsti įvertinimus (${n})`; } };
 function sendAll() {
   const all = unsent();
@@ -360,10 +364,20 @@ function resend() {
 // Temos spalvos ir paaiškinimas atsiranda tik išsprendus.
 const themeNote = () => z.theme && el('div', { className: 'themebox' }, el('h3', {}, `Tema: ${z.theme.title}`), el('p', {}, z.theme.text));
 function win() {
-  const helped = Object.keys(st.shown).length;
-  show('Išspręsta!', themeNote(), el('p', {}, helped ? `Atskleistų raidžių: ${helped}.` : 'Be jokios atskleistos raidės.'),
-    el('button', { type: 'button', className: 'primary', on: { click: explain } }, 'Skaityti paaiškinimus'),
-    el('button', { type: 'button', className: 'second', on: { click: () => { go(z.words[0]); rate(); } } }, 'Vertinti klausimus'));
+  const helped = Object.keys(st.shown).length, all = z.cells.filter(Boolean).length;
+  const buttons = [el('button', { type: 'button', className: 'primary', on: { click: explain } }, 'Skaityti paaiškinimus'),
+    el('button', { type: 'button', className: 'second', on: { click: () => { dlg.close(); go(z.words[0]); rate(); } } }, 'Vertinti klausimus')];
+  if (helped === all) return show('Visi atsakymai', themeNote(), ...buttons);
+  const pick = a => a[Math.floor(Math.random() * a.length)], some = (a, b) => a + Math.random() * (b - a);
+  const confetti = el('div', { className: 'confetti', 'aria-hidden': 'true' }, ...Array.from({ length: 110 }, () => {
+    const c = el('i', { className: pick(['', 'dot', 'strip']) });
+    c.style.cssText = `left:${some(0, 100)}%;background:${pick(['#ffcf33', '#ff6b8b', '#4ecdc4', '#7c5cff', '#ff8a3d', '#fff'])};--dx:${some(-90, 90)}px;--turn:${some(360, 1400)}deg;animation-duration:${some(2.4, 4.6)}s;animation-delay:${some(0, 1.6)}s`;
+    return c;
+  }));
+  show('Sveikinu!', confetti, el('div', { className: 'pic' }, thumb({ q: { ...z, show: true }, s: st })),
+    el('p', { className: 'won' }, `${nameOf(z)} ${z.theme ? '– išspręsta' : 'išspręstas'}${helped ? '' : ' be jokios pagalbos'}!`),
+    helped ? el('p', {}, `Atskleistų raidžių: ${helped}.`) : null, themeNote(), ...buttons);
+  dlg.className = 'win';
 }
 // Paaiškinimai atskleidžia atsakymus, todėl rodomi tik išsprendus.
 const whyNodes = k => [el('h3', {}, k.cells.map(i => z.cells[i]).join('')), k.why && el('p', {}, k.why),

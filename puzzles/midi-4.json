@@ -3,7 +3,7 @@
  "title": "Midi",
  "color": "leaf",
  "theme": {
-  "title": "Po atviru dangumi",
+  "art": "hills", "title": "Po atviru dangumi",
   "text": "Nusidažė tai, ką rasi išėjęs į lauką: uola, rasa, taiga, elniai ir rožė.",
   "colors": {
    "H12": [

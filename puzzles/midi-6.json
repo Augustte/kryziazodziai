@@ -3,7 +3,7 @@
  "title": "Midi",
  "color": "brick",
  "theme": {
-  "title": "Čia Lietuva",
+  "art": "flag", "title": "Čia Lietuva",
   "text": "Nusidažė žodžiai iš Lietuvos: Utena, Kaunas, litas, pirtis ir daina.",
   "colors": {
    "H8": [

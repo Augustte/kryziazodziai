@@ -3,7 +3,7 @@
  "title": "Mini",
  "color": "plum",
  "theme": {
-  "title": "Prie stalo",
+  "art": "plate", "title": "Prie stalo",
   "text": "Nusidažė tai, ką galima rasti ant stalo: arbata, kava, sviestas, košė ir ananasas. Prie jų dera ir vata, tik cukraus.",
   "colors": {
    "H7": [

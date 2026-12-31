@@ -3,7 +3,7 @@
  "title": "Midi",
  "color": "night",
  "theme": {
-  "title": "Ša, koncertas!",
+  "art": "note", "title": "Ša, koncertas!",
   "text": "Nusidažė penki muzikos žodžiai: gama, sonata, opera, gitara ir arfa.",
   "colors": {
    "H15": [

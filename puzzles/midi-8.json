@@ -4,196 +4,161 @@
  "color": "plum",
  "theme": {
   "title": "Seni laikai",
-  "text": "Nusidažė žodžiai iš istorijos vadovėlio. Bet praeitį turi ir kiti: bikinis, džinsai, auskaras ir net aukštakulniai.",
+  "text": "Nusidažė žodžiai, atkeliavę iš senovės: Roma, toga, scena ir piratas. Su piratais teko susidurti net Cezariui.",
   "colors": {
-   "H9": [
+   "V3": [
     "o"
    ],
-   "H11": [
+   "H17": [
     "o"
    ],
-   "H14": [
-    "o"
-   ],
-   "H15": [
+   "V6": [
     "o"
    ],
    "H23": [
-    "o"
-   ],
-   "H25": [
-    "o"
-   ],
-   "V1": [
-    "o"
-   ],
-   "V2": [
-    "o"
-   ],
-   "V13": [
-    "o"
-   ],
-   "V8": [
     "o"
    ]
   }
  },
  "grid": [
-  "RAKTAS.KAITRA",
-  "O.A.U.L.R.A.B",
-  "MARAS.ORKAITĖ",
-  "A.I.K.B.A.K.C",
-  ".CEZARIS.HALĖ",
-  "..T.R.S.V...L",
-  "GRAFAS.NINDZĖ",
-  "A...S.M.K.Ž..",
-  "MODA.BIKINIS.",
-  "Y.R.V.T.N.N.G",
-  "KRONIKA.GYSLA",
-  "L.B.Z.S.A.A.M",
-  "ATĖNAI.ESTIJA"
+  "TRIO.RYTAS",
+  "Ū.E.POLO.C",
+  "TUŠTUMA.NE",
+  "A.KOPA.MAN",
+  ".KOJA.U.TA",
+  "DO.I.TOGA.",
+  "ANT.LYGA.Ū",
+  "BE.PIRATAS",
+  "A.SAKĖ.V.A",
+  "REISO.BĖGI"
  ],
  "clues": {
   "H1": {
-   "t": "Jis atrakina duris ir stovi penklinės pradžioje",
-   "play": true,
-   "why": "Smuiko ženklas natose yra išpuošta raidė G: jo kilpa apsuka natos „sol“ liniją.",
-   "src": "https://en.wikipedia.org/wiki/Clef"
+   "t": "Trijų muzikantų grupė"
   },
   "V1": {
-   "t": "Miestas, kurio fontane kasmet susikaupia per milijoną eurų monetomis",
-   "why": "Į Trevi fontaną monetą reikia mesti per petį. Pinigus surenka miestas ir atiduoda labdarai.",
-   "src": "https://www.euronews.com/2017/04/17/tourists-toss-more-than-14m-into-rome-s-trevi-fountain"
+   "t": "Iš popieriaus susuktas kūgis riešutams ar uogoms"
   },
   "V2": {
-   "t": "Pelenės transportas, vidurnaktį virtęs moliūgu",
-   "why": "Moliūgą ir stiklinę kurpaitę į pasaką įdėjo prancūzas Charles’is Perrault 1697 m. Senesniuose variantuose jų nebuvo.",
-   "src": "https://en.wikipedia.org/wiki/Cinderella"
+   "t": "Detektyvas ___ įkalčių",
+   "why": "Žodžio „ieškoti“ esamasis laikas."
+  },
+  "H3": {
+   "t": "Dienos metas, kai geriame pirmą kavą",
+   "why": "Pagal jį vadiname ir pasaulio šalį, kurioje teka saulė: rytai."
   },
   "V3": {
-   "t": "Papuošalas, kurį Šekspyras nešioja garsiausiame savo portrete",
-   "why": "Portretas kabo Londono nacionalinėje portretų galerijoje: tai pirmas jos gautas kūrinys. Ar tikrai nutapytas Šekspyras, iki galo neaišku.",
-   "src": "https://en.wikipedia.org/wiki/Chandos_portrait"
+   "t": "Miestas, į kurį, pasak posakio, veda visi keliai",
+   "src": "https://en.wikipedia.org/wiki/All_roads_lead_to_Rome"
   },
-  "H4": {
-   "t": "Vasaros karštis, nuo kurio Eifelio bokštas šiek tiek paaukštėja ir pakrypsta",
-   "why": "Šylanti geležis plečiasi. Saulė šildo tik vieną pusę, todėl per giedrą dieną bokšto viršūnė apsuka maždaug 15 cm skersmens lanką.",
-   "src": "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size"
+  "V4": {
+   "t": "Batsiuvio įrankis skylutėms odoje durti"
   },
   "V5": {
-   "t": "Paryžiaus Triumfo ___: 1919 m. pro ją praskrido lėktuvas",
-   "why": "Lakūnas Charles’is Godefroy praskrido slapta. Sparnams iš šonų liko vos po kelis metrus.",
-   "src": "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+   "t": "Iki ___ laiko viskas buvo ramu"
   },
   "V6": {
-   "t": "Karo priešingybė. 1896 m. Zanzibare ji grįžo po 38 minučių",
-   "why": "Britų laivai apšaudė sultono rūmus, ir trumpiausias istorijoje karas baigėsi nepraėjus nė valandai.",
-   "src": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+   "t": "Teatro vieta, kurioje vaidina aktoriai",
+   "why": "Graikiškai „skēnē“ reiškė palapinę: taip vadintas statinys scenos gale, į kurį pasitraukdavo senovės aktoriai.",
+   "src": "https://en.wikipedia.org/wiki/Skene_(theatre)"
+  },
+  "H7": {
+   "t": "Sportas, kurį žaidžia raiteliai su ilgomis lazdomis",
+   "src": "https://en.wikipedia.org/wiki/Polo"
   },
   "V7": {
-   "t": "Lietuviška turi 32 raides, o havajiečių – vos 13",
-   "why": "Todėl havajiečių žodžiuose tie patys garsai nuolat kartojasi, kaip žodyje „aloha“.",
-   "src": "https://en.wikipedia.org/wiki/Hawaiian_alphabet"
+   "t": "Kavos ___ iš tikrųjų yra vaisiaus sėkla",
+   "src": "https://en.wikipedia.org/wiki/Coffee_bean"
   },
-  "V8": {
-   "t": "Piratų turtas, kurio jie beveik niekada neužkasdavo",
-   "why": "Grobį piratai greitai išleisdavo. Žemėlapį su kryžiuku išgarsino Roberto Luiso Stivensono romanas.",
-   "src": "https://en.wikipedia.org/wiki/Buried_treasure"
+  "H8": {
+   "t": "Tarp žvaigždžių beveik nieko nėra, tik ___",
+   "why": "Visiškai tuščia ten irgi nėra: kubiniame centimetre vis tiek pasitaiko pavienių atomų.",
+   "src": "https://en.wikipedia.org/wiki/Outer_space"
   },
-  "H9": {
-   "t": "Liga, kuri XIV amžiuje pražudė bent trečdalį Europos",
-   "why": "Ją platino blusos, o gal ir utėlės. Darbininkų liko tiek mažai, kad daug kur pakilo jų atlyginimai.",
-   "src": "https://en.wikipedia.org/wiki/Black_Death"
+  "V9": {
+   "t": "Ne šita, o ana, ___, kuri sėdi prie lango"
   },
   "H10": {
-   "t": "Viryklės dalis, kurios durelių geriau neatidaryti, kol kyla biskvitas",
-   "why": "Staiga atvėsus burbuliukai tešloje susitraukia. Jei tešla dar nesukepusi, kepinys subliūkšta.",
-   "src": "https://en.wikipedia.org/wiki/Oven"
+   "t": "Žodžio „taip“ priešingybė"
+  },
+  "V10": {
+   "t": "Ženklas penklinėje, žymintis garsą"
   },
   "H11": {
-   "t": "Julijus ___ garsiųjų salotų nei ragavo, nei išrado",
-   "why": "Jas apie 1924 m. Meksikoje sugalvojo restorano savininkas, italas Cesare Cardini.",
-   "src": "https://en.wikipedia.org/wiki/Caesar_salad"
+   "t": "Vėjo supustyta smėlio kalva"
   },
   "H12": {
-   "t": "Didelė dengta patalpa turgui arba gamyklos cechui",
-   "why": "Vilniaus dengtas turgus, vadinamas šiuo žodžiu, pastatytas 1906 m. Jo metalinę konstrukciją suprojektavo Vaclovas Michnevičius.",
-   "src": "https://openhousevilnius.lt/2019-en/buildings/hales-turgus"
+   "t": "Duok ___ ramybę!"
+  },
+  "H13": {
+   "t": "Kėdė kliba, nes viena ___ trumpesnė"
   },
   "V13": {
-   "t": "Šiaurės karys, kuris šalmo su ragais nenešiojo",
-   "why": "Tokius šalmus XIX a. išpopuliarino Vagnerio operų kostiumai. Rastas ne vienas šių karių šalmas, bet visi be ragų.",
-   "src": "https://en.wikipedia.org/wiki/Horned_helmet"
-  },
-  "H14": {
-   "t": "Ir Drakulos, ir Montekristo titulas",
-   "why": "Šis titulas žemesnis už kunigaikščio, bet aukštesnis už barono. Angliškai „county“, apygarda, kilo iš panašaus žodžio.",
-   "src": "https://en.wikipedia.org/wiki/Count"
+   "t": "Kitaip sakant, beveik"
   },
   "V14": {
-   "t": "1914 m. Fordo ___ automobilį surinkdavo maždaug per pusantros valandos",
-   "why": "Prieš konvejerį tam reikėjo daugiau nei 12 valandų. Mintį iš dalies įkvėpė skerdyklos, kur darbas keliavo pas darbininką.",
-   "src": "https://en.wikipedia.org/wiki/Assembly_line"
+   "t": "Botaniškai bananas yra ___, o braškė – ne",
+   "src": "https://en.wikipedia.org/wiki/Berry_(botany)"
   },
   "H15": {
-   "t": "Japonų šnipas, kuris apsimesdavo vienuoliu ar pirkliu, užuot vilkėjęs juodai",
-   "why": "Juodas apdaras atkeliavo iš teatro: taip vilkėdavo scenos darbininkai, kurių žiūrovai sutardavo nematyti.",
-   "src": "https://en.wikipedia.org/wiki/Ninja"
+   "t": "Ne ši, o ___"
+  },
+  "H16": {
+   "t": "Gamos pradžia: ___, re, mi, fa"
   },
   "V16": {
-   "t": "Kelnės, kurias darbininkams sutvirtino varinėmis kniedėmis",
-   "why": "Siuvėjas Jacobas Davisas pasikvietė audinių pardavėją Levi Straussą, ir 1873 m. jie gavo patentą.",
-   "src": "https://en.wikipedia.org/wiki/Jeans"
+   "t": "Daryk ne vėliau, o ___!",
+   "why": "Kitaip – šią pačią akimirką."
+  },
+  "H17": {
+   "t": "Drabužis, kurį vilkėti galėjo tik senovės Romos piliečiai",
+   "why": "Tai buvo milžiniškas vilnonis audeklas, apvyniojamas aplink kūną. Kasdien su juo buvo nepatogu, todėl laikui bėgant jį dėvėjo vis rečiau.",
+   "src": "https://en.wikipedia.org/wiki/Toga"
   },
   "V17": {
-   "t": "Didžioji kinų siena matoma iš Mėnulio? Tai ___",
-   "why": "Siena ilga, bet siaura. Iš Mėnulio ją įžiūrėti būtų tas pats, kas matyti plauką iš kelių kilometrų.",
-   "src": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+   "t": "Marie Curie ___ radioaktyvumą",
+   "why": "Ji pirmoji gavo dvi Nobelio premijas: fizikos ir chemijos. Jos užrašų knygelės radioaktyvios iki šiol.",
+   "src": "https://en.wikipedia.org/wiki/Marie_Curie"
   },
-  "H18": {
-   "t": "Aukštakulniai vyrams XVII amžiuje buvo tikra ___",
-   "why": "Kulnas atėjo iš Persijos raitelių: jis padėjo laikytis balnakilpėse. Prancūzijos karaliaus dvare madingi buvo raudoni.",
-   "src": "https://en.wikipedia.org/wiki/High-heeled_shoe"
+  "V18": {
+   "t": "Garsiausia Palangos pasivaikščiojimų vieta – Basanavičiaus ___",
+   "why": "Ji veda prie jūros tilto. Vasarą automobiliai ja nevažinėja."
   },
-  "V19": {
-   "t": "Audinys, iš kurio siūtos burės ir ant kurio tapomi paveikslai",
-   "why": "Venecija garsėjo burių audiniu: jis buvo laikomas geriausiu, ir jo lengvai gaudavo dailininkai.",
-   "src": "https://en.wikipedia.org/wiki/Canvas"
+  "H19": {
+   "t": "Katė miega ___ sofos"
   },
   "H20": {
-   "t": "Maudymosi kostiumėlis, pavadintas atominių bandymų vietos vardu",
-   "why": "Jį 1946 m. liepą pristatė Louis Réard’as, praėjus kelioms dienoms po bandymo Bikinio atole. Kūrėjas tikėjosi tokio pat sprogimo.",
-   "src": "https://en.wikipedia.org/wiki/Bikini"
+   "t": "Stipriausi Europos futbolo klubai varžosi turnyre, kurio pavadinimas – Čempionų ___"
+  },
+  "V20": {
+   "t": "Po vaišių ___ pusė torto"
   },
   "V21": {
-   "t": "Leidimas atvykti į svetimą šalį, klijuojamas arba spaudžiamas į pasą",
-   "why": "Lotyniškai „charta visa“ – patikrintas dokumentas. Dar XX a. pradžioje daug kur Europoje buvo galima keliauti ir be paso.",
-   "src": "https://en.wikipedia.org/wiki/Travel_visa"
+   "t": "Plaukai virš viršutinės lūpos"
   },
-  "V22": {
-   "t": "Trečioji graikų raidė, kuria pavadinti pavojingi spinduliai",
-   "why": "Pirmosios dvi raidės, alfa ir beta, taip pat žymi spinduliuotę. Šią prasčiausiai sulaiko kliūtys: prireikia švino ar storo betono.",
-   "src": "https://en.wikipedia.org/wiki/Gamma_ray"
+  "H22": {
+   "t": "Kava ___ cukraus"
   },
   "H23": {
-   "t": "Istorija, surašyta metai po metų",
-   "why": "Lietuviai turi Bychovco: 1830 m. ją rado Aleksandro Bychovco dvaro bibliotekoje, o originalas vėliau dingo.",
-   "src": "https://en.wikipedia.org/wiki/Bychowiec_Chronicle"
+   "t": "Jūrų plėšikas",
+   "why": "Kartą tokie pagrobė jauną Julijų Cezarį. Pasak Plutarcho, jis buvo paleistas už 50 talentų išpirką, bet istorikai mano, kad ši suma pagražinta.",
+   "src": "https://en.wikipedia.org/wiki/Julius_Caesar"
+  },
+  "V23": {
+   "t": "Vasarą važiuosime ___ močiutę"
   },
   "H24": {
-   "t": "Po oda atrodo melsva, nors kraujas joje raudonas",
-   "why": "Mėlyna kraujo spalva – apgaulė: ją sukuria tai, kaip oda praleidžia ir atspindi šviesą.",
-   "src": "https://en.wikipedia.org/wiki/Vein"
+   "t": "Mama jau du kartus ___, kad vakarienė paruošta"
+  },
+  "V24": {
+   "t": "Paskutinis garsas gamoje prieš aukštesnį do"
   },
   "H25": {
-   "t": "Miestas, kuriame senovėje pareigūnus rinko burtais",
-   "why": "Graikai manė, kad burtai teisingesni už rinkimus, kuriuos laimi turtingi. Tam naudotas akmeninis įrenginys su plyšiais kortelėms.",
-   "src": "https://en.wikipedia.org/wiki/Kleroterion"
+   "t": "Oro uosto švieslentėje ieškome savo ___ numerio",
+   "why": "Žodžio „reisas“ kilmininkas: ko? Reiso."
   },
   "H26": {
-   "t": "Valstybė, pirmoji pasaulyje visiems rinkėjams leidusi balsuoti internetu",
-   "why": "Tai buvo 2005 m. savivaldos rinkimai. Balsą galima pakeisti: skaičiuojamas paskutinis.",
-   "src": "https://en.wikipedia.org/wiki/Electronic_voting_in_Estonia"
+   "t": "Kur tu taip greitai ___?"
   }
  }
 }

@@ -3,76 +3,121 @@
  "title": "Midi Nr. 3",
  "color": "slate",
  "grid": [
-  "..SPALIS.",
-  "S.T.R.N.O",
-  "PRAKAITAS",
-  "O.B.S.U.K",
-  "RUDA.RIBA",
-  "T.Ž.K.C.R",
-  "ANIMACIJA",
-  "S.A.S.J.S",
-  ".CITATA.."
+  "JIE.BATAS",
+  "IŠ.ŠUVA.T",
+  "SOL.DIRBO",
+  ".R.KIEK.J",
+  "PĖDA.TADA",
+  "A.EILĖ.I.",
+  "LŪŠNA.BET",
+  "I.ROPĖ.TA",
+  "KLASĖ.KAS"
  ],
  "clues": {
   "H1": {
-   "t": "Mėnuo, pavadintas linų stiebų atliekų vardu",
-   "why": "Tuo metu būdavo minami linai, ir iš jų byrėdavo spaliai, sausos stiebelių dalelės.",
-   "src": "https://lt.wikipedia.org/wiki/Spalis"
+   "t": "„Kur tėvai?“ – „___ virtuvėje.“"
   },
   "V1": {
-   "t": "Dviračio dalys, kurių treko dviračiai neturi",
-   "why": "Jo pedalai sukasi visada, kai sukasi ratas, tad greitį galima mažinti kojomis. Laisvosios eigos, kai rieda neminant, toks dviratis irgi neturi.",
-   "src": "https://en.wikipedia.org/wiki/Track_bicycle"
+   "t": "Brolis sakė, kad ___ grįš rytoj"
   },
   "V2": {
-   "t": "Ploto vienetas: sklypas 10 × 10 metrų",
-   "why": "Šimtas tokių sudaro hektarą. Futbolo aikštė užima apie 70.",
-   "src": "https://en.wikipedia.org/wiki/Hectare"
+   "t": "Namo ___ graži, o vidus apleistas",
+   "why": "Jos priešingybė – vidus."
+  },
+  "H3": {
+   "t": "Žemėlapyje Italija atrodo kaip ilgas ___ su kulnu",
+   "why": "O prie jo nosies, lyg spiriamas kamuolys, guli Sicilija.",
+   "src": "https://en.wikipedia.org/wiki/Geography_of_Italy"
   },
   "V3": {
-   "t": "Nuojauta, kai žinai, bet negali paaiškinti, iš kur",
-   "why": "Psichologai sako, kad ja verta kliautis ten, kur aplinka nuspėjama ir žmogus turėjo progų pasimokyti iš klaidų. Vien stiprus jausmas dar nerodo, kad esi teisus.",
-   "src": "https://pubmed.ncbi.nlm.nih.gov/19739881/"
+   "t": "Slaugytoja visą naktį ___ prie ligonio"
   },
   "V4": {
-   "t": "Virvės traukimas kadaise buvo olimpinis ___",
-   "why": "Komandos dėl medalių virvę traukė 1900–1920 m. žaidynėse. 1908 m. visus tris medalius laimėjo britai, daugiausia policininkai.",
-   "src": "https://en.wikipedia.org/wiki/Tug_of_war_at_the_1908_Summer_Olympics"
+   "t": "Raudona uoga, iš tikrųjų sudaryta iš daugybės mažyčių vaisių",
+   "why": "Botaniškai tai net ne uoga: kiekvienas rutuliukas yra atskiras vaisius su savo sėkla.",
+   "src": "https://en.wikipedia.org/wiki/Raspberry"
   },
   "V5": {
-   "t": "Kino apdovanojimas, per karą dalytas iš gipso",
-   "why": "Trūko metalo, todėl trejus metus laureatai gaudavo nudažytas gipsines statulėles. Po karo jas galėjo iškeisti į paauksuotas.",
-   "src": "https://en.wikipedia.org/wiki/Academy_Awards"
+   "t": "Virtuvės įrankis, kuriuo smulkinamos bulvės kugeliui",
+   "why": "Bulves ji paverčia tyre, iš kurios kepami ir blynai, ir plokštainis."
   },
-  "H6": {
-   "t": "Raudonas begemoto „___“ saugo jį nuo saulės",
-   "why": "Iš tikrųjų tai odos išskyros. Pradžioje jos bespalvės, o po kelių minučių parausta, sugeria saulės spindulius ir stabdo bakterijas.",
-   "src": "https://en.wikipedia.org/wiki/Hipposudoric_acid"
+  "V6": {
+   "t": "Abiturientas ___ į universitetą",
+   "why": "Esamasis laikas žodžio „stoti“."
   },
   "H7": {
-   "t": "Šokolado spalva, kuri iš tiesų yra tamsi oranžinė",
-   "why": "Tokios spalvos šviesos nėra: oranžinę taip matome tik tada, kai aplinka už ją šviesesnė.",
-   "src": "https://en.wikipedia.org/wiki/Brown"
+   "t": "Knygą pasiėmiau ___ bibliotekos"
   },
   "H8": {
-   "t": "Greičio ___, kurios daug kur nėra Vokietijos greitkeliuose",
-   "why": "Daugiau nei pusėje greitkelių atkarpų galioja tik patarimas neviršyti 130 km/h. Kur kelias pavojingas ar vyksta darbai, greitis ribojamas ir ten.",
-   "src": "https://en.wikipedia.org/wiki/Autobahn"
+   "t": "Liaudiškai – šuo"
   },
-  "V9": {
-   "t": "Ji yra ir parduotuvėje, ir pilve, ir ant galvos",
-   "play": true,
-   "why": "Vienoje mokame pinigus, antra gamina insuliną, o trečia supinta iš plaukų."
+  "H9": {
+   "t": "Gamos nata tarp fa ir la"
   },
   "H10": {
-   "t": "Kino rūšis, kurioje vienai sekundei gali prireikti 24 piešinių",
-   "why": "Dažnai piešiama taupiau: tas pats piešinys rodomas du kadrus iš eilės, tad užtenka dvylikos.",
-   "src": "https://en.wikipedia.org/wiki/Animation"
+   "t": "Senelis visą gyvenimą ___ gamykloje",
+   "why": "Būtasis laikas žodžio „dirbti“."
   },
   "H11": {
-   "t": "„Elementaru, mielas Vatsonai“ – garsi ___, kurios knygų Šerlokas nepasakė",
-   "why": "Konano Doilio apsakymuose yra ir „elementaru“, ir „mano mielas Vatsonai“, bet niekada kartu. Frazę išgarsino spektakliai ir filmai.",
-   "src": "https://en.wikipedia.org/wiki/Sherlock_Holmes"
+   "t": "„___ tau metų?“"
+  },
+  "V11": {
+   "t": "Per išpardavimą krinta ___",
+   "why": "Vienaskaita – kaina. Parduotuvėse jos dažnai baigiasi 99 centais, nes taip atrodo mažesnės.",
+   "src": "https://en.wikipedia.org/wiki/Psychological_pricing"
+  },
+  "H12": {
+   "t": "Mėnulyje astronauto palikta ___ gali išlikti milijonus metų",
+   "why": "Mėnulyje nėra nei vėjo, nei lietaus, kurie ją nutrintų.",
+   "src": "https://space.com/14740-footprints-moon.html"
+  },
+  "V12": {
+   "t": "___ raktus po kilimėliu, aš juos vėliau pasiimsiu",
+   "why": "Liepiamoji nuosaka: ką daryk? Palik."
+  },
+  "V13": {
+   "t": "Mėsos gaminys, kurį berlyniečiai valgo su kečupu ir kariu",
+   "why": "Šį patiekalą, „Currywurst“, 1949 m. Berlyne sugalvojo Herta Heuwer. Kečupą ar Vorčesterio padažą ir kario miltelius ji gavo iš britų kareivių.",
+   "src": "https://en.wikipedia.org/wiki/Currywurst"
+  },
+  "H14": {
+   "t": "Pirma baik darbą, ___ galėsi ilsėtis"
+  },
+  "V15": {
+   "t": "Graikiškai šis žodis reiškė gyvenimo būdą, o dabar – valgymo tvarką",
+   "why": "Graikų „diaita“ vėliau per lotynų kalbą pasiekė ir mus.",
+   "src": "https://www.merriam-webster.com/dictionary/diet"
+  },
+  "H16": {
+   "t": "Žmonės, vienas po kito laukiantys prie kasos"
+  },
+  "V17": {
+   "t": "Rudas miško žvėris, pasakose visada gudrus"
+  },
+  "H18": {
+   "t": "Sena, vos nesugriuvusi trobelė",
+   "why": "Tokiose gyvendavo vargingiausi žmonės: maža, žema, dažnai be kamino."
+  },
+  "H19": {
+   "t": "Lėtai, ___ užtikrintai"
+  },
+  "V20": {
+   "t": "Geriausiai juokiasi ___, kuris juokiasi paskutinis"
+  },
+  "H21": {
+   "t": "Daržovė, iš kurios airiai skobė pirmuosius Helovino žibintus",
+   "why": "Į Ameriką persikėlę airiai ten rado moliūgų: jie didesni ir juos lengviau skobti.",
+   "src": "https://www.nationalgeographic.com/history/article/the-twisted-transatlantic-tale-of-american-jack-o-lanterns"
+  },
+  "H22": {
+   "t": "___ pati klaida pasikartojo jau trečią kartą"
+  },
+  "H23": {
+   "t": "Mokinių būrys, turintis vieną auklėtoją",
+   "why": "Taip vadinamas ir kambarys, ir mokslo metai: „eiti į pirmą klasę“."
+  },
+  "H24": {
+   "t": "___ pirmas atbėgs, tas laimės"
   }
  }
 }

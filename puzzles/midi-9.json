@@ -7,52 +7,22 @@
   "ABEJO.ANT",
   "R.VENA.TU",
   "SPYNA.PER",
-  "URNA.PENI",
-  "KAI.RATAS",
-  "AŠ.JOTI.T",
-  "SOL.ŽIEMA",
-  ".MANĖ.S.S"
+  "URNA.MINI",
+  "KAI.MAŽAS",
+  "AŠ.RUDA.T",
+  "SOL.SAMBA",
+  ".MANĖ.A.S"
  ],
  "clues": {
-  "V1": {
-   "t": "Dryžuotas miško gyvūnas, kuris išsineša iš urvo seną patalynę ir pasikloja naują",
-   "why": "Guolį jis kloja iš žolės, lapų ir samanų. Tie patys urvai pereina iš kartos į kartą ir naudojami dešimtmečiais.",
-   "src": "https://en.wikipedia.org/wiki/European_badger"
-  },
-  "V2": {
-   "t": "„___ amatai, dešimtas – badas“",
-   "why": "Taip sakoma apie žmogų, kuris imasi visko iš karto, bet nė vieno darbo neišmoksta taip gerai, kad iš jo pragyventų."
-  },
   "H3": {
    "t": "Mamos arba tėčio sesuo"
   },
-  "V3": {
-   "t": "Tūkstantis kilogramų"
-  },
-  "V4": {
-   "t": "Ne ši knyga, o ___, kuri guli toliau"
-  },
-  "V5": {
-   "t": "Ir vabzdžio ūselis, ir radijo bangų gaudytoja",
-   "why": "Radijo išradėjas Marconi itališkai taip vadino palapinės stulpą, prie kurio tvirtino vielą. Vėliau šis žodis prilipo visam įtaisui.",
-   "src": "https://en.wikipedia.org/wiki/Antenna_(radio)"
-  },
   "H6": {
-   "t": "„Be ___!“ – pritari, užuot sakęs „žinoma“",
-   "why": "Tos pačios šaknies žodžiai yra „abejoti“ ir „abejonė“: be jos lieka tik tikrumas."
-  },
-  "V7": {
-   "t": "Japonijos pinigas, kurio pavadinimas reiškia „apvalus“",
-   "why": "Japoniškas pavadinimas giminiškas Kinijos juanio vardui.",
-   "src": "https://en.wikipedia.org/wiki/Japanese_yen"
+   "t": "„Žinoma“ kitaip: „be ___“",
+   "why": "Tos pačios šaknies žodžiai yra „abejoti“ ir „abejonė“. Todėl galima sakyti ir „be abejonės“."
   },
   "H8": {
    "t": "Knyga guli ___ stalo"
-  },
-  "V9": {
-   "t": "Žmogus su žemėlapiu ir fotoaparatu, kuriam tavo miestas – atostogos",
-   "why": "XVII–XVIII a. turtingi jaunuoliai leisdavosi į ilgą kelionę po Europą, vadintą „Grand Tour“. Prancūziškai „tour“ yra ratas: keliautojas apsuka jį ir grįžta namo.",
-   "src": "https://en.wikipedia.org/wiki/Grand_Tour"
   },
   "H10": {
    "t": "Kraujagyslė, kuria kraujas grįžta į širdį"
@@ -65,58 +35,88 @@
    "why": "Paryžiaus Menų tilte jų prikabinta tiek, kad 2014 m. nuo svorio įgriuvo dalis turėklų. Kitais metais miesto darbininkai jas nupjovė.",
    "src": "https://en.wikipedia.org/wiki/Pont_des_Arts"
   },
-  "V13": {
-   "t": "Taip atsakai, kai tau padėkoja",
-   "why": "Šiuo žodžiu dar ir kviečiame užeiti ar vaišintis."
-  },
   "H14": {
    "t": "Vaikai eina ___ gatvę, kai užsidega žalia šviesa"
-  },
-  "V14": {
-   "t": "Kuprinė nuslydo nuo ___",
-   "why": "Žodžio „petys“ kilmininkas. Daugiskaita – „pečiai“."
   },
   "H15": {
    "t": "Dėžė, į kurią per rinkimus metamas balsas"
   },
   "H16": {
-   "t": "Kregždė ___ jauniklius muselėmis"
-  },
-  "V16": {
-   "t": "Mažoji sesė jau moka apsirengti ___"
+   "t": "Priešingos reikšmės žodis – „maksi“"
   },
   "H17": {
    "t": "Parašyk, ___ grįši namo"
   },
   "H18": {
-   "t": "Išradimas, kurio inkai nenaudojo, nors nutiesė apie 40 000 km kelių",
-   "why": "Krovinius nešė lamos ir žmonės, o žinias perduodavo bėgikai. Stačiuose kalnuose keliai dažnai virsdavo laiptais.",
-   "src": "https://en.wikipedia.org/wiki/Inca_road_system"
-  },
-  "V18": {
-   "t": "Gėlė, kurią Mažasis princas paliko savo planetoje"
+   "t": "Priešingos reikšmės žodis – „didelis“",
+   "why": "Kai lyginame, sakome „mažesnis“, o už visus – „mažiausias“."
   },
   "H19": {
    "t": "– Kas suvalgė tortą? – Tikrai ne ___!"
   },
   "H20": {
-   "t": "Keliauti ant žirgo nugaros"
+   "t": "Kaštono, šokolado ir meškos spalva"
   },
   "H21": {
    "t": "Gamos nata tarp fa ir la"
   },
-  "V22": {
-   "t": "Gamos nata tarp sol ir si"
-  },
   "H23": {
-   "t": "Kai Lietuvoje vasara, Australijoje – ___",
-   "why": "Žemės ašis pasvirusi, todėl vienam pusrutuliui atsisukus į Saulę kitas nuo jos nusisuka. Australai Kalėdas dažnai švenčia paplūdimyje.",
-   "src": "https://en.wikipedia.org/wiki/Season"
+   "t": "Šokis, kuriuo garsėja Rio de Žaneiro karnavalas",
+   "why": "Šokis gimė Brazilijoje iš afrikietiškų ritmų, kuriuos atsivežė pavergti žmonės.",
+   "src": "https://en.wikipedia.org/wiki/Samba"
   },
   "H24": {
    "t": "Atplaukęs prie Amerikos krantų, Kolumbas klaidingai ___, kad pasiekė Aziją",
    "why": "Todėl vietinius gyventojus jis pavadino indėnais. Istorikai ilgai laikėsi nuomonės, kad šia klaida Kolumbas tikėjo iki pat mirties.",
    "src": "https://en.wikipedia.org/wiki/Christopher_Columbus"
+  },
+  "V1": {
+   "t": "Dryžuotas miško gyvūnas, kuris išsineša iš urvo seną patalynę ir pasikloja naują",
+   "why": "Guolį jis kloja iš žolės, lapų ir samanų. Tie patys urvai pereina iš kartos į kartą ir naudojami dešimtmečiais.",
+   "src": "https://en.wikipedia.org/wiki/European_badger"
+  },
+  "V2": {
+   "t": "„___ amatai, dešimtas – badas“",
+   "why": "Taip sakoma apie žmogų, kuris imasi visko iš karto, bet nė vieno darbo neišmoksta taip gerai, kad iš jo pragyventų."
+  },
+  "V3": {
+   "t": "Tūkstantis kilogramų"
+  },
+  "V4": {
+   "t": "Ne ši knyga, o ___, kuri guli toliau"
+  },
+  "V5": {
+   "t": "Ir vabzdžio ūselis, ir radijo bangų gaudytoja",
+   "why": "Radijo išradėjas Marconi itališkai taip vadino palapinės stulpą, prie kurio tvirtino vielą. Vėliau šis žodis prilipo visam įtaisui.",
+   "src": "https://en.wikipedia.org/wiki/Antenna_(radio)"
+  },
+  "V7": {
+   "t": "Japonijos pinigas, kurio pavadinimas reiškia „apvalus“",
+   "why": "Japoniškas pavadinimas giminiškas Kinijos juanio vardui.",
+   "src": "https://en.wikipedia.org/wiki/Japanese_yen"
+  },
+  "V9": {
+   "t": "Žmogus su žemėlapiu ir fotoaparatu, kuriam tavo miestas – atostogos",
+   "why": "XVII–XVIII a. turtingi jaunuoliai leisdavosi į ilgą kelionę po Europą, vadintą „Grand Tour“. Prancūziškai „tour“ yra ratas: keliautojas apsuka jį ir grįžta namo.",
+   "src": "https://en.wikipedia.org/wiki/Grand_Tour"
+  },
+  "V13": {
+   "t": "Taip atsakai, kai tau padėkoja",
+   "why": "Šiuo žodžiu dar ir kviečiame užeiti ar vaišintis."
+  },
+  "V14": {
+   "t": "Drabužis, su kuriuo einama miegoti",
+   "why": "Žodis kilo iš persų kalbos ir reiškė „kojų drabužį“: iš pradžių tai buvo laisvos kelnės.",
+   "src": "https://en.wikipedia.org/wiki/Pajamas"
+  },
+  "V16": {
+   "t": "Kelnės tai platėja, tai siaurėja, nes keičiasi ___"
+  },
+  "V18": {
+   "t": "Vabzdys, kuriam gaudyti kabinama lipni juosta"
+  },
+  "V22": {
+   "t": "Gamos nata tarp sol ir si"
   }
  }
 }

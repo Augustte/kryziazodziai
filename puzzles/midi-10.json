@@ -33,8 +33,8 @@
    "t": "Man jau aštuoniolika, aš ___ vaikas"
   },
   "V4": {
-   "t": "Žali kamuoliai medžių šakose, po kuriais per Kalėdas bučiuojamasi",
-   "why": "Šis augalas pusiau parazitas: įauga į medžio šaką ir maitinasi iš jos, bet dalį maisto žaliais lapais pasigamina pats.",
+   "t": "Žali kamuoliai medžių šakose, ryškiausi žiemą, kai nukrinta lapai",
+   "why": "Šis augalas pusiau parazitas: įauga į medžio šaką ir maitinasi iš jos, bet dalį maisto žaliais lapais pasigamina pats. Anglakalbėse šalyse po juo per Kalėdas bučiuojamasi.",
    "src": "https://en.wikipedia.org/wiki/Mistletoe"
   },
   "V5": {
@@ -58,9 +58,9 @@
    "t": "Kur ___ knyga, kurią tau vakar daviau?"
   },
   "H11": {
-   "t": "Zebro šonas: juosta juoda, juosta ___, vėl juoda",
-   "why": "O po kailiu zebro oda yra juoda.",
-   "src": "https://en.wikipedia.org/wiki/Zebra"
+   "t": "Tradicinė gydytojo chalato spalva",
+   "why": "Baltas chalatas tapo įprastas maždaug XIX a. pabaigoje: jis rodė švarą ir mokslą. Prieš tai gydytojai dažnai vilkėjo juodai.",
+   "src": "https://en.wikipedia.org/wiki/White_coat"
   },
   "H12": {
    "t": "Muzikantų būrys, grojantis kaimo vestuvėse",
@@ -111,9 +111,7 @@
    "t": "Gamos nata tarp fa ir la"
   },
   "H22": {
-   "t": "Moteris, kuri neria į jūros dugną",
-   "why": "Japonijoje tokios moterys vadinamos „ama“. Jos nuo seno neria be deguonies balionų ir renka jūros gėrybes bei perlus.",
-   "src": "https://en.wikipedia.org/wiki/Ama_(diving)"
+   "t": "Moteris, priklausanti klubui arba partijai"
   },
   "H23": {
    "t": "Tomas serga, tad nunešk mokytojai ___ sąsiuvinį"
@@ -124,7 +122,7 @@
    "src": "https://en.wikipedia.org/wiki/Circuit_de_Monaco"
   },
   "H25": {
-   "t": "Kas žino: ___ rytoj lis, o ___ ir ne"
+   "t": "Trumpas žodis, reiškiantis „galbūt“"
   }
  }
 }

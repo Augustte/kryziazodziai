@@ -1,5 +1,23 @@
 [
  {
+  "id": "midi-11",
+  "title": "Midi Nr. 4",
+  "size": "10 × 10",
+  "color": "night",
+  "grid": [
+   "ERA.ANŪKAS",
+   "SENELĖ.E.R",
+   "U.T.KRAPAI",
+   ".J.LIANA.T",
+   "SUMOS.T.ŠI",
+   "PO.B.RIKIS",
+   "A.VIDUS.S.",
+   "REISAS.J.K",
+   "T.Z.RAGANA",
+   "AŠAROS.MES"
+  ]
+ },
+ {
   "id": "mini-12",
   "title": "Mini Nr. 8",
   "size": "8 × 8",

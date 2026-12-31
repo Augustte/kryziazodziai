@@ -3,23 +3,59 @@
  "title": "Mini Nr. 8",
  "color": "brick",
  "grid": [
-  "DULKĖS.K",
-  "OPA.JOGA",
+  "KULNAS.P",
+  "OPA.VEJA",
   ".Ė.ŠITAS",
-  "L.PAMILO",
-  "ATOLAS.S",
+  "L.PANAMA",
+  "ATOLAS.I",
   "KALIS.Č.",
   "AUKA.JIE",
   "S.AIRIAI"
  ],
  "clues": {
   "H1": {
-   "t": "Sacharos ___ su vėju perskrenda Atlantą ir patręšia Amazonės miškus",
-   "why": "Jose yra fosforo, kurio drėgnųjų miškų dirvai trūksta, nes jį išplauna lietūs.",
-   "src": "https://en.wikipedia.org/wiki/Amazon_rainforest"
+   "t": "Pėdos galas, kurį dažniausiai nutrina nauji batai",
+   "why": "Čia prisitvirtina Achilo sausgyslė, storiausia žmogaus kūne.",
+   "src": "https://en.wikipedia.org/wiki/Achilles_tendon"
+  },
+  "H7": {
+   "t": "Šūksnis, kai kilstelimas mažas vaikas"
+  },
+  "H8": {
+   "t": "Trumpai nupjautos žolės plotas prie namo"
+  },
+  "H10": {
+   "t": "Ne anas, o ___",
+   "why": "Vyriška giminė. Moteriška būtų „šita“."
+  },
+  "H12": {
+   "t": "Šalis, kurios kanalas jungia Atlanto ir Ramųjį vandenynus",
+   "why": "Taip vadinama ir šiaudinė skrybėlė, bet jos kilusios ne iš šios šalies, o iš Ekvadoro.",
+   "src": "https://en.wikipedia.org/wiki/Panama_hat"
+  },
+  "H13": {
+   "t": "Žiedo formos koralų sala",
+   "why": "Dažnai tai nugrimzdusio ugnikalnio pėdsakas: ugnikalnis lėtai dingsta po vandeniu, o koralai aplink jį auga aukštyn. Tai pirmasis paaiškino Charlesas Darwinas.",
+   "src": "https://en.wikipedia.org/wiki/Atoll"
+  },
+  "H15": {
+   "t": "Cheminis elementas K, kurio gausu bananuose",
+   "why": "Dalis jo atomų natūraliai radioaktyvūs, todėl truputį radioaktyvus ir bananas. Tai visiškai nepavojinga.",
+   "src": "https://en.wikipedia.org/wiki/Banana_equivalent_dose"
+  },
+  "H17": {
+   "t": "Sukčiaus apgautas žmogus yra jo ___"
+  },
+  "H18": {
+   "t": "Broliai išvažiavo, ___ grįš rytoj"
+  },
+  "H20": {
+   "t": "Tauta, kovo 17-ąją švenčianti Šv. Patriko dieną",
+   "why": "Pats Patrikas greičiausiai buvo ne airis, o kilęs iš Britanijos. Jis rašė, kad šešiolikos jį pagrobė piratai ir Airijoje jis šešerius metus vergavo.",
+   "src": "https://en.wikipedia.org/wiki/Saint_Patrick"
   },
   "V1": {
-   "t": "Pirmoji gamos nata"
+   "t": "___ ieškai stalčiuje?"
   },
   "V2": {
    "t": "Nemunas arba Neris"
@@ -28,30 +64,20 @@
    "t": "Gamos nata tarp sol ir si"
   },
   "V4": {
-   "t": "Šachmatuose pirmas ___ visada priklauso baltiesiems",
-   "why": "Žodis kilo iš veiksmažodžio „eiti“, nors figūros pačios niekur neina."
+   "t": "Avių patinas riestais ragais",
+   "why": "Taip vadinamas ir pirmasis Zodiako ženklas."
   },
   "V5": {
-   "t": "Malonus jausmas gerai pavalgius",
-   "why": "Jos priešingybė – alkis."
+   "t": "Teniso mačo dalis",
+   "why": "Jį paprastai laimi tas, kas pirmas surenka šešis geimus su dviejų geimų persvara.",
+   "src": "https://en.wikipedia.org/wiki/Tennis_scoring_system"
   },
   "V6": {
-   "t": "Dvi į šonus styrančios Pepės Ilgakojinės ___",
-   "why": "Apie šią mergaitę Astrid Lindgren pradėjo pasakoti savo dukrai: ši sirgdama paprašė istorijos ir pati sugalvojo vardą.",
-   "src": "https://en.wikipedia.org/wiki/Pippi_Longstocking"
-  },
-  "H7": {
-   "t": "„___, vos neparkritau!“"
-  },
-  "H8": {
-   "t": "Indiška praktika su „kobros“ ir „žemyn žiūrinčio šuns“ pozomis"
+   "t": "Oro uoste tikrinami keleivių ___",
+   "why": "Vienaskaita – pasas, daugiskaita – pasai."
   },
   "V9": {
-   "t": "„___ eime į kiną?“ – pasiūlai draugui"
-  },
-  "H10": {
-   "t": "Ne anas, o ___",
-   "why": "Vyriška giminė. Moteriška būtų „šita“."
+   "t": "Broliui šalta, duok ___ megztinį"
   },
   "V10": {
    "t": "Vasario 16-oji yra svarbi diena visai ___",
@@ -61,47 +87,22 @@
    "t": "Blizgi nagų danga",
    "why": "Juo dengiami ir baldai, ir smuikai."
   },
-  "H12": {
-   "t": "Romeo Džuljetą ___ iš pirmo žvilgsnio",
-   "why": "Žodžio „pamilti“ būtasis laikas."
-  },
   "V12": {
    "t": "Greitas šokis, kilęs iš Čekijos, o ne iš Lenkijos",
    "why": "Jis atsirado XIX a. Bohemijoje ir greitai apkeliavo visą Europą.",
    "src": "https://en.wikipedia.org/wiki/Polka"
   },
-  "H13": {
-   "t": "Žiedo formos koralų sala",
-   "why": "Dažnai tai nugrimzdusio ugnikalnio pėdsakas: ugnikalnis lėtai dingsta po vandeniu, o koralai aplink jį auga aukštyn. Tai pirmasis paaiškino Charlesas Darwinas.",
-   "src": "https://en.wikipedia.org/wiki/Atoll"
-  },
   "V14": {
    "t": "Tu paprašei, todėl ___ ir padėjau"
-  },
-  "H15": {
-   "t": "Cheminis elementas K, kurio gausu bananuose",
-   "why": "Dalis jo atomų natūraliai radioaktyvūs, todėl truputį radioaktyvus ir bananas. Tai visiškai nepavojinga.",
-   "src": "https://en.wikipedia.org/wiki/Banana_equivalent_dose"
   },
   "V16": {
    "t": "„Ateik ___!“ – pašauki šunį prie savęs"
   },
-  "H17": {
-   "t": "Detektyve ieškoma žudiko, nes jau yra ___"
-  },
-  "H18": {
-   "t": "Broliai išvažiavo, ___ grįš rytoj"
-  },
   "V18": {
-   "t": "Močiutė pavargo, todėl ___ ilsisi"
+   "t": "Moteriškos giminės „jis“"
   },
   "V19": {
    "t": "„___, palauk manęs!“"
-  },
-  "H20": {
-   "t": "Tauta, kovo 17-ąją švenčianti Šv. Patriko dieną",
-   "why": "Pats Patrikas greičiausiai buvo ne airis, o kilęs iš Britanijos. Jis rašė, kad šešiolikos jį pagrobė piratai ir Airijoje jis šešerius metus vergavo.",
-   "src": "https://en.wikipedia.org/wiki/Saint_Patrick"
   }
  }
 }

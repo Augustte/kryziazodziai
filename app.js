@@ -390,7 +390,7 @@ function rateBox(k) {
   rated = k;
   let fb = load(fbKey(), {});
   const f = () => (fb[k.text] ??= { r: '', n: '' }), i = z.words.indexOf(k), last = i === z.words.length - 1;
-  const kinds = [['gerai', 'Geras'], ['blogai', 'Netinka'], ['keista formuluotė', 'Keista formuluotė'], ['niekas taip nesako', 'Niekas taip nesako']];
+  const kinds = [['gerai', 'Geras'], ['blogai', 'Netinka'], ['ne tas linksnis', 'Ne tas linksnis'], ['keista formuluotė', 'Keista formuluotė'], ['niekas taip nesako', 'Niekas taip nesako']];
   const bs = kinds.map(([r, t]) => el('button', { type: 'button', on: { click: () => { fb = load(fbKey(), {}); f().r = f().r === r ? '' : r; put(); } } }, t));
   const paint = () => {
     bs.forEach((x, n) => x.setAttribute('aria-pressed', fb[k.text]?.r === kinds[n][0]));
@@ -399,7 +399,7 @@ function rateBox(k) {
   const note = el('textarea', { rows: 2, placeholder: 'Pastaba (nebūtina)', 'aria-label': `Pastaba klausimui ${k.n}`, value: fb[k.text]?.n || '',
     on: { input: e => { fb = load(fbKey(), {}); f().n = e.target.value; put(); }, blur: () => scrollTo(0, 0) } });
   ui.send = el('button', { type: 'button', className: last ? 'go' : '', on: { click: sendAll } });
-  ui.box.replaceChildren(note, el('div', { className: 'marks' }, ...bs), el('div', { className: 'info' }, ...(st.done ? whyNodes(k) : [el('p', {}, 'Paaiškinimas pasirodys, kai išspręsi kryžiažodį.')])),
+  ui.box.replaceChildren(note, el('div', { className: 'marks kinds' }, ...bs), el('div', { className: 'info' }, ...(st.done ? whyNodes(k) : [el('p', {}, 'Paaiškinimas pasirodys, kai išspręsi kryžiažodį.')])),
     el('div', { className: 'marks' }, ui.send, el('button', { type: 'button', className: last ? '' : 'go', on: { click: () => step(1) } }, last ? 'Į pradžią' : `Kitas (${i + 2} iš ${z.words.length})`)));
   ui.box.scrollTop = 0; paint(); bubble();
 }

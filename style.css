@@ -175,3 +175,4 @@ header [hidden]{display:none}header .rate{align-self:center;min-height:38px;marg
 .rating header{grid-template-columns:1fr auto;padding-left:max(16px,env(safe-area-inset-left))}.rating header h1{text-align:left}.rating header .rate{min-height:44px;padding:0 22px;background:var(--on);color:#fff;font-size:17px}
 .rating header h1{font-size:22px}
 @media (max-width:359px){header a{font-size:0;padding:4px 12px}header a::before{content:"‹";font-size:28px}}
+.marks.kinds{display:flex;flex-wrap:wrap}.kinds button{flex:1 0 auto;padding-left:8px;padding-right:8px}

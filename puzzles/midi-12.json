@@ -1,0 +1,144 @@
+{
+ "id": "midi-12",
+ "title": "Midi Nr. 5",
+ "color": "leaf",
+ "grid": [
+  "ERA.SPAUDA",
+  "SENIAI.P.T",
+  "I.T.G.MERĖ",
+  ".K.KODĖL.N",
+  "BAKAS.SIJA",
+  "ODOS.BOSAI",
+  "R.KOVAS.I.",
+  "TRYS.D.M.T",
+  "A.B.SAMANA",
+  "SKĖTIS.NES"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Kainozojaus ___ – žinduolių laikai, kurie tęsiasi iki šiol"
+  },
+  "V1": {
+   "t": "Aš esu, tu ___, jis yra"
+  },
+  "V2": {
+   "t": "Gamos nata tarp do ir mi"
+  },
+  "V3": {
+   "t": "Lėkštė stovi ___ stalo"
+  },
+  "H4": {
+   "t": "Lietuviška ___ lotyniškomis raidėmis buvo uždrausta apie 40 metų",
+   "why": "Draudimas panaikintas 1904 m. Knygas iš Rytų Prūsijos slapta nešė knygnešiai.",
+   "src": "https://en.wikipedia.org/wiki/Lithuanian_press_ban"
+  },
+  "V4": {
+   "t": "Jomis užsegami marškiniai",
+   "why": "Vyriškuose marškiniuose jos paprastai siuvamos dešinėje pusėje, moteriškuose – kairėje.",
+   "src": "https://en.wikipedia.org/wiki/Dress_shirt"
+  },
+  "V5": {
+   "t": "Skaičius, apytiksliai lygus 3,14"
+  },
+  "V6": {
+   "t": "Siauras vandens srautas, kurį miške kartais gali peršokti",
+   "why": "Tai mažybinė žodžio „upė“ forma."
+  },
+  "V7": {
+   "t": "Miestas, kuriame senovėje daugumą pareigūnų rinko burtais",
+   "why": "Graikai manė, kad burtai teisingesni už rinkimus, kuriuos laimi turtingi. Tam naudotas akmeninis įrenginys su plyšiais kortelėms.",
+   "src": "https://en.wikipedia.org/wiki/Kleroterion"
+  },
+  "H8": {
+   "t": "Tai nutiko labai ___ – prieš šimtą metų",
+   "why": "Prieveiksmis: kada? Šio žodžio šaknis ta pati kaip ir žodžio „senas“."
+  },
+  "H9": {
+   "t": "Moteris, vadovaujanti miesto savivaldybei"
+  },
+  "V9": {
+   "t": "Vegetaras nevalgo ___",
+   "why": "Veganas atsisako ir pieno, kiaušinių bei medaus.",
+   "src": "https://en.wikipedia.org/wiki/Veganism"
+  },
+  "V10": {
+   "t": "Skubėjo, ___ nepavėluotų į traukinį"
+  },
+  "H11": {
+   "t": "Žodis, kuriuo klausiame apie priežastį",
+   "why": "Tikslo dažniau klausiame „kam?“: kam tau tas šaukštas?"
+  },
+  "V11": {
+   "t": "Dvi į šonus styrančios Pepės Ilgakojinės ___",
+   "why": "Apie šią mergaitę Astrid Lindgren pradėjo pasakoti savo dukrai: ši sirgdama paprašė istorijos ir pati sugalvojo vardą.",
+   "src": "https://en.wikipedia.org/wiki/Pippi_Longstocking"
+  },
+  "H12": {
+   "t": "Automobilio degalų talpykla",
+   "why": "Rodyklė prie degalinės ženkliuko prietaisų skydelyje dažnai rodo, kurioje pusėje jo dangtelis.",
+   "src": "https://en.wikipedia.org/wiki/Fuel_gauge"
+  },
+  "V12": {
+   "t": "Laivo šonas",
+   "why": "Kai kas nors įkrenta į jūrą, jūreiviai šaukia „Žmogus už borto!“",
+   "src": "https://en.wikipedia.org/wiki/Man_overboard"
+  },
+  "V13": {
+   "t": "„Ne kiekybė, o ___“",
+   "why": "Prasmė: geriau mažiau, bet geriau."
+  },
+  "H14": {
+   "t": "Ilgas tvirtas rąstas ar plieninis profilis, laikantis lubas"
+  },
+  "V15": {
+   "t": "Mama švenčia gimtadienį, todėl nešu ___ gėlių"
+  },
+  "H16": {
+   "t": "Rankinė pasiūta iš tikros ___"
+  },
+  "H17": {
+   "t": "Viršininkai šnekamojoje kalboje",
+   "why": "Žodis atkeliavo iš olandų kalbos per anglų: „baas“ reiškia „šeimininkas“.",
+   "src": "https://en.wiktionary.org/wiki/boss"
+  },
+  "V17": {
+   "t": "Didelis maisto trūkumas šalyje",
+   "why": "Airijoje 1845 m. jį sukėlė bulvių liga: mirė apie milijonas žmonių.",
+   "src": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)"
+  },
+  "H18": {
+   "t": "Ir pirmasis pavasario mėnuo, ir juodas laukų paukštis",
+   "play": true,
+   "why": "Suaugusį paukštį nuo varnos skiria plika šviesi oda aplink snapo pagrindą.",
+   "src": "https://en.wikipedia.org/wiki/Rook_(bird)"
+  },
+  "H19": {
+   "t": "Du plius vienas"
+  },
+  "V20": {
+   "t": "Aš sergu, todėl gydytojas išrašė ___ vaistų"
+  },
+  "V21": {
+   "t": "Ne šis namas, o ___, kuris stovi toliau"
+  },
+  "H22": {
+   "t": "Augalas be šaknų, miške klojantis žalią kilimą",
+   "why": "Kiminai, augantys pelkėse, sugeria 16–26 kartus daugiau vandens, nei patys sveria sausi.",
+   "src": "https://en.wikipedia.org/wiki/Sphagnum"
+  },
+  "V22": {
+   "t": "Tarptautinė vienetų sistema, kuriai priklauso metras (santrumpa)"
+  },
+  "V23": {
+   "t": "„Taip“ priešingybė"
+  },
+  "H24": {
+   "t": "Daiktas, iš pradžių saugojęs ne nuo lietaus, o nuo saulės",
+   "why": "Šiltuose kraštuose jis teikė šešėlį. Nuo lietaus juo dangstytis imta vėliau.",
+   "src": "https://en.wikipedia.org/wiki/Umbrella"
+  },
+  "H25": {
+   "t": "Nevalgau, ___ nesu alkanas"
+  }
+ }
+}

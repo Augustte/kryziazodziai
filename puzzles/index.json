@@ -1,5 +1,23 @@
 [
  {
+  "id": "midi-12",
+  "title": "Midi Nr. 5",
+  "size": "10 × 10",
+  "color": "leaf",
+  "grid": [
+   "ERA.SPAUDA",
+   "SENIAI.P.T",
+   "I.T.G.MERĖ",
+   ".K.KODĖL.N",
+   "BAKAS.SIJA",
+   "ODOS.BOSAI",
+   "R.KOVAS.I.",
+   "TRYS.D.M.T",
+   "A.B.SAMANA",
+   "SKĖTIS.NES"
+  ]
+ },
+ {
   "id": "mini-13",
   "title": "Mini Nr. 9",
   "size": "8 × 8",

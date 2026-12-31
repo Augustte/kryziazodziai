@@ -1,5 +1,23 @@
 [
  {
+  "id": "midi-16",
+  "title": "Midi Nr. 7",
+  "size": "9 × 9",
+  "color": "sea",
+  "rev": "16e2xp0",
+  "grid": [
+   "PADĖKLAIS",
+   "I.U.O.G.Ū",
+   "L.ŠARKA.R",
+   "KRAUTUVEI",
+   "AUSKARAIS",
+   ".S.Š.J.N.",
+   "VIŠTIENAI",
+   ".J.A.R.M.",
+   "VAISTINES"
+  ]
+ },
+ {
   "id": "mini-17",
   "title": "Mini Nr. 13",
   "size": "9 × 7",

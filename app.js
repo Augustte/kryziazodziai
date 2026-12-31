@@ -1,4 +1,4 @@
-import { LETTERS, parse, wordAt, isFull, isSolved, progress, rev, snap, update } from './engine.js';
+import { picOf, LETTERS, parse, wordAt, isFull, isSolved, progress, rev, snap, update } from './engine.js';
 
 const $ = s => document.querySelector(s), app = $('#app'), dlg = $('#dlg');
 const el = (tag, props = {}, ...kids) => {
@@ -103,7 +103,7 @@ async function home() {
   if (location.hash.length > 1) return;
   const items = list.map(p => {
     const cells = p.grid.flatMap(r => [...r].map(ch => (ch === '.' ? null : ch)));
-    const q = { ...p, cells, w: [...p.grid[0]].length, h: p.grid.length, tint: p.tint ?? {} };
+    const q = { ...p, cells, w: [...p.grid[0]].length, h: p.grid.length, tint: p.tint ?? {}, pic: picOf(p.pic, [...p.grid[0]].length) };
     const s = { ...blank(), ...load(stateKey(q), {}) }, pr = progress(q, s.v);
     const upd = load(chgKey(p.id), null)?.seen === false;
     return { q, s, pr, upd, begun: pr > 0 && !s.done, note: s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr}\u00a0%` : 'Dar nepradėtas', go: s.done ? 'Peržiūrėti' : pr ? 'Tęsti' : 'Spręsti' };
@@ -169,8 +169,8 @@ function thumb({ q, s }) {
   svg.setAttribute('viewBox', `0 0 ${q.w * 10} ${q.h * 10}`); svg.setAttribute('aria-hidden', 'true');
   const add = (tag, at, text) => { const n = document.createElementNS(ns, tag); for (const k in at) n.setAttribute(k, at[k]); if (text) n.textContent = text; svg.append(n); };
   q.cells.forEach((ch, i) => {
-    if (ch === null) return;
     const x = i % q.w * 10, y = Math.floor(i / q.w) * 10, v = s.v[i];
+    if (ch === null) { if (q.pic?.has(i)) add('rect', { x: x - .4, y: y - .4, width: 10.8, height: 10.8, class: 'pic-on' }); return; }
     add('rect', { x: x + .4, y: y + .4, width: 9.2, height: 9.2, rx: 1.1, class: (s.done || q.show) && q.tint[i] ? `t-${q.tint[i]}` : v ? 'has' : '' });
     if (v) add('text', { x: x + 5, y: y + 7.7, 'text-anchor': 'middle' }, v);
   });
@@ -201,7 +201,7 @@ async function open(id) {
   const grid = el('div', { className: 'grid', role: 'group', 'aria-label': 'Tinklelis' });
   grid.style.setProperty('--w', z.w); grid.style.setProperty('--h', z.h);
   z.cells.forEach((ch, i) => {
-    if (ch === null) return grid.append(el('span', { className: 'void' }));
+    if (ch === null) return grid.append(el('span', { className: z.pic.has(i) ? 'void pic-on' : 'void' }));
     const b = el('button', { type: 'button', className: 'cell', on: { click: () => tap(i) } },
       el('small', {}, z.numbers[i] ?? ''), el('b', {}));
     ui.cells[i] = b; grid.append(b);

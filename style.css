@@ -18,6 +18,7 @@
 .art-wow{--field:#df9cf2;--acc:#785486;--tint:#f8e9fc;--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M34 2h32l-6 64H40z' fill='%23eebdfa'/><circle cx='50' cy='85' r='13' fill='%23eebdfa'/></svg>")}
 .art-tail{--field:#b5cb8c;--acc:#616455;--tint:#eff4e6}
 .art-bridge{--pic:#7c3f2c;--field:#d79a84;--acc:#7a5757;--tint:#f6e9e4}
+.art-snow{--pic:#2459a6;--field:#8edff2;--acc:#4a6475;--tint:#e2f6fb}
 @media (prefers-color-scheme:dark){:root{--bg:#111319;--ink:#eff1f7;--soft:#a6abbd;--line:#343948;--key:#262a36}
 .c-mini{--acc:#a9caff;--tint:#1f3a66}.c-midi{--acc:#7fe0da;--tint:#0f4644}.c-maxi{--acc:#8fe0ae;--tint:#17472b}.c-theme{--acc:#c9b6ff;--tint:#3b2b70}
 .art-moon{--acc:#bcb0f1;--tint:#322e4f}
@@ -32,6 +33,7 @@
 .art-wow{--acc:#ecc4f7;--tint:#473751}
 .art-tail{--acc:#d3e0ba;--tint:#3c4337}
 .art-bridge{--acc:#e7c2b5;--tint:#443635}
+.art-snow{--acc:#b9e6f2;--tint:#2f4450}
 }
 *{box-sizing:border-box}
 html{height:100%}body{margin:0;min-height:100%}

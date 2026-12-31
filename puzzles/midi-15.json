@@ -1,0 +1,147 @@
+{
+ "id": "midi-15",
+ "title": "Midi",
+ "color": "sea",
+ "theme": {
+  "art": "snow",
+  "title": "Dviejų vienodų nėra",
+  "text": "Tušti langeliai sudėlioja snaigę. Tikros turi šešis spindulius, o ši – aštuonis: tiek leidžia langeliai. Krisdama snaigė pereina vis kitokį šaltį ir drėgmę, todėl jos tokios skirtingos. Nusidažė SNIEGLENTĖS, SLIDININKAS, EGLĖS, LEDAS ir vėjo GŪSIS.",
+  "pic": [
+   "...........",
+   ".#...#...#.",
+   ".....#.....",
+   "...#.#.#...",
+   ".....#.....",
+   ".#########.",
+   ".....#.....",
+   "...#.#.#...",
+   ".....#.....",
+   ".#...#...#.",
+   "..........."
+  ],
+  "colors": {
+   "V1": [
+    "o"
+   ],
+   "H18": [
+    "o"
+   ],
+   "V2": [
+    "m"
+   ],
+   "H11": [
+    "o"
+   ],
+   "H9": [
+    "m"
+   ]
+  }
+ },
+ "grid": [
+  "SALDAINIAMS",
+  "N.E.U.O.T.E",
+  "INDAS.SLĖPK",
+  "E.A.I.I.J.M",
+  "GŪSIS.SLOGA",
+  "L.........D",
+  "EGLĖS.NETGI",
+  "N.I.T.E.Y.E",
+  "TANGO.ŠALIN",
+  "Ė.A.T.T.Ė.I",
+  "SLIDININKAS"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Ant eglutės kabantiems ___ retai pavyksta sulaukti Trijų Karalių",
+   "why": "Valgomi papuošalai – sena mada: XVI amžiuje eglutes puošė obuoliais, riešutais ir datulėmis.",
+   "src": "https://en.wikipedia.org/wiki/Christmas_tree"
+  },
+  "V1": {
+   "t": "Žiemos lentos, kurių pirmtaką 1965 metų Kalėdoms tėvas sumeistravo savo vaikams",
+   "why": "Amerikietis Shermanas Poppenas ją padarė Kalėdų dieną. Žmona žaislą pavadino „Snurfer“, sujungusi angliškus žodžius „sniegas“ ir „banglentininkas“.",
+   "src": "https://en.wikipedia.org/wiki/Snurfer"
+  },
+  "V2": {
+   "t": "Sušalęs vanduo, kuris upėje neskęsta, o plaukia",
+   "why": "Jis apie 8 % lengvesnis už skystą vandenį. Todėl ežeras užšąla nuo viršaus, o žuvys žiemoja apačioje.",
+   "src": "https://en.wikipedia.org/wiki/Ice"
+  },
+  "V3": {
+   "t": "Koks jutimo organas turi plaktuką, priekalą ir kilpą?",
+   "why": "Taip pavadinti trys mažyčiai kaulai, perduodantys garso virpesius.",
+   "src": "https://www.vle.lt/straipsnis/ausis/"
+  },
+  "V4": {
+   "t": "Šuns ___ tokia pat unikali kaip žmogaus pirštų raštas",
+   "why": "Raštas ant jos odos nesikartoja, todėl pagal jį galima atpažinti pasimetusį šunį.",
+   "src": "https://www.geographyrealm.com/tracking-lost-dogs-with-their-nose-prints/"
+  },
+  "V5": {
+   "t": "Kalėdų Senelis ___ pro duris, nors visi laukė prie kamino",
+   "why": "Tai veiksmažodžio „ateiti“ būtasis laikas."
+  },
+  "V6": {
+   "t": "Savaitės diena, kurią anglai pavadino Saulės vardu",
+   "why": "Angliškai ji – „Sunday“. Lietuviškas pavadinimas reiškia septintą dieną: „sekmas“ – senas žodžio „septintas“ atitikmuo.",
+   "src": "https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week"
+  },
+  "H7": {
+   "t": "Lėkštė, dubuo arba stiklainis",
+   "why": "Lygiai taip pat vadinamas ir Indijos gyventojas."
+  },
+  "H8": {
+   "t": "Dovanas ___ gerai, kad vaikai jų nerastų prieš laiką",
+   "why": "Tai veiksmažodžio „slėpti“ liepiamoji nuosaka."
+  },
+  "H9": {
+   "t": "Staigus vėjo „smūgis“, galintis nulaužti šaką",
+   "why": "Orų prognozėje jo greitis nurodomas atskirai, nes gerokai viršija vidutinį vėjo greitį.",
+   "src": "https://en.wikipedia.org/wiki/Wind_gust"
+  },
+  "H10": {
+   "t": "Liga: gydoma praeina per savaitę, o negydoma – per septynias dienas",
+   "why": "Ją gali sukelti daugiau nei 200 virusų, todėl vienų visiems tinkančių skiepų nėra.",
+   "src": "https://en.wikipedia.org/wiki/Common_cold"
+  },
+  "H11": {
+   "t": "Kalėdų medžiai. Vieno tokio Švedijoje šaknims apie 9500 metų",
+   "why": "Medis vadinamas Senuoju Tjiko. Kamienas daug jaunesnis: jam nudžiūvus, iš tų pačių šaknų išauga naujas.",
+   "src": "https://en.wikipedia.org/wiki/Old_Tjikko"
+  },
+  "V12": {
+   "t": "Augalai, kurie rytais žydi mėlynai, o vėliau tampa drobe",
+   "why": "Nauji žiedai išsiskleidžia anksti ryte, o žiedlapiai dažniausiai nubyra jau iki vidurdienio. Iš stiebų pluošto audžiama drobė.",
+   "src": "https://archive.flaxcouncil.ca/wp-content/uploads/2015/02/FCOC-growers-guide-Chapter-4-Growth-and-Development.pdf"
+  },
+  "V13": {
+   "t": "Norint nusipirkti bilietą, reikia ___ į eilę",
+   "why": "Tą patį veiksmažodį vartojame sakydami „stoti į universitetą“."
+  },
+  "H14": {
+   "t": "Pavargo visi, ___ stipriausias",
+   "why": "Tas pats, kas „net“, tik šiek tiek pabrėžtinai."
+  },
+  "V14": {
+   "t": "Sunkų krepšį lengviau ___ dviese",
+   "why": "Todėl ir sakoma, kad dviese našta lengvesnė."
+  },
+  "V15": {
+   "t": "„___!“ – šnabžda draugas kine, kai pradedi kalbėti",
+   "why": "Tai veiksmažodžio „tylėti“ liepiamoji nuosaka."
+  },
+  "H16": {
+   "t": "Aistringas šokis, gimęs Argentinos ir Urugvajaus uostų rajonuose",
+   "why": "Jis atsirado apie 1880-uosius prie La Platos upės, skiriančios abi šalis. Iš pradžių šoktas neturtinguose rajonuose ir uosto baruose.",
+   "src": "https://en.wikipedia.org/wiki/Tango"
+  },
+  "H17": {
+   "t": "„___ rankas nuo mano torto!“",
+   "why": "Taip liepiama neliesti. Dar sakoma: „Šalin iš kelio!“"
+  },
+  "H18": {
+   "t": "Sportininkas su lazdomis rankose, o biatlone – dar ir su šautuvu ant nugaros",
+   "why": "Biatlonas kilo iš karinių patrulių varžybų, kuriose kareiviai lenktyniavo sniegu ir šaudė.",
+   "src": "https://en.wikipedia.org/wiki/Biathlon"
+  }
+ }
+}

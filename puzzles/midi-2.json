@@ -5,7 +5,7 @@
  "theme": {
   "art": "tail",
   "title": "Pažvelk į uodegą",
-  "text": "Dviejų žodžių gale slepiasi po gyvūną: dvare tupi papūga aras, o puode zyzia uodas. Žiogas vienintelis nesislepia.",
+  "text": "Dviejų žodžių gale slepiasi po gyvūną: dvare tupi aras, tai yra erelis, o puode zyzia uodas. Žiogas vienintelis nesislepia.",
   "colors": {
    "H16": [
     "p",
@@ -111,8 +111,8 @@
   },
   "H16": {
    "t": "Pono sodyba su rūmais, tarnais ir parku",
-   "why": "Pažvelk į žodžio galą: ten tupi aras, didelė spalvinga Pietų Amerikos papūga.",
-   "src": "https://en.wikipedia.org/wiki/Macaw"
+   "why": "Pažvelk į žodžio galą: ten tupi aras. Taip nuo seno vadinamas erelis, dažniausiai kilnusis.",
+   "src": "https://www.vle.lt/straipsnis/kilnusis-erelis/"
   },
   "V17": {
    "t": "Antroji gamos nata"

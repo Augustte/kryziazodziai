@@ -22,30 +22,86 @@
  },
  "grid": [
   "TRIO.RYTAS",
-  "Ū.E.POLO.C",
+  "E.E.POLO.C",
   "TUŠTUMA.NE",
   "A.KOPA.MAN",
-  ".KOJA.U.TA",
-  "DO.I.TOGA.",
-  "ANT.LYGA.Ū",
-  "BE.PIRATAS",
-  "A.SAKĖ.V.A",
-  "REISO.BĖGI"
+  ".KOJA.M.TA",
+  "PO.I.TOGA.",
+  "ANT.ŠAKA.Ū",
+  "RE.PIRATAS",
+  "O.BETA.V.A",
+  "SFERA.BĖGI"
  ],
  "clues": {
   "H1": {
    "t": "Trijų muzikantų grupė"
   },
+  "H3": {
+   "t": "Dienos metas, kai geriame pirmą kavą",
+   "why": "Pagal jį pavadinta kryptis, kurioje teka saulė: rytai."
+  },
+  "H7": {
+   "t": "Sportas, kurį žaidžia raiteliai su ilgomis lazdomis",
+   "src": "https://en.wikipedia.org/wiki/Polo"
+  },
+  "H8": {
+   "t": "Tarp žvaigždžių beveik nieko nėra, tik ___",
+   "why": "Visiškai tuščia ten irgi nėra: kubiniame centimetre vis tiek pasitaiko pavienių atomų.",
+   "src": "https://en.wikipedia.org/wiki/Outer_space"
+  },
+  "H10": {
+   "t": "Žodžio „taip“ priešingybė"
+  },
+  "H11": {
+   "t": "Vėjo supustyta smėlio kalva"
+  },
+  "H12": {
+   "t": "Duok ___ ramybę!"
+  },
+  "H13": {
+   "t": "Kėdė kliba, nes viena ___ trumpesnė"
+  },
+  "H15": {
+   "t": "Ne ši, o ___"
+  },
+  "H16": {
+   "t": "Šuo miega ___ stalu"
+  },
+  "H17": {
+   "t": "Drabužis, kurį vilkėti galėjo tik senovės Romos piliečiai",
+   "why": "Tai buvo milžiniškas vilnonis audeklas, apvyniojamas aplink kūną. Kasdien su juo buvo nepatogu, todėl laikui bėgant jį dėvėjo vis rečiau.",
+   "src": "https://en.wikipedia.org/wiki/Toga"
+  },
+  "H19": {
+   "t": "Katė miega ___ sofos"
+  },
+  "H20": {
+   "t": "Medžio dalis, ant kurios paukštis suka lizdą"
+  },
+  "H22": {
+   "t": "Gamos garsas tarp do ir mi"
+  },
+  "H23": {
+   "t": "Jūrų plėšikas",
+   "why": "Kartą tokie pagrobė jauną Julijų Cezarį. Pasak Plutarcho, jis buvo paleistas už 50 talentų išpirką, bet istorikai mano, kad ši suma pagražinta.",
+   "src": "https://en.wikipedia.org/wiki/Julius_Caesar"
+  },
+  "H24": {
+   "t": "Antroji graikų abėcėlės raidė"
+  },
+  "H25": {
+   "t": "Rutulio paviršius geometrijoje",
+   "why": "Šis žodis reiškia ir veiklos sritį: paslaugų, mokslo."
+  },
+  "H26": {
+   "t": "Kur tu taip greitai ___?"
+  },
   "V1": {
-   "t": "Iš popieriaus susuktas kūgis riešutams ar uogoms"
+   "t": "Mamos arba tėčio sesuo"
   },
   "V2": {
    "t": "Detektyvas ___ įkalčių",
    "why": "Žodžio „ieškoti“ esamasis laikas."
-  },
-  "H3": {
-   "t": "Dienos metas, kai geriame pirmą kavą",
-   "why": "Pagal jį vadiname ir pasaulio šalį, kurioje teka saulė: rytai."
   },
   "V3": {
    "t": "Miestas, į kurį, pasak posakio, veda visi keliai",
@@ -62,103 +118,44 @@
    "why": "Graikiškai „skēnē“ reiškė palapinę: taip vadintas statinys scenos gale, į kurį pasitraukdavo senovės aktoriai.",
    "src": "https://en.wikipedia.org/wiki/Skene_(theatre)"
   },
-  "H7": {
-   "t": "Sportas, kurį žaidžia raiteliai su ilgomis lazdomis",
-   "src": "https://en.wikipedia.org/wiki/Polo"
-  },
   "V7": {
    "t": "Kavos ___ iš tikrųjų yra vaisiaus sėkla",
    "src": "https://en.wikipedia.org/wiki/Coffee_bean"
   },
-  "H8": {
-   "t": "Tarp žvaigždžių beveik nieko nėra, tik ___",
-   "why": "Visiškai tuščia ten irgi nėra: kubiniame centimetre vis tiek pasitaiko pavienių atomų.",
-   "src": "https://en.wikipedia.org/wiki/Outer_space"
-  },
   "V9": {
-   "t": "Ne šita, o ana, ___, kuri sėdi prie lango"
-  },
-  "H10": {
-   "t": "Žodžio „taip“ priešingybė"
+   "t": "Kitaip sakant „ta“: ne ši, o ___ moteris"
   },
   "V10": {
    "t": "Ženklas penklinėje, žymintis garsą"
-  },
-  "H11": {
-   "t": "Vėjo supustyta smėlio kalva"
-  },
-  "H12": {
-   "t": "Duok ___ ramybę!"
-  },
-  "H13": {
-   "t": "Kėdė kliba, nes viena ___ trumpesnė"
   },
   "V13": {
    "t": "Kitaip sakant, beveik"
   },
   "V14": {
-   "t": "Botaniškai bananas yra ___, o braškė – ne",
-   "src": "https://en.wikipedia.org/wiki/Berry_(botany)"
-  },
-  "H15": {
-   "t": "Ne ši, o ___"
-  },
-  "H16": {
-   "t": "Gamos pradžia: ___, re, mi, fa"
+   "t": "Sūnui penkeri, bet jis jau ___ skaityti"
   },
   "V16": {
-   "t": "Daryk ne vėliau, o ___!",
-   "why": "Kitaip – šią pačią akimirką."
-  },
-  "H17": {
-   "t": "Drabužis, kurį vilkėti galėjo tik senovės Romos piliečiai",
-   "why": "Tai buvo milžiniškas vilnonis audeklas, apvyniojamas aplink kūną. Kasdien su juo buvo nepatogu, todėl laikui bėgant jį dėvėjo vis rečiau.",
-   "src": "https://en.wikipedia.org/wiki/Toga"
+   "t": "24 valandos yra viena para, o 48 valandos – dvi ___",
+   "why": "Per 48 valandas Žemė apsisuka maždaug du kartus."
   },
   "V17": {
-   "t": "Marie Curie ___ radioaktyvumą",
-   "why": "Ji pirmoji gavo dvi Nobelio premijas: fizikos ir chemijos. Jos užrašų knygelės radioaktyvios iki šiol.",
-   "src": "https://en.wikipedia.org/wiki/Marie_Curie"
+   "t": "Buteliai, dėžės ir kitos pakuotės bendru žodžiu"
   },
   "V18": {
    "t": "Garsiausia Palangos pasivaikščiojimų vieta – Basanavičiaus ___",
    "why": "Ji veda prie jūros tilto. Vasarą automobiliai ja nevažinėja."
   },
-  "H19": {
-   "t": "Katė miega ___ sofos"
-  },
-  "H20": {
-   "t": "Stipriausi Europos futbolo klubai varžosi turnyre, kurio pavadinimas – Čempionų ___"
-  },
   "V20": {
-   "t": "Po vaišių ___ pusė torto"
+   "t": "Ne ana knyga, o ___, kurią laikau rankoje"
   },
   "V21": {
    "t": "Plaukai virš viršutinės lūpos"
   },
-  "H22": {
-   "t": "Kava ___ cukraus"
-  },
-  "H23": {
-   "t": "Jūrų plėšikas",
-   "why": "Kartą tokie pagrobė jauną Julijų Cezarį. Pasak Plutarcho, jis buvo paleistas už 50 talentų išpirką, bet istorikai mano, kad ši suma pagražinta.",
-   "src": "https://en.wikipedia.org/wiki/Julius_Caesar"
-  },
   "V23": {
-   "t": "Vasarą važiuosime ___ močiutę"
-  },
-  "H24": {
-   "t": "Mama jau du kartus ___, kad vakarienė paruošta"
+   "t": "Į kitą upės pusę einame ___ tiltą"
   },
   "V24": {
-   "t": "Paskutinis garsas gamoje prieš aukštesnį do"
-  },
-  "H25": {
-   "t": "Oro uosto švieslentėje ieškome savo ___ numerio",
-   "why": "Žodžio „reisas“ kilmininkas: ko? Reiso."
-  },
-  "H26": {
-   "t": "Kur tu taip greitai ___?"
+   "t": "Kava ___ cukraus"
   }
  }
 }

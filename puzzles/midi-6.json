@@ -29,7 +29,7 @@
   "PIRTIS.TEN",
   "NE.I.KRUŠA",
   "Ą.M.VIELA.",
-  ".POLIS.Ė.B",
+  ".POLIS.Ė.V",
   "LITAS.J.MI",
   "YLA.KAUNAS",
   "DAINA.D.TA",
@@ -40,6 +40,66 @@
    "t": "Mėnuo, kurio vardas kilo iš linų apdirbimo",
    "why": "Minant ir brukant linus nubyra stiebelių šukės, vadinamos spaliais. Šis darbas kaip tik tekdavo rudeniui.",
    "src": "https://www.vle.lt/straipsnis/spalis/"
+  },
+  "H7": {
+   "t": "„___ dar toli?“ – vis klausia vaikai automobilyje"
+  },
+  "H8": {
+   "t": "Aukštaitijos miestas, garsus alumi ir trikotažu",
+   "why": "Tai vienas seniausių Lietuvos miestų: rašytiniuose šaltiniuose paminėtas 1261 m."
+  },
+  "H10": {
+   "t": "Patalpa, kurioje garinamasi ir vanojamasi beržine vanta",
+   "why": "Karštyje kraujas suteka į odą. Po to šokama į ežerą arba sniegą."
+  },
+  "H11": {
+   "t": "Žodžio „čia“ priešingybė"
+  },
+  "H12": {
+   "t": "Žodžio „taip“ priešingybė"
+  },
+  "H13": {
+   "t": "Krituliai, galintys išmušti šiltnamio stiklus",
+   "why": "Ledo gabaliukai auga debesyje, kol oro srovės juos išlaiko. Didžiausias JAV rastas gabalas buvo 20 centimetrų skersmens.",
+   "src": "https://en.wikipedia.org/wiki/Hail"
+  },
+  "H16": {
+   "t": "Plonas metalinis siūlas, iš kurio pinami tvorų tinklai",
+   "why": "Ji gaminama traukiant metalo strypą pro vis mažesnes skyles.",
+   "src": "https://en.wikipedia.org/wiki/Wire"
+  },
+  "H17": {
+   "t": "Dokumentas, kurį išduoda draudimo bendrovė",
+   "why": "Jame surašyta, kas apdrausta, kokiam laikui ir kokiai sumai."
+  },
+  "H20": {
+   "t": "Lietuvos pinigas, kurį 2015 m. pakeitė euras",
+   "why": "Už vieną eurą reikėjo atiduoti 3,4528 lito.",
+   "src": "https://en.wikipedia.org/wiki/Lithuanian_litas"
+  },
+  "H22": {
+   "t": "Trečioji gamos nata"
+  },
+  "H23": {
+   "t": "Aštrus įrankis, kurio, pasak patarlės, maiše nepaslėpsi"
+  },
+  "H24": {
+   "t": "Miestas, tarpukariu buvęs laikinąja sostine",
+   "why": "Tuo metu čia pastatyta tiek modernių namų, kad 2023 m. jie įtraukti į UNESCO paveldo sąrašą.",
+   "src": "https://en.wikipedia.org/wiki/Kaunas"
+  },
+  "H25": {
+   "t": "Liaudies ___ „Ant kalno mūrai“",
+   "why": "Dainų ir šokių šventės Lietuvoje, Latvijoje ir Estijoje yra UNESCO nematerialaus paveldo sąraše.",
+   "src": "https://en.wikipedia.org/wiki/Baltic_song_festivals"
+  },
+  "H26": {
+   "t": "Man reikia kitos knygos, čia ne ___"
+  },
+  "H27": {
+   "t": "___ šviesa Žemę pasiekia maždaug per aštuonias minutes",
+   "why": "Kilmininkas: ko? Taigi danguje visada matome praeitį.",
+   "src": "https://en.wikipedia.org/wiki/Sunlight"
   },
   "V1": {
    "t": "Pabudusi bandžiau prisiminti keistą ___",
@@ -62,30 +122,8 @@
   "V6": {
    "t": "Mergina šnekamojoje kalboje"
   },
-  "H7": {
-   "t": "„___ dar toli?“ – vis klausia vaikai automobilyje"
-  },
-  "H8": {
-   "t": "Aukštaitijos miestas, garsus alumi ir trikotažu",
-   "why": "Tai vienas seniausių Lietuvos miestų: rašytiniuose šaltiniuose paminėtas 1261 m."
-  },
   "V9": {
    "t": "Paštininkas ___ laiškus"
-  },
-  "H10": {
-   "t": "Patalpa, kurioje garinamasi ir vanojamasi beržine vanta",
-   "why": "Karštyje kraujas suteka į odą. Po to šokama į ežerą arba sniegą."
-  },
-  "H11": {
-   "t": "Žodžio „čia“ priešingybė"
-  },
-  "H12": {
-   "t": "Žodžio „taip“ priešingybė"
-  },
-  "H13": {
-   "t": "Krituliai, galintys išmušti šiltnamio stiklus",
-   "why": "Ledo gabaliukai auga debesyje, kol oro srovės juos išlaiko. Didžiausias JAV rastas gabalas buvo 20 centimetrų skersmens.",
-   "src": "https://en.wikipedia.org/wiki/Hail"
   },
   "V14": {
    "t": "Antroji gamos nata"
@@ -94,20 +132,9 @@
    "t": "Visi dėl jo jaudinasi, o jam nė ___",
    "why": "Taip sakome, kai kam nors visai nerūpi."
   },
-  "H16": {
-   "t": "Plonas metalinis siūlas, iš kurio pinami tvorų tinklai",
-   "why": "Ji gaminama traukiant metalo strypą pro vis mažesnes skyles.",
-   "src": "https://en.wikipedia.org/wiki/Wire"
-  },
   "V16": {
    "t": "„___ arba nieko!“",
    "why": "Taip sakoma, kai rizikuojama viskuo ir vidurio nėra."
-  },
-  "H17": {
-   "t": "Ir draudimo dokumentas, ir į žemę įkaltas stulpas",
-   "play": true,
-   "why": "Tai du skirtingi žodžiai, tik atsitiktinai sutapę. Ant tokių stulpų, sukaltų į dumblą, stovi visa Venecija.",
-   "src": "https://en.wikipedia.org/wiki/Venice"
   },
   "V17": {
    "t": "Padavėjas ___ kavą į puodelį"
@@ -116,14 +143,8 @@
    "t": "Šeštoji gamos nata"
   },
   "V19": {
-   "t": "Atlikėjo dovana koncerto pabaigoje, kai publika nesiliauja ploti",
-   "why": "Lotyniškai „bis“ reiškia „du kartus“: taip šaukdami klausytojai prašo pakartoti.",
-   "src": "https://en.wikipedia.org/wiki/Encore"
-  },
-  "H20": {
-   "t": "Lietuvos pinigas, kurį 2015 m. pakeitė euras",
-   "why": "Už vieną eurą reikėjo atiduoti 3,4528 lito.",
-   "src": "https://en.wikipedia.org/wiki/Lithuanian_litas"
+   "t": "Ne pusė pyrago, o ___ pyragas",
+   "why": "Suvalgius gabalėlį, pyragas jau nebe visas."
   },
   "V20": {
    "t": "Šuo šeimininką ___ iki pat vartų"
@@ -131,32 +152,8 @@
   "V21": {
    "t": "Ar ___ su broliu ateisite vakarienės?"
   },
-  "H22": {
-   "t": "Trečioji gamos nata"
-  },
   "V22": {
    "t": "Liudytojas viską ___ savo akimis"
-  },
-  "H23": {
-   "t": "Aštrus įrankis, kurio, pasak patarlės, maiše nepaslėpsi"
-  },
-  "H24": {
-   "t": "Miestas, tarpukariu buvęs laikinąja sostine",
-   "why": "Tuo metu čia pastatyta tiek modernių namų, kad 2023 m. jie įtraukti į UNESCO paveldo sąrašą.",
-   "src": "https://en.wikipedia.org/wiki/Kaunas"
-  },
-  "H25": {
-   "t": "Liaudies ___ „Ant kalno mūrai“",
-   "why": "Dainų ir šokių šventės Lietuvoje, Latvijoje ir Estijoje yra UNESCO nematerialaus paveldo sąraše.",
-   "src": "https://en.wikipedia.org/wiki/Baltic_song_festivals"
-  },
-  "H26": {
-   "t": "Man reikia kitos knygos, čia ne ___"
-  },
-  "H27": {
-   "t": "___ šviesa Žemę pasiekia maždaug per aštuonias minutes",
-   "why": "Kilmininkas: ko? Taigi danguje visada matome praeitį.",
-   "src": "https://en.wikipedia.org/wiki/Sunlight"
   }
  }
 }

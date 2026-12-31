@@ -25,21 +25,61 @@
   "EŽERO.U.",
   "M.T.KASA",
   "IR.RYŠYS",
-  "GĖJUS.SI",
+  "GAJUS.SI",
   "AKIS.T.L",
-  ".T.ATAKA",
-  "MIŠIOS.S"
+  ".T.ADATA",
+  "BULIUS.S"
  ],
  "clues": {
-  "V1": {
-   "t": "Bėda, dėl kurios naktį skaičiuojamos avys",
-   "why": "Oksfordo universiteto tyrime greičiau užmigo tie, kurie įsivaizdavo ramų vaizdą: paplūdimį arba krioklį.",
-   "src": "https://en.wikipedia.org/wiki/Counting_sheep"
-  },
   "H2": {
    "t": "Savas įraše skamba keistai, nes paprastai jį girdime ir per kaukolės kaulus",
    "why": "Kaulai geriau perduoda žemus garsus, todėl sau atrodome žemesnio tono. Kiti mus girdi taip, kaip skambame įraše.",
    "src": "https://en.wikipedia.org/wiki/Voice_confrontation"
+  },
+  "H6": {
+   "t": "Baikalas – giliausio pasaulyje ___ pavadinimas",
+   "why": "Giliausioje vietoje iki dugno yra 1642 metrai. Jame telpa daugiau nei penktadalis viso pasaulio neužšalusio paviršinio gėlo vandens.",
+   "src": "https://en.wikipedia.org/wiki/Lake_Baikal"
+  },
+  "H7": {
+   "t": "Ir supinti plaukai, ir insuliną gaminanti liauka",
+   "play": true,
+   "src": "https://en.wikipedia.org/wiki/Pancreas"
+  },
+  "H10": {
+   "t": "Romeo ___ Džuljeta"
+  },
+  "H12": {
+   "t": "Kai jis dingsta, telefono pokalbis nutrūksta",
+   "why": "Juo vadiname ir tai, kas jungia žmones: šeimos, draugystės, meilės."
+  },
+  "H13": {
+   "t": "Pirmasis Julijaus Cezario vardas",
+   "why": "Visas vardas lotyniškai rašomas „Gaius Iulius Caesar“. „Julijus“ iš tikrųjų buvo giminės vardas.",
+   "src": "https://en.wikipedia.org/wiki/Julius_Caesar"
+  },
+  "H15": {
+   "t": "Paskutinė gamos nata prieš do"
+  },
+  "H16": {
+   "t": "Stručio ___ didesnė nei bet kurio kito sausumos stuburinio",
+   "why": "Jos skersmuo – apie 5 centimetrus.",
+   "src": "https://en.wikipedia.org/wiki/Common_ostrich"
+  },
+  "H18": {
+   "t": "Ji turi ausį, bet nieko negirdi",
+   "why": "Ausimi vadinama skylutė, į kurią veriamas siūlas.",
+   "play": true
+  },
+  "H20": {
+   "t": "Koridoje jį erzina ne raudona skraistės spalva, o jos judėjimas",
+   "why": "Galvijai raudonos spalvos neskiria nuo žalios, todėl pultų ir kitos spalvos skraistę.",
+   "src": "https://en.wikipedia.org/wiki/Spanish-style_bullfighting"
+  },
+  "V1": {
+   "t": "Bėda, dėl kurios naktį skaičiuojamos avys",
+   "why": "Oksfordo universiteto tyrime greičiau užmigo tie, kurie įsivaizdavo ramų vaizdą: paplūdimį arba krioklį.",
+   "src": "https://en.wikipedia.org/wiki/Counting_sheep"
   },
   "V2": {
    "t": "Šuo mažas, ___ drąsus"
@@ -57,16 +97,6 @@
    "why": "Mažytės klausos plėvelės yra blauzdose, tuoj po keliais. Taip žiogas klausosi, iš kur čirpia kiti.",
    "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9519150"
   },
-  "H6": {
-   "t": "Baikalas – giliausio pasaulyje ___ pavadinimas",
-   "why": "Giliausioje vietoje iki dugno yra 1642 metrai. Jame telpa daugiau nei penktadalis viso pasaulio neužšalusio paviršinio gėlo vandens.",
-   "src": "https://en.wikipedia.org/wiki/Lake_Baikal"
-  },
-  "H7": {
-   "t": "Ir supinti plaukai, ir insuliną gaminanti liauka",
-   "play": true,
-   "src": "https://en.wikipedia.org/wiki/Pancreas"
-  },
   "V8": {
    "t": "„Kas suvalgė tortą?“ – „Ne ___!“"
   },
@@ -75,52 +105,23 @@
    "why": "Mulas paveldi ištvermę, bet savų jauniklių beveik niekada nesusilaukia.",
    "src": "https://en.wikipedia.org/wiki/Mule"
   },
-  "H10": {
-   "t": "Romeo ___ Džuljeta"
-  },
   "V11": {
-   "t": "Labai garsiai šaukti",
-   "why": "Bendratis: ką daryti? Jis rėkia, ji rėkė."
-  },
-  "H12": {
-   "t": "Kai jis dingsta, telefono pokalbis nutrūksta",
-   "why": "Juo vadiname ir tai, kas jungia žmones: šeimos, draugystės, meilės."
+   "t": "Durų spyną atrakiname ___",
+   "why": "Žodžio „raktas“ įnagininkas: kuo? Raktu."
   },
   "V12": {
    "t": "Didžiausios pasaulio valstybės pagrindinė tauta",
    "why": "Jų šalis driekiasi per vienuolika laiko juostų.",
    "src": "https://en.wikipedia.org/wiki/Russia"
   },
-  "H13": {
-   "t": "Vyras, mylintis vyrus",
-   "why": "Angliškas žodis „gay“ kadaise reiškė tiesiog „linksmas, nerūpestingas“.",
-   "src": "https://en.wikipedia.org/wiki/Gay"
-  },
   "V14": {
    "t": "Ana susirgo, todėl ___ liko namie"
-  },
-  "H15": {
-   "t": "Paskutinė gamos nata prieš do"
-  },
-  "H16": {
-   "t": "Stručio ___ didesnė nei bet kurio kito sausumos stuburinio",
-   "why": "Jos skersmuo – apie 5 centimetrus.",
-   "src": "https://en.wikipedia.org/wiki/Common_ostrich"
   },
   "V17": {
    "t": "Ne šitas, o ___"
   },
-  "H18": {
-   "t": "Puolimas futbole, šachmatuose arba kare",
-   "why": "Lietuviškai galima sakyti „puolimas“ arba „antpuolis“."
-  },
   "V19": {
-   "t": "Po ___ karto daugiau nesusitikome"
-  },
-  "H20": {
-   "t": "Katalikų pamaldos sekmadienį bažnyčioje",
-   "why": "Pavadinimas greičiausiai kilo iš lotyniškų atsisveikinimo žodžių pabaigoje: „Ite, missa est“.",
-   "src": "https://en.wikipedia.org/wiki/Mass_(liturgy)"
+   "t": "Vienas ir vienas yra ___"
   }
  }
 }

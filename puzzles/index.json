@@ -137,10 +137,10 @@
    "EŽERO.U.",
    "M.T.KASA",
    "IR.RYŠYS",
-   "GĖJUS.SI",
+   "GAJUS.SI",
    "AKIS.T.L",
-   ".T.ATAKA",
-   "MIŠIOS.S"
+   ".T.ADATA",
+   "BULIUS.S"
   ],
   "theme": "Kūno mįslės",
   "tint": {
@@ -183,15 +183,15 @@
   "color": "plum",
   "grid": [
    "TRIO.RYTAS",
-   "Ū.E.POLO.C",
+   "E.E.POLO.C",
    "TUŠTUMA.NE",
    "A.KOPA.MAN",
-   ".KOJA.U.TA",
-   "DO.I.TOGA.",
-   "ANT.LYGA.Ū",
-   "BE.PIRATAS",
-   "A.SAKĖ.V.A",
-   "REISO.BĖGI"
+   ".KOJA.M.TA",
+   "PO.I.TOGA.",
+   "ANT.ŠAKA.Ū",
+   "RE.PIRATAS",
+   "O.BETA.V.A",
+   "SFERA.BĖGI"
   ],
   "theme": "Seni laikai",
   "tint": {
@@ -268,7 +268,7 @@
    "PIRTIS.TEN",
    "NE.I.KRUŠA",
    "Ą.M.VIELA.",
-   ".POLIS.Ė.B",
+   ".POLIS.Ė.V",
    "LITAS.J.MI",
    "YLA.KAUNAS",
    "DAINA.D.TA",

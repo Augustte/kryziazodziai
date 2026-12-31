@@ -1,0 +1,118 @@
+{
+ "id": "midi-17",
+ "title": "Midi",
+ "color": "brick",
+ "theme": {
+  "art": "cup",
+  "title": "Rytas prasideda čia",
+  "text": "Tušti langeliai sudėlioja garuojantį puodelį. Kava jau įpilta: joje susitinka KAPUČINAS ir šlakas PIENO.",
+  "pic": [
+   "...........",
+   "...#.#.....",
+   ".....#.....",
+   "...#.#.....",
+   "...........",
+   ".#.....###.",
+   ".#.....#.#.",
+   ".#.....###.",
+   ".#.....#...",
+   ".#######...",
+   "..........."
+  ],
+  "colors": {
+   "V2": [
+    "o"
+   ],
+   "H10": [
+    "m"
+   ]
+  }
+ },
+ "grid": [
+  "MIKROSKOPAS",
+  "E.A.P.O.A.P",
+  "GIPSE.RYŠKI",
+  "Z.U.R.U.T.D",
+  "TYČIA.PIENO",
+  "I.I.C.C...M",
+  "N.NAIVI...E",
+  "I.A.J.J...T",
+  "A.SKARA.KUR",
+  "M.......A.A",
+  "SUNKVEŽIMIS"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Prietaisas, kuriuo audinių pirklys Levenhukas XVII amžiuje pamatė bakterijas",
+   "why": "Lęšius jis šlifavo pats, o mikrobų rado net ant savo dantų.",
+   "src": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek"
+  },
+  "V1": {
+   "t": "Vilnoniams ___ kenkia ne pačios kandys, o jų lervos",
+   "why": "Suaugusi drabužinė kandis nieko neėda. Vilną graužia iš kiaušinėlių išsiritusios lervos.",
+   "src": "https://en.wikipedia.org/wiki/Tineola_bisselliella"
+  },
+  "V2": {
+   "t": "Kavos gėrimas, pavadintas pagal rudo vienuolių abito spalvą",
+   "why": "Kapucinų abito spalva priminė su grietinėle ar pienu sumaišytą kavą.",
+   "src": "https://en.wikipedia.org/wiki/Cappuccino"
+  },
+  "V3": {
+   "t": "Gydymas skalpeliu, prieš kurį paprastai neleidžiama valgyti",
+   "why": "Iki XIX amžiaus vidurio ligoniai jos metu nemiegodavo. Eterio narkozė viešai parodyta 1846 m.",
+   "src": "https://en.wikipedia.org/wiki/History_of_general_anesthesia"
+  },
+  "V4": {
+   "t": "Piktnaudžiavimas valdžia, kai sprendimus lemia kyšiai",
+   "why": "Žodis kilęs iš lotynų kalbos veiksmažodžio „corrumpere“ – gadinti.",
+   "src": "https://www.etymonline.com/word/corruption"
+  },
+  "V5": {
+   "t": "Registruotą laišką teks atsiimti ___",
+   "why": "Pirmasis pašto ženklas išleistas Didžiojoje Britanijoje 1840 m.",
+   "src": "https://en.wikipedia.org/wiki/Penny_Black"
+  },
+  "V6": {
+   "t": "Greičio rodiklis, į kurį vairuotojas žvilgteli pamatęs policiją",
+   "why": "Jis negali rodyti mažesnio greičio už tikrąjį, todėl dažnai rodo šiek tiek didesnį.",
+   "src": "https://en.wikipedia.org/wiki/Speedometer"
+  },
+  "H7": {
+   "t": "Lūžus kojai, ją kelias savaites tenka laikyti ___",
+   "why": "Gipsas – minkštas mineralas. Sumaišyti su vandeniu jo milteliai greitai sukietėja.",
+   "src": "https://en.wikipedia.org/wiki/Plaster"
+  },
+  "H8": {
+   "t": "Dviratininko liemenė turi būti ___, kad vairuotojai ją matytų iš toli",
+   "why": "Tamsoje dar labiau padeda atšvaitai: jie grąžina automobilio žibintų šviesą."
+  },
+  "H9": {
+   "t": "Jis tai padarė ne per klaidą, o ___",
+   "why": "Taip sakoma, kai kas nors padaroma sąmoningai."
+  },
+  "H10": {
+   "t": "Žodis „galaktika“ kilo iš graikiško ___ pavadinimo",
+   "why": "„Gala“ graikiškai – pienas. Angliškai mūsų galaktika ir dabar vadinama pieno keliu.",
+   "src": "https://en.wikipedia.org/wiki/Galaxy"
+  },
+  "H11": {
+   "t": "Tiki kiekvienu sukčiaus žodžiu – kokia ji ___!",
+   "why": "1925 m. sukčius Viktoras Lustigas metalo pirkliui pardavė Eifelio bokštą.",
+   "src": "https://en.wikipedia.org/wiki/Victor_Lustig"
+  },
+  "H12": {
+   "t": "Didelė skepeta, kuria gaubiami pečiai ir galva",
+   "why": "Lietuvių moterys ją ryšėdavo ir į bažnyčią, ir į turgų."
+  },
+  "H13": {
+   "t": "„___ mano akiniai?“ – klausi, nors jie tau ant galvos"
+  },
+  "V13": {
+   "t": "Hemingvėjaus romanas vadinasi „___ skambina varpai“"
+  },
+  "H14": {
+   "t": "Krovininis automobilis, greitkelyje važiuojantis lėčiau už lengvuosius",
+   "why": "Pavadinimas sudurtas iš dviejų žodžių: „sunkus“ ir „vežti“."
+  }
+ }
+}

@@ -170,3 +170,8 @@ header{position:sticky;top:0;z-index:2}
 .rows input[type=radio]:checked{background:none;border-color:#1f8a4c}.rows input[type=radio]:checked::after{background:#1f8a4c;transform:none}
 .mark-new{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--bad);margin-right:6px;vertical-align:.08em}
 .changed{margin-top:14px}.changed b{font-weight:500}.card .upd{font-weight:700}
+/* Vertinimo mygtukas viršuje: šviesus pradžiai, tamsus pabaigai. */
+header [hidden]{display:none}header .rate{align-self:center;min-height:38px;margin:0 3px;padding:0 12px;border-radius:999px;background:#ffffff8c;font-weight:650}
+.rating header{grid-template-columns:1fr auto;padding-left:max(16px,env(safe-area-inset-left))}.rating header h1{text-align:left}.rating header .rate{min-height:44px;padding:0 22px;background:var(--on);color:#fff;font-size:17px}
+.rating header h1{font-size:22px}
+@media (max-width:359px){header a{font-size:0;padding:4px 12px}header a::before{content:"‹";font-size:28px}}

@@ -225,8 +225,8 @@ async function open(id) {
     board.append(zoom);
   } else ui.pan = null;
   app.replaceChildren(
-    el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, nameOf(z), z.theme && el('small', {}, z.title)),
-      el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), (ui.rate = el('button', { type: 'button', on: { click: rate } }, 'Vertinti')), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
+    el('header', {}, (ui.back = el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas')), (ui.head = el('h1')),
+      el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), (ui.rate = el('button', { type: 'button', className: 'rate', on: { click: rate } }, 'Vertinti')), (ui.help = el('button', { type: 'button', on: { click: help } }, 'Pagalba')))),
     el('div', { className: 'play-area' }, board, lists, (ui.box = el('section', { className: 'ratebox', 'aria-label': 'Klausimo vertinimas' }))), kb, (ui.fact = el('section', { className: 'fact', 'aria-live': 'polite' })));
   ui.full = isFull(z, st.v);
   setRating(false);
@@ -242,7 +242,7 @@ function draw() {
     b.className = ['cell', word.cells.includes(n) && 'word', n === cur && 'cur', st.bad[n] && 'bad', st.shown[n] ? 'shown' : st.ok[n] && 'ok', (st.done || z.theme?.show) && z.tint[n] && `t-${z.tint[n]}`].filter(Boolean).join(' ');
     b.setAttribute('aria-label', `${Math.floor(n / z.w) + 1} eilutė, ${n % z.w + 1} stulpelis, ${v || 'tuščia'}${st.bad[n] ? ', klaida' : st.ok[n] ? ', patikrinta' : ''}`);
   }
-  ui.why.hidden = !st.done;
+  ui.why.hidden = !st.done || rating;
   // Išsprendus klaviatūros vietoje rodomas pasirinkto klausimo paaiškinimas, o plačiame ekrane – prie kiekvieno klausimo sąraše.
   app.classList.toggle('done', st.done);
   if (st.done) ui.fact.replaceChildren(...whyNodes(word));
@@ -378,6 +378,9 @@ function setRating(on) {
   rating = on; rated = null;
   app.classList.toggle('rating', on);
   ui.rate.textContent = on ? 'Baigti' : 'Vertinti';
+  // Vertinant viršuje lieka tik „Baigti“, kad netyčia nepaspaustum „Sąrašas“.
+  ui.back.hidden = ui.help.hidden = on;
+  ui.head.replaceChildren(...(on ? ['Vertinimas', el('small', {}, nameOf(z))] : [nameOf(z), z.theme && el('small', {}, z.title)].filter(Boolean)));
   draw();
 }
 function rate() { if (dlg.open) dlg.close(); setRating(!rating); }

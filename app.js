@@ -86,7 +86,7 @@ async function home() {
       items.length > 60 ? el('p', { className: 'tally' }, `Išspręsta ${solved} iš ${items.length}`)
         : el('div', { className: 'tally', role: 'img', 'aria-label': `Išspręsta ${solved} iš ${items.length}` }, ...items.map((x, i) => el('i', { className: i < solved ? 'on' : '' }))),
       el('a', { className: 'big', href: `#${top.q.id}` }, el('div', { className: 'info' }, el('strong', {}, name(top)), el('span', {}, [top.q.theme && top.q.title, top.begun ? `${top.pr}\u00a0%` : top.note].filter(Boolean).join(', ')), el('span', { className: 'cta' }, top.go)), el('div', { className: 'pic' }, thumb(top))))),
-    el('div', { className: 'wrap body' }, installCard(), nav, out, el('button', { type: 'button', className: 'move', on: { click: settings } }, 'Nustatymai'), el('button', { type: 'button', className: 'move', on: { click: transfer } }, 'Perkelti eigą į kitą įrenginį')),
+    el('div', { className: 'wrap body' }, installCard(), nav, out, el('div', { className: 'foot' }, el('button', { type: 'button', on: { click: settings } }, 'Nustatymai'), el('button', { type: 'button', on: { click: () => share() } }, 'Pasidalinti'))),
     (ui.send = el('button', { type: 'button', className: 'primary bubble', on: { click: sendAll } }))));
   fill(); bubble();
 }
@@ -128,8 +128,12 @@ function thumb({ q, s }) {
 const paint = (cls, isHome) => {
   document.body.className = `${isHome ? '' : 'solving '}${cls}`;
   const field = getComputedStyle(document.body).getPropertyValue('--field').trim();
+  edge();
   document.querySelectorAll('meta[name=theme-color]').forEach(m => (m.content = field));
 };
+// Patempus pradžios puslapį žemyn, už krašto matosi <html> fonas: viršuje jis turi būti tokios spalvos kaip viršutinis laukas, apačioje – kaip puslapis.
+const edge = () => { document.documentElement.style.background = document.body.classList.contains('solving') || scrollY > innerHeight / 2 ? 'var(--bg)' : getComputedStyle(document.body).getPropertyValue('--field'); };
+addEventListener('scroll', edge, { passive: true });
 
 /* ---------- Sprendimas ---------- */
 async function open(id) {
@@ -169,6 +173,7 @@ async function open(id) {
     el('header', {}, el('a', { href: '#', 'aria-label': 'Grįžti į sąrašą' }, '‹ Sąrašas'), el('h1', {}, nameOf(z), z.theme && el('small', {}, z.title)),
       el('div', {}, (ui.why = el('button', { type: 'button', hidden: true, on: { click: explain } }, 'Faktai')), (ui.rate = el('button', { type: 'button', on: { click: rate } }, 'Vertinti')), el('button', { type: 'button', on: { click: help } }, 'Pagalba'))),
     el('div', { className: 'play-area' }, board, lists, (ui.box = el('section', { className: 'ratebox', 'aria-label': 'Klausimo vertinimas' }))), kb, (ui.fact = el('section', { className: 'fact', 'aria-live': 'polite' })));
+  ui.full = isFull(z, st.v);
   setRating(false);
 }
 
@@ -201,7 +206,7 @@ function follow(center) {
   const by = (lo, hi, from, to) => (center || lo < from + edge || hi > to - edge ? (lo + hi - from - to) / 2 : 0);
   p.scrollLeft += by(b.left, b.right, a.left, a.right); p.scrollTop += by(b.top, b.bottom, a.top, a.bottom);
 }
-const keep = () => { save(stateKey(z), st); draw(); };
+const keep = () => { save(stateKey(z), st); ui.full = isFull(z, st.v); draw(); };
 const go = k => { dir = k.dir; cur = k.cells.find(i => !st.v[i]) ?? k.cells[0]; draw(); };
 // Pagal nustatymą rodyklės peršoka užpildytus žodžius. Vertinant, išsprendus arba kai tuščių žodžių nebėra, sustoja ties kiekvienu.
 const step = d => {
@@ -209,9 +214,21 @@ const step = d => {
   const order = z.words.map((_, j) => z.words[(at + d * (j + 1) + n * 2) % n]).slice(0, -1);
   go((load('kz-skip', false) && !rating && order.find(k => k.cells.some(i => !st.v[i]))) || order[0]);
 };
-const skipSetting = () => el('label', { className: 'setting' }, el('span', {}, 'Rodyklės ‹ › peršoka užpildytus žodžius'),
-  el('input', { type: 'checkbox', checked: load('kz-skip', false), on: { change: e => save('kz-skip', e.target.checked) } }));
-const settings = () => show('Nustatymai', skipSetting(), el('button', { type: 'button', className: 'second', on: { click: resend } }, 'Siųsti visus įvertinimus iš naujo'));
+const skipSetting = () => el('div', { className: 'rows' }, el('label', {}, el('span', {}, el('b', {}, 'Peršokti užpildytus žodžius'), el('small', {}, 'Rodyklės ‹ › sustoja tik ten, kur dar trūksta raidžių')),
+  el('input', { type: 'checkbox', checked: load('kz-skip', false), on: { change: e => save('kz-skip', e.target.checked) } })));
+function settings() {
+  const row = (t, d, f) => el('button', { type: 'button', on: { click: f } }, el('span', {}, el('b', {}, t), el('small', {}, d)), el('i', { 'aria-hidden': 'true' }, '›')), n = unsent().length;
+  show('Nustatymai', el('h3', {}, 'Sprendimas'), skipSetting(),
+    el('h3', {}, 'Įvertinimai'), el('div', { className: 'rows' }, ...(n ? [row(`Siųsti naujus (${n})`, 'Visi dar neišsiųsti įvertinimai kartu', sendAll)] : []), row('Siųsti visus iš naujo', 'Jei „GitHub“ jų nepriėmė', resend)),
+    el('h3', {}, 'Appsas'), el('div', { className: 'rows' }, row('Pasidalinti su kitais', 'Nuoroda veikia telefone, planšetėje ir kompiuteryje', () => share()), row('Perkelti eigą į kitą įrenginį', 'Išspręsti kryžiažodžiai ir įvertinimai', transfer)));
+}
+// Telefone atsidaro sistemos dalijimosi langas, o kur jo nėra, nuoroda nukopijuojama.
+async function share(id = '', name = 'Kryžiažodžiai') {
+  const url = `${location.origin}${location.pathname}${id && `#${id}`}`;
+  if (navigator.share) { try { await navigator.share({ title: name, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(url); toast('Nuoroda nukopijuota'); }
+  catch { show('Pasidalinti', el('p', {}, 'Nukopijuok nuorodą:'), el('p', { className: 'url' }, url)); }
+}
 function tap(i) {
   const other = dir === 'H' ? 'V' : 'H';
   if ((i === cur && wordAt(z, i, other)) || !wordAt(z, i, dir)) dir = other;
@@ -237,8 +254,8 @@ function erase() {
   st.done = false; keep();
 }
 function finish() {
-  const before = st.done; st.done = isSolved(z, st.v); keep();
-  if (st.done && !before) win(); else if (!st.done && isFull(z, st.v)) toast('Viskas užpildyta, bet dar yra klaidų');
+  const before = st.done, had = ui.full; st.done = isSolved(z, st.v); keep();
+  if (st.done && !before) win(); else if (!st.done && ui.full) had ? toast('Dar yra klaidų') : almost();
 }
 function move(dr, dc) {
   const d = dc ? 'H' : 'V';
@@ -363,6 +380,12 @@ function resend() {
 }
 // Temos spalvos ir paaiškinimas atsiranda tik išsprendus.
 const themeNote = () => z.theme && el('div', { className: 'themebox' }, el('h3', {}, `Tema: ${z.theme.title}`), el('p', {}, z.theme.text));
+// Paskutinė raidė įrašyta, bet kažkur suklysta.
+function almost() {
+  show('Dar ne viskas teisinga', el('p', {}, 'Visi langeliai užpildyti, bet bent viena raidė neteisinga.'),
+    el('button', { type: 'button', className: 'primary', on: { click: () => check(Object.keys(ui.cells).map(Number)) } }, 'Parodyti klaidas'),
+    el('button', { type: 'button', className: 'second', on: { click: () => dlg.close() } }, 'Ieškosiu toliau'));
+}
 function win() {
   const helped = Object.keys(st.shown).length, all = z.cells.filter(Boolean).length;
   const buttons = [el('button', { type: 'button', className: 'primary', on: { click: explain } }, 'Skaityti paaiškinimus'),
@@ -376,7 +399,8 @@ function win() {
   }));
   show('Sveikinu!', confetti, el('div', { className: 'pic' }, thumb({ q: { ...z, show: true }, s: st })),
     el('p', { className: 'won' }, `${nameOf(z)} ${z.theme ? '– išspręsta' : 'išspręstas'}${helped ? '' : ' be jokios pagalbos'}!`),
-    helped ? el('p', {}, `Atskleistų raidžių: ${helped}.`) : null, themeNote(), ...buttons);
+    helped ? el('p', {}, `Atskleistų raidžių: ${helped}.`) : null, themeNote(), ...buttons,
+    el('button', { type: 'button', className: 'second', on: { click: () => share(z.id, nameOf(z)) } }, 'Pasidalinti kryžiažodžiu'));
   dlg.className = 'win';
 }
 // Paaiškinimai atskleidžia atsakymus, todėl rodomi tik išsprendus.

@@ -37,3 +37,43 @@ export const progress = (z, v) => {
   const all = z.cells.filter(ch => ch !== null).length;
   return Math.round(100 * z.cells.filter((ch, i) => ch !== null && v[i]).length / all);
 };
+
+/* ---------- Atnaujinti kryžiažodžiai ---------- */
+const answer = (z, k) => k.cells.map(i => z.cells[i]).join('');
+const gridText = z => z.cells.map(c => c ?? '.').join('');
+// Versijos žymė: keičiasi pakeitus raides arba klausimo tekstą, bet ne paaiškinimą.
+export const rev = z => {
+  let h = 5381;
+  for (const ch of gridText(z) + z.words.map(k => k.key + k.text).join('|')) h = (h * 33 ^ ch.codePointAt(0)) >>> 0;
+  return h.toString(36);
+};
+// Kas įsimenama apie sprendžiamą versiją, kad vėliau būtų su kuo palyginti.
+export const snap = z => ({ rev: rev(z), w: z.w, g: gridText(z), t: Object.fromEntries(z.words.map(k => [answer(z, k), k.text])) });
+// Senojo tinklelio žodžiai ir jų langeliai: { žodis: [langeliai] }.
+function wordsOf(g, w) {
+  const cells = [...g], h = cells.length / w, found = {};
+  const line = list => { let run = []; for (const i of [...list, -1]) if (i >= 0 && cells[i] !== '.') run.push(i); else { if (run.length > 1) found[run.map(j => cells[j]).join('')] = run; run = []; } };
+  for (let r = 0; r < h; r++) line(cells.slice(0, w).map((_, c) => r * w + c));
+  for (let c = 0; c < w; c++) line(Array.from({ length: h }, (_, r) => r * w + c));
+  return found;
+}
+const plain = t => t.toLowerCase().replace(/[^\p{L}\p{N}_]+/gu, ' ').trim();
+// Perkelia eigą iš senos versijos (old – snap, s – būsena) į naują. mode: 'clear' ištrina viską, 'changed' – tik pakeistus žodžius, 'keep' palieka išspręstą.
+// Nebaigto kryžiažodžio nepasikeitę žodžiai lieka visada. list – pakeisti klausimai; was – senas klausimas, jei žodis tas pats.
+export function update(z, old, s, mode) {
+  const before = wordsOf(old.g, old.w), list = [];
+  for (const k of z.words) {
+    const a = answer(z, k), was = old.t?.[a];
+    if (!before[a]) list.push({ key: k.key, text: k.text });
+    else if (was && plain(was) !== plain(k.text)) list.push({ key: k.key, text: k.text, was });
+  }
+  const changed = z.words.filter(k => list.some(c => c.key === k.key));
+  const st = { v: {}, bad: {}, shown: {}, ok: {}, done: false };
+  const fill = () => { for (const k of z.words) if (!changed.includes(k)) before[answer(z, k)].forEach((from, j) => { for (const p of ['v', 'shown', 'ok']) if (s[p]?.[from]) st[p][k.cells[j]] = s[p][from]; }); };
+  if (s.done && (mode === 'keep' || !list.length)) z.cells.forEach((ch, i) => { if (ch) st.v[i] = ch; });
+  else if (s.done && mode === 'changed') { fill(); for (const k of changed) for (const i of k.cells) for (const p of ['v', 'shown', 'ok']) delete st[p][i]; }
+  else if (!s.done && old.g === gridText(z)) return { st: s, list };
+  else if (!s.done) fill();
+  st.done = isSolved(z, st.v);
+  return { st, list };
+}

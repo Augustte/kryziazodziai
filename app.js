@@ -1,4 +1,4 @@
-import { LETTERS, parse, wordAt, isFull, isSolved, progress } from './engine.js';
+import { LETTERS, parse, wordAt, isFull, isSolved, progress, rev, snap, update } from './engine.js';
 
 const $ = s => document.querySelector(s), app = $('#app'), dlg = $('#dlg');
 const el = (tag, props = {}, ...kids) => {
@@ -16,7 +16,7 @@ const getJSON = async u => { const r = await fetch(u); if (!r.ok) throw new Erro
 let toastT;
 const toast = m => { const t = $('#toast'); t.textContent = m; t.className = 'on'; clearTimeout(toastT); toastT = setTimeout(() => (t.className = ''), 2600); };
 
-// Eiga susieta su tinkleliu: pataisius klausimą ji lieka, pakeitus žodžius prasideda iš naujo.
+// Eiga susieta su tinkleliu. Kas nutinka jį ar klausimus pakeitus, sprendžia catchUp ir nustatymas „kz-upd“.
 const stateKey = z => `kz:${z.id}:${z.cells.map(c => c ?? '.').join('')}`;
 // Teminis vadinamas temos vardu, kiti – „Mini Nr. 3“.
 const nameOf = z => z.theme?.title ?? z.title;
@@ -26,6 +26,56 @@ const locked = i => st.shown[i] || st.ok[i];
 const clueNode = k => el('span', { className: k.play ? 'play' : '' }, k.play ? '✱ ' : '', k.play ? el('em', {}, k.text) : k.text);
 
 let z, st, cur, dir, ui = {};
+
+/* ---------- Atnaujinti kryžiažodžiai ---------- */
+const seenKey = id => `kz-seen:${id}`, chgKey = id => `kz-chg:${id}`, letters = s => Object.keys(s?.v ?? {}).length;
+const states = id => Object.keys(localStorage).filter(k => k.startsWith(`kz:${id}:`) && letters(load(k, null)));
+const stale = p => { const s = load(seenKey(p.id), null); return s ? s.rev !== p.rev : states(p.id).length > 0; };
+const updMode = () => { const m = load('kz-upd', 'clear'); return ['clear', 'changed', 'keep'].includes(m) ? m : 'clear'; };
+// Jei kryžiažodis nuo paskutinio karto pasikeitė, perkelia eigą pagal nustatymą ir įsimena, kurie klausimai nauji.
+function catchUp(z) {
+  const id = z.id, now = stateKey(z);
+  let old = load(seenKey(id), null);
+  if (old?.rev === rev(z)) return;
+  const mine = load(now, null), was = load(chgKey(id), null);
+  if (!old) {
+    // Iki šio nustatymo klausimai nebuvo įsimenami, bet senas tinklelis įrašytas eigos rakte.
+    const all = states(id);
+    if (!all.length) return;
+    const weigh = k => { const s = load(k, null); return (s.done ? 1e6 : 0) + letters(s); };
+    const g = all.sort((a, b) => weigh(b) - weigh(a))[0].slice(`kz:${id}:`.length), side = Math.sqrt([...g].length);
+    old = { g, w: [...g].length === z.w * z.h ? z.w : side };
+    if (letters(mine) || !Number.isInteger(old.w)) return save(seenKey(id), snap(z));
+  }
+  const from = `kz:${id}:${old.g}`, s = { ...blank(), ...load(from, {}) };
+  if ((from !== now && letters(mine)) || (!letters(s) && !was)) return save(seenKey(id), snap(z));
+  const { st, list } = update(z, old, s, updMode());
+  // Dar neperžiūrėti ankstesni pakeitimai lieka sąraše, jei tie klausimai tebėra.
+  const earlier = was && !was.seen ? was.list.flatMap(c => { const k = z.words.find(k => k.text === c.text); return k && !list.some(n => n.key === k.key) ? [{ ...c, key: k.key }] : []; }) : [];
+  save(now, st); save(seenKey(id), snap(z));
+  if (list.length || earlier.length) save(chgKey(id), { list: [...list, ...earlier], done: s.done || !!was?.done, seen: false });
+}
+function changes() {
+  const c = load(chgKey(z.id), null);
+  if (!c) return;
+  save(chgKey(z.id), { ...c, seen: true });
+  const n = c.list.length, close = f => () => { f(); dlg.close(); };
+  // Likusius žodžius galima įrašyti neliečiant to, kas jau spręsta iš naujo.
+  const same = () => { for (const k of z.words) if (!c.list.some(x => x.key === k.key)) for (const i of k.cells) if (!st.v[i] && !z.words.some(w => w.cells.includes(i) && c.list.some(x => x.key === w.key))) st.v[i] = z.cells[i]; finish(); };
+  const all = () => { z.cells.forEach((ch, i) => { if (ch) st.v[i] = ch; }); st.bad = {}; st.done = true; keep(); };
+  const note = st.done ? 'Kryžiažodis liko išspręstas.' : !c.done ? 'Tavo raidės nepasikeitusiuose žodžiuose liko.' : letters(st) ? 'Ištrinti tik pakeisti žodžiai.' : 'Kryžiažodį gali spręsti iš naujo.';
+  show('Kas pasikeitė', el('p', {}, `Pakeista klausimų: ${n} iš ${z.words.length}. ${note} Pakeisti klausimai pažymėti tašku.`),
+    el('div', { className: 'rows changed' }, ...c.list.map(x => { const k = z.words.find(k => k.key === x.key); return k && el('button', { type: 'button', on: { click: close(() => go(k)) } },
+      el('span', {}, el('b', {}, `${k.n} ${k.dir === 'H' ? '→' : '↓'} `, clueNode(k)), el('small', {}, x.was ? `Buvo: ${x.was}` : 'Naujas žodis'))); }).filter(Boolean)),
+    el('button', { type: 'button', className: 'primary', on: { click: () => dlg.close() } }, st.done ? 'Gerai' : 'Spręsti'),
+    c.done && !letters(st) && n < z.words.length && el('button', { type: 'button', className: 'second', on: { click: close(same) } }, 'Įrašyti nepasikeitusius žodžius'),
+    c.done && !st.done && el('button', { type: 'button', className: 'second', on: { click: close(all) } }, 'Palikti kaip išspręstą'));
+}
+const updSetting = () => el('div', { className: 'rows', role: 'radiogroup', 'aria-label': 'Kai išspręstas kryžiažodis atnaujinamas' }, ...[
+  ['clear', 'Pradėti iš naujo', 'Ištrina visas raides ir parodo, kas pasikeitė'],
+  ['changed', 'Ištrinti tik pakeistus žodžius', 'Kiti žodžiai lieka įrašyti'],
+  ['keep', 'Palikti išspręstą', 'Įrašo ir naujus atsakymus'],
+].map(([m, t, d]) => el('label', {}, el('span', {}, el('b', {}, t), el('small', {}, d)), el('input', { type: 'radio', name: 'upd', checked: updMode() === m, on: { change: () => save('kz-upd', m) } }))));
 
 /* ---------- Sąrašas ---------- */
 let installEvt = null;
@@ -49,17 +99,19 @@ async function home() {
   let list;
   try { list = await getJSON('puzzles/index.json'); }
   catch { app.replaceChildren(el('p', { className: 'fail' }, 'Nepavyko įkelti kryžiažodžių. Prisijunk prie interneto ir atidaryk iš naujo.')); return; }
+  await Promise.all(list.filter(stale).map(p => getJSON(`puzzles/${p.id}.json`).then(j => catchUp(parse(j))).catch(() => {})));
   if (location.hash.length > 1) return;
   const items = list.map(p => {
     const cells = p.grid.flatMap(r => [...r].map(ch => (ch === '.' ? null : ch)));
     const q = { ...p, cells, w: [...p.grid[0]].length, h: p.grid.length, tint: p.tint ?? {} };
     const s = { ...blank(), ...load(stateKey(q), {}) }, pr = progress(q, s.v);
-    return { q, s, pr, begun: pr > 0 && !s.done, note: s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr}\u00a0%` : 'Dar nepradėtas', go: s.done ? 'Peržiūrėti' : pr ? 'Tęsti' : 'Spręsti' };
+    const upd = load(chgKey(p.id), null)?.seen === false;
+    return { q, s, pr, upd, begun: pr > 0 && !s.done, note: s.done ? 'Išspręstas' : pr ? `Užpildyta ${pr}\u00a0%` : 'Dar nepradėtas', go: s.done ? 'Peržiūrėti' : pr ? 'Tęsti' : 'Spręsti' };
   });
   if (!items.length) { app.replaceChildren(el('p', { className: 'fail' }, 'Kryžiažodžių dar nėra.')); return; }
   const name = x => x.q.theme ?? x.q.title, size = x => x.q.title.split(' ')[0];
-  const card = x => el('a', { className: `card ${tone(x.q)}${x.s.done ? ' solved' : ''}`, href: `#${x.q.id}`, 'aria-label': `${name(x)}, ${x.q.title}, ${x.note}` },
-    el('div', { className: 'pic' }, thumb(x)), el('strong', {}, name(x)), x.q.theme && el('span', {}, size(x)), x.s.done && el('i', { className: 'tick' }, '✓'));
+  const card = x => el('a', { className: `card ${tone(x.q)}${x.s.done ? ' solved' : ''}`, href: `#${x.q.id}`, 'aria-label': `${name(x)}, ${x.q.title}, ${x.note}${x.upd ? ', atnaujintas' : ''}` },
+    el('div', { className: 'pic' }, thumb(x)), el('strong', {}, name(x)), x.q.theme && el('span', {}, size(x)), x.upd && el('span', { className: 'upd' }, 'Atnaujintas'), x.s.done && el('i', { className: 'tick' }, '✓'));
   // Viršuje – pradėtas, o jei tokio nėra, naujausias neišspręstas.
   const top = items.find(x => x.begun) ?? items.find(x => !x.s.done) ?? items[0], solved = items.filter(x => x.s.done).length;
   // Kiekvienas kryžiažodis tik viename skyriuje: su tema – prie teminių, kiti – pagal dydį.
@@ -99,15 +151,15 @@ const tone = p => { const art = p.art ?? p.theme?.art; return p.theme ? `c-theme
 // iPhone įrašyto appso ikona pati neatsinaujina, o naujai įrašytas pradeda tuščias, todėl eigą galima persikelti tekstu.
 function transfer() {
   const area = el('textarea', { rows: 4, placeholder: 'Įklijuok eigą čia', 'aria-label': 'Eiga' });
-  const mine = () => JSON.stringify(Object.fromEntries(Object.keys(localStorage).filter(k => /^kz(-fb)?:/.test(k)).map(k => [k, load(k, null)])));
+  const mine = () => JSON.stringify(Object.fromEntries(Object.keys(localStorage).filter(k => /^kz(-fb|-seen|-chg)?:/.test(k)).map(k => [k, load(k, null)])));
   const filled = s => (s?.done ? 1e6 : 0) + Object.keys(s?.v ?? s ?? {}).length;
   show('Perkelti eigą', el('p', {}, 'Sename appse nukopijuok, naujame įklijuok. Raidės, kurių naujame daugiau, lieka.'),
     el('button', { type: 'button', className: 'primary', on: { click: async () => { try { await navigator.clipboard.writeText(mine()); toast('Eiga nukopijuota'); } catch { area.value = mine(); area.select(); } } } }, 'Kopijuoti eigą'),
     area, el('button', { type: 'button', className: 'second', on: { click: () => {
       let data; try { data = JSON.parse(area.value); } catch { /* žemiau */ }
-      const list = data && typeof data === 'object' ? Object.entries(data).filter(([k, v]) => /^kz(-fb)?:/.test(k) && v && typeof v === 'object') : [];
+      const list = data && typeof data === 'object' ? Object.entries(data).filter(([k, v]) => /^kz(-fb|-seen|-chg)?:/.test(k) && v && typeof v === 'object') : [];
       if (!list.length) return toast('Tai ne nukopijuota eiga');
-      for (const [k, v] of list) if (filled(v) > filled(load(k, null))) save(k, v);
+      for (const [k, v] of list) if (/^kz-(seen|chg):/.test(k) ? !load(k, null) : filled(v) > filled(load(k, null))) save(k, v);
       dlg.close(); home(); toast('Eiga perkelta');
     } } }, 'Įkelti įklijuotą eigą'));
 }
@@ -139,7 +191,10 @@ addEventListener('scroll', edge, { passive: true });
 async function open(id) {
   try { z = parse(await getJSON(`puzzles/${id}.json`)); }
   catch { location.hash = ''; toast('Nepavyko atidaryti kryžiažodžio'); return; }
+  catchUp(z);
   st = { ...blank(), ...load(stateKey(z), {}) };
+  const chg = load(chgKey(z.id), null);
+  ui.chg = new Set(chg?.list.map(c => c.key));
   const first = z.words[0];
   dir = first.dir; cur = first.cells.find(i => !st.v[i]) ?? first.cells[0];
   paint(tone(z));
@@ -160,7 +215,7 @@ async function open(id) {
   const lists = el('div', { className: 'lists' }, ...['H', 'V'].map(d => el('section', {},
     el('h2', {}, d === 'H' ? 'Horizontaliai' : 'Vertikaliai'),
     ...z.words.filter(k => k.dir === d).map(k => (ui.items[k.key] = el('button', { type: 'button', on: { click: () => go(k) } },
-      el('b', {}, k.n), el('span', {}, clueNode(k), ` (${k.cells.length})`, el('span', { className: 'inwhy' }, k.why))))))));
+      el('b', {}, k.n), el('span', {}, dot(k), clueNode(k), ` (${k.cells.length})`, el('span', { className: 'inwhy' }, k.why))))))));
   const kb = el('div', { className: 'kb' }, ...['ĄČĘĖĮŠŲŪŽ', 'QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM⌫'].map(r => el('div', {}, ...[...r].map(k =>
     el('button', { type: 'button', className: k === '⌫' ? 'wide' : '', 'aria-label': k === '⌫' ? 'Ištrinti' : k, disabled: k !== '⌫' && !LETTERS.includes(k), on: { click: () => (k === '⌫' ? erase() : type(k)) } }, k)))));
   // Dideliame tinklelyje langeliai priartinti ir slenkami, o mygtukas parodo visą kryžiažodį.
@@ -175,7 +230,9 @@ async function open(id) {
     el('div', { className: 'play-area' }, board, lists, (ui.box = el('section', { className: 'ratebox', 'aria-label': 'Klausimo vertinimas' }))), kb, (ui.fact = el('section', { className: 'fact', 'aria-live': 'polite' })));
   ui.full = isFull(z, st.v);
   setRating(false);
+  if (chg && !chg.seen) changes();
 }
+const dot = k => ui.chg.has(k.key) && el('i', { className: 'mark-new', role: 'img', 'aria-label': 'Pakeista' });
 
 function draw() {
   const word = wordAt(z, cur, dir);
@@ -191,7 +248,7 @@ function draw() {
   if (st.done) ui.fact.replaceChildren(...whyNodes(word));
   if (rating) rateBox(word);
   follow();
-  ui.clue.replaceChildren(el('b', {}, `${word.n} ${word.dir === 'H' ? '→' : '↓'} `), clueNode(word), ` (${word.cells.length})`);
+  ui.clue.replaceChildren(...[el('b', {}, `${word.n} ${word.dir === 'H' ? '→' : '↓'} `), dot(word), clueNode(word), ` (${word.cells.length})`].filter(Boolean));
   for (const k of z.words) {
     const b = ui.items[k.key], on = k === word;
     b.className = [on && 'on', k.cells.every(i => st.v[i]) && 'full'].filter(Boolean).join(' ');
@@ -206,7 +263,7 @@ function follow(center) {
   const by = (lo, hi, from, to) => (center || lo < from + edge || hi > to - edge ? (lo + hi - from - to) / 2 : 0);
   p.scrollLeft += by(b.left, b.right, a.left, a.right); p.scrollTop += by(b.top, b.bottom, a.top, a.bottom);
 }
-const keep = () => { save(stateKey(z), st); ui.full = isFull(z, st.v); draw(); };
+const keep = () => { save(stateKey(z), st); if (!load(seenKey(z.id), null)) save(seenKey(z.id), snap(z)); ui.full = isFull(z, st.v); draw(); };
 const go = k => { dir = k.dir; cur = k.cells.find(i => !st.v[i]) ?? k.cells[0]; draw(); };
 // Pagal nustatymą rodyklės peršoka užpildytus žodžius. Vertinant, išsprendus arba kai tuščių žodžių nebėra, sustoja ties kiekvienu.
 const step = d => {
@@ -219,6 +276,7 @@ const skipSetting = () => el('div', { className: 'rows' }, el('label', {}, el('s
 function settings() {
   const row = (t, d, f) => el('button', { type: 'button', on: { click: f } }, el('span', {}, el('b', {}, t), el('small', {}, d)), el('i', { 'aria-hidden': 'true' }, '›')), n = unsent().length;
   show('Nustatymai', el('h3', {}, 'Sprendimas'), skipSetting(),
+    el('h3', {}, 'Kai išspręstas kryžiažodis atnaujinamas'), updSetting(),
     el('h3', {}, 'Įvertinimai'), el('div', { className: 'rows' }, ...(n ? [row(`Siųsti naujus (${n})`, 'Visi dar neišsiųsti įvertinimai kartu', sendAll)] : []), row('Siųsti visus iš naujo', 'Jei „GitHub“ jų nepriėmė', resend)),
     el('h3', {}, 'Appsas'), el('div', { className: 'rows' }, row('Pasidalinti su kitais', 'Nuoroda veikia telefone, planšetėje ir kompiuteryje', () => share()), row('Perkelti eigą į kitą įrenginį', 'Išspręsti kryžiažodžiai ir įvertinimai', transfer)));
 }
@@ -265,6 +323,8 @@ function move(dr, dc) {
     cur = r * z.w + c; if (!wordAt(z, cur, dir)) dir = dir === 'H' ? 'V' : 'H'; return draw();
   }
 }
+addEventListener('keydown', e => { if (e.key === 'Tab') document.documentElement.classList.add('keys'); }, true);
+addEventListener('pointerdown', () => document.documentElement.classList.remove('keys'), true);
 addEventListener('keydown', e => {
   if (!z || dlg.open || e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.target.closest('input,textarea')) return;
@@ -304,7 +364,7 @@ function help() {
   const clear = b('Pradėti iš naujo', () => { if (!armed) { armed = true; clear.textContent = 'Tikrai ištrinti visas raides?'; return; } st = blank(); keep(); dlg.close(); });
   show('Pagalba', z.theme?.show && el('p', {}, `Spalvoti langeliai yra temos „${z.theme.title}“ užuomina.`), el('p', {}, '✱ ir pasviras tekstas reiškia žaismą: klausimo nereikia suprasti pažodžiui.'), el('p', {}, 'Patikrintos teisingos raidės tampa žalios ir užsirakina.'),
     el('div', { className: 'acts' }, b('Tikrinti žodį', () => check(word())), b('Tikrinti viską', () => check(all)),
-      b('Atskleisti raidę', () => reveal([cur])), b('Atskleisti žodį', () => reveal(word())), b('Atskleisti viską', () => reveal(all)), clear), el('h3', {}, 'Nustatymai'), skipSetting());
+      b('Atskleisti raidę', () => reveal([cur])), b('Atskleisti žodį', () => reveal(word())), b('Atskleisti viską', () => reveal(all)), clear, ui.chg.size > 0 && b('Kas pasikeitė', changes)), el('h3', {}, 'Nustatymai'), skipSetting());
 }
 const fbKey = () => `kz-fb:${z.id}`;
 /* Vertinimas: po vieną klausimą, o kryžiažodis su apibrauktu žodžiu lieka matomas. */

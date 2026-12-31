@@ -1,0 +1,90 @@
+{
+ "id": "midi-16",
+ "title": "Midi Nr. 7",
+ "color": "sea",
+ "grid": [
+  "PADĖKLAIS",
+  "I.U.O.G.Ū",
+  "L.ŠARKA.R",
+  "KRAUTUVEI",
+  "AUSKARAIS",
+  ".S.Š.J.N.",
+  "VIŠTIENAI",
+  ".J.A.R.M.",
+  "VAISTINES"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Kavinėje gėrimus prie staliukų padavėjai neša su ___",
+   "why": "Padėklą patogiau nešti ant delno, kai sunkiausios stiklinės stovi viduryje."
+  },
+  "V1": {
+   "t": "Spalva tarp juodos ir baltos",
+   "why": "Britai jos pavadinimą rašo „grey“, o amerikiečiai – „gray“.",
+   "src": "https://en.wikipedia.org/wiki/Grey"
+  },
+  "V2": {
+   "t": "Vonios kambario „lietus“",
+   "play": true,
+   "why": "Prancūzų „douche“ kilo iš italų „doccia“, o ši siejama su lotynų žodžiu, reiškiančiu vedimą.",
+   "src": "https://www.etymonline.com/word/douche"
+  },
+  "V3": {
+   "t": "Tradicinė indiška žaidimo ___ dažnai būna apskrita",
+   "why": "Tokios kortos vadinamos „ganjifa“ ir dažnai piešiamos ranka.",
+   "src": "https://en.wikipedia.org/wiki/Ganjifa"
+  },
+  "V4": {
+   "t": "Meksikos augalas, iš kurio gaminama tekila",
+   "why": "Dauguma jų rūšių pražysta tik kartą gyvenime, o paskui nunyksta.",
+   "src": "https://en.wikipedia.org/wiki/Agave"
+  },
+  "V5": {
+   "t": "Pieno gaminys, kurį vienas Italijos bankas priima kaip paskolos užstatą",
+   "why": "Bankas „Credito Emiliano“ sandėliuoja tūkstančius parmezano ritinių.",
+   "src": "https://en.wikipedia.org/wiki/Credito_Emiliano"
+  },
+  "H6": {
+   "t": "Juodai baltas paukštis, atpažįstantis save veidrodyje",
+   "why": "Tai parodė bandymai, o tokių gyvūnų žinoma nedaug. Kad šie paukščiai vagia blizgučius, mokslininkai kaip tik abejoja.",
+   "src": "https://en.wikipedia.org/wiki/Eurasian_magpie"
+  },
+  "V7": {
+   "t": "Pastato dalis, kurios numerį spaudžiame lifte",
+   "why": "Kai kuriuose viešbučiuose tryliktas praleidžiamas: po dvylikto iškart eina keturioliktas.",
+   "src": "https://en.wikipedia.org/wiki/Thirteenth_floor"
+  },
+  "V8": {
+   "t": "„Ačiū, ___! Siuntą atvežėte pačiu laiku“",
+   "why": "Žodis kilęs iš lotynų „currere“ – bėgti: kadaise žinias nešdavo bėgikai.",
+   "src": "https://www.etymonline.com/word/courier"
+  },
+  "H9": {
+   "t": "Kaimo ___ užsidarius, duonos tenka važiuoti į miestelį",
+   "why": "Tas pats, kas parduotuvė. Žodis kilęs iš „krauti“: joje sukrautos prekės."
+  },
+  "V10": {
+   "t": "Didžiausia pasaulio valstybė, turinti vienuolika laiko juostų",
+   "why": "Kai Kaliningrade vidurdienis, Kamčiatkoje jau vėlus vakaras.",
+   "src": "https://en.wikipedia.org/wiki/Time_in_Russia"
+  },
+  "V11": {
+   "t": "Kodėl mes ___ taip lėtai? Juk vėluojame!",
+   "why": "Tai veiksmažodžio „eiti“ esamojo laiko forma."
+  },
+  "H12": {
+   "t": "Pirštus puošiame žiedais, o ausis – ___",
+   "why": "Papuošalas pavadintas paprastai: tai, kas kabo ausyje."
+  },
+  "H13": {
+   "t": "Rausvas vidus tinka jautienos kepsniui, bet ne ___",
+   "why": "Paukštieną patariama iškepti taip, kad viduje būtų bent 74 °C: tada žūva salmonelės.",
+   "src": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  },
+  "H14": {
+   "t": "XIX amžiuje amerikiečiai atsigerti gazuoto vandens eidavo į ___",
+   "why": "Burbuliukai laikyti sveikais. Vienoje tokioje įstaigoje 1886 m. pradėta pardavinėti ir „Coca-Cola“.",
+   "src": "https://en.wikipedia.org/wiki/Soda_fountain"
+  }
+ }
+}

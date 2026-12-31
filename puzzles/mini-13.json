@@ -27,7 +27,9 @@
    "t": "Šimtoji metro dalis (santrumpa)"
   },
   "V3": {
-   "t": "Didelė dengta patalpa turgui arba gamyklos cechui"
+   "t": "Didelė dengta patalpa turgui arba gamyklos cechui",
+   "why": "Didelė, erdvi patalpa arba nuolatinė dengta prekyvietė. Žodis yra lietuvių kalbos žodyne, atėjęs iš vokiečių „Halle“. Todėl ir Vilniaus turgus vadinamas Halės turgumi.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Hale"
   },
   "V4": {
    "t": "Vieta, kur susitinka pirkėjai ir pardavėjai, ekonomistų kalba",
@@ -42,7 +44,8 @@
   "H6": {
    "t": "Ir gili sąmonės netektis, ir dujų debesis aplink kometos branduolį",
    "play": true,
-   "src": "https://en.wikipedia.org/wiki/Coma_(comet)"
+   "src": "https://en.wikipedia.org/wiki/Coma_(comet)",
+   "why": "Kometos „koma“ kilo iš graikiško žodžio, reiškiančio plaukus. Iš jo atsirado ir pats žodis „kometa“."
   },
   "H7": {
    "t": "Klasėje kabantis daiktas, kadaise gamintas iš skalūno – tamsaus akmens",
@@ -53,7 +56,9 @@
    "t": "Tu šiandien šventi, todėl ši dovana – ___"
   },
   "H9": {
-   "t": "Žemės juosta darže, kurioje eilėmis auga morkos"
+   "t": "Žemės juosta darže, kurioje eilėmis auga morkos",
+   "why": "Tas pats, kas lysvė. Įprastesnė forma dabar yra „lysvė“, bet „lysė“ senesnė: ji turi giminaitį net prūsų kalboje, „lyso“. Tarmėse vartojama ir forma „lysia“.",
+   "src": "https://etimologija.baltnexus.lt/?w=lys%C4%97"
   },
   "V10": {
    "t": "Vilnius ___ Lietuvos sostinė"
@@ -67,7 +72,9 @@
    "t": "Tada, ___ ateis pavasaris, pražys obelys"
   },
   "H13": {
-   "t": "Mūsų ___ prasidėjo maždaug prieš 2000 metų"
+   "t": "Mūsų ___ prasidėjo maždaug prieš 2000 metų",
+   "why": "Nulinių metų nebuvo: po 1 metų prieš mūsų erą iškart ėjo 1 mūsų eros metai.",
+   "src": "https://en.wikipedia.org/wiki/Year_zero"
   },
   "H14": {
    "t": "Žodžio „mažai“ priešingybė"
@@ -80,7 +87,9 @@
    "why": "Iš šio žodžio sudarytas ir žodis „tautosaka“: tai, ką žmonės pasakoja ir dainuoja."
   },
   "H16": {
-   "t": "Elektroninio laiško eilutė tarp gavėjo adreso ir teksto"
+   "t": "Elektroninio laiško eilutė tarp gavėjo adreso ir teksto",
+   "why": "Pirmąjį elektroninį laišką tarp dviejų kompiuterių 1971 m. išsiuntė Ray’us Tomlinsonas. Jis parinko ir ženklą @.",
+   "src": "https://en.wikipedia.org/wiki/Ray_Tomlinson"
   },
   "V17": {
    "t": "Šūksnis dėmesiui atkreipti: „___, palauk!“"

@@ -71,7 +71,9 @@
    "t": "Nuo kepamo pyrago kvepėjo ___ virtuvė"
   },
   "V14": {
-   "t": "Prabangus namas su sodu, dažnai prie jūros"
+   "t": "Prabangus namas su sodu, dažnai prie jūros",
+   "why": "Žodis atėjo iš lotynų kalbos: senovės Romoje taip vadintas namas už miesto.",
+   "src": "https://en.wikipedia.org/wiki/Roman_villa"
   },
   "V15": {
    "t": "Priešingų lošimo kauliuko sienelių akučių ___ visada yra septyni",
@@ -84,7 +86,9 @@
    "src": "https://en.wikipedia.org/wiki/Alibi"
   },
   "V17": {
-   "t": "Nata, pagal kurią prieš koncertą derinamas orkestras"
+   "t": "Nata, pagal kurią prieš koncertą derinamas orkestras",
+   "why": "Orkestrai derinasi pagal šią natą: standartinis jos dažnis yra 440 hercų.",
+   "src": "https://en.wikipedia.org/wiki/A440_(pitch_standard)"
   },
   "H18": {
    "t": "Ačiū ___ dovaną!"

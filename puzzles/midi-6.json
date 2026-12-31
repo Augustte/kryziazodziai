@@ -3,7 +3,8 @@
  "title": "Midi",
  "color": "brick",
  "theme": {
-  "art": "flag", "title": "Čia Lietuva",
+  "art": "flag",
+  "title": "Čia Lietuva",
   "text": "Nusidažė žodžiai iš Lietuvos: Utena, Kaunas, litas, pirtis ir daina.",
   "colors": {
    "H8": [
@@ -81,7 +82,9 @@
    "t": "Trečioji gamos nata"
   },
   "H23": {
-   "t": "Aštrus įrankis, kurio, pasak patarlės, maiše nepaslėpsi"
+   "t": "Aštrus įrankis, kurio, pasak patarlės, maiše nepaslėpsi",
+   "why": "Smailus metalinis įrankis su kotu. Taip pat vadinamas ir ežio spyglys.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Yla"
   },
   "H24": {
    "t": "Miestas, tarpukariu buvęs laikinąja sostine",
@@ -120,7 +123,9 @@
    "why": "Mažybinė žodžio „teta“ forma."
   },
   "V6": {
-   "t": "Mergina šnekamojoje kalboje"
+   "t": "Mergina šnekamojoje kalboje",
+   "why": "Taip vadinama ir mylimoji, ir korta su moters atvaizdu, dama.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Pana"
   },
   "V9": {
    "t": "Paštininkas ___ laiškus"

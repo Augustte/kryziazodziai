@@ -3,7 +3,8 @@
  "title": "Midi",
  "color": "night",
  "theme": {
-  "art": "note", "title": "Ša, koncertas!",
+  "art": "note",
+  "title": "Ša, koncertas!",
   "text": "Nusidažė penki muzikos žodžiai: gama, sonata, opera, gitara ir arfa.",
   "colors": {
    "H15": [
@@ -41,7 +42,8 @@
   },
   "V1": {
    "t": "Įsivaizduojama linija, apie kurią sukasi Žemė",
-   "src": "https://en.wikipedia.org/wiki/Axial_tilt"
+   "src": "https://en.wikipedia.org/wiki/Axial_tilt",
+   "why": "Ji pasvirusi maždaug 23,4 laipsnio, todėl Žemėje keičiasi metų laikai."
   },
   "V2": {
    "t": "Kas ten slepiasi ___ durų?"
@@ -58,7 +60,8 @@
   },
   "V4": {
    "t": "Jupiterio Didžioji raudonoji ___ yra audra, platesnė už visą Žemę",
-   "src": "https://en.wikipedia.org/wiki/Great_Red_Spot"
+   "src": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+   "why": "Tai didžiausia tokia audra Saulės sistemoje, vėjas joje siekia beveik 500 km/h. Nuolat ji stebima nuo 1878 m."
   },
   "V5": {
    "t": "Policijos skyrius, į kurį atvedamas sulaikytas vagis",
@@ -73,13 +76,16 @@
    "t": "Danga, dėl kurios futbolo aikštė yra žalia"
   },
   "V8": {
-   "t": "Nata, pagal kurią derinamos stygos"
+   "t": "Nata, pagal kurią derinamos stygos",
+   "why": "Orkestrai derinasi pagal šią natą: standartinis jos dažnis yra 440 hercų.",
+   "src": "https://en.wikipedia.org/wiki/A440_(pitch_standard)"
   },
   "H9": {
    "t": "Vaikas iššoko ___ lovos"
   },
   "V10": {
-   "t": "Aštrus sudužusio stiklo gabalas"
+   "t": "Aštrus sudužusio stiklo gabalas",
+   "why": "Kitas šio daikto pavadinimas – dužena."
   },
   "H11": {
    "t": "Per karantiną daug kas dirbo savo ___, o ne biure",
@@ -116,7 +122,8 @@
   },
   "H18": {
    "t": "Neringos gyvenvietė, kurioje vasarojo rašytojas Thomas Mannas",
-   "src": "https://en.wikipedia.org/wiki/Nida,_Lithuania"
+   "src": "https://en.wikipedia.org/wiki/Thomas_Mann",
+   "why": "Čia jis leido 1930–1932 m. vasaras ir rašė romaną „Juozapas ir jo broliai“."
   },
   "V19": {
    "t": "Nagai ir plaukai ___ visą gyvenimą"
@@ -126,7 +133,8 @@
   },
   "V21": {
    "t": "Instrumentas, turintis 47 stygas ir 7 pedalus",
-   "src": "https://en.wikipedia.org/wiki/Pedal_harp"
+   "src": "https://en.wikipedia.org/wiki/Pedal_harp",
+   "why": "Oktavoje ji turi po septynias stygas. Pedalais kojos pakeičia stygų aukštį, todėl groja ir rankos, ir kojos."
   },
   "H22": {
    "t": "Euras, doleris ir jena – kiekvienas jų yra ___",
@@ -140,7 +148,8 @@
   },
   "H25": {
    "t": "Sakartvelo miestas, kuriame gimė Stalinas",
-   "src": "https://en.wikipedia.org/wiki/Gori,_Georgia"
+   "src": "https://en.wikipedia.org/wiki/Gori,_Georgia",
+   "why": "Miesto pavadinimas kilo iš gruziniško žodžio „gora“, reiškiančio kalvą."
   },
   "V26": {
    "t": "Druska ___ pipirai"

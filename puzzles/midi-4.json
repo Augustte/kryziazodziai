@@ -3,7 +3,8 @@
  "title": "Midi",
  "color": "leaf",
  "theme": {
-  "art": "hills", "title": "Po atviru dangumi",
+  "art": "hills",
+  "title": "Po atviru dangumi",
   "text": "Nusidažė tai, ką rasi išėjęs į lauką: uola, rasa, taiga, elniai ir rožė.",
   "colors": {
    "H12": [
@@ -90,7 +91,8 @@
   },
   "H12": {
    "t": "Uluru Australijoje – milžiniška raudona ___",
-   "src": "https://en.wikipedia.org/wiki/Uluru"
+   "src": "https://en.wikipedia.org/wiki/Uluru",
+   "why": "Tai vientisas smiltainio luitas beveik pačiame Australijos viduryje."
   },
   "V12": {
    "t": "Zyziantis vabzdys, kurio tik patelės geria kraują",
@@ -124,7 +126,8 @@
    "t": "___ veiksi šį vakarą?"
   },
   "V18": {
-   "t": "Krepšio arba puodelio rankenėlė"
+   "t": "Krepšio arba puodelio rankenėlė",
+   "why": "Tai puodelio, krepšio ar kito indo rankenėlė."
   },
   "H19": {
    "t": "Kruša padarė daug ___ daržams",

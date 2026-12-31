@@ -49,7 +49,9 @@
    "t": "Knygą pasiėmiau ___ bibliotekos"
   },
   "H8": {
-   "t": "Liaudiškai – šuo"
+   "t": "Liaudiškai – šuo",
+   "why": "Tas pats, kas „šuo“: žodynas nuo „šuvos“ nukreipia į „šuo“.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Suva"
   },
   "H9": {
    "t": "Gamos nata tarp fa ir la"

@@ -16,7 +16,9 @@
  ],
  "clues": {
   "H1": {
-   "t": "Kainozojaus ___ – žinduolių laikai, kurie tęsiasi iki šiol"
+   "t": "Kainozojaus ___ – žinduolių laikai, kurie tęsiasi iki šiol",
+   "why": "Ji prasidėjo prieš 66 mln. metų, kai išnyko dinozaurai. Ankstesnės buvo paleozojus ir mezozojus.",
+   "src": "https://en.wikipedia.org/wiki/Cenozoic"
   },
   "V1": {
    "t": "Aš esu, tu ___, jis yra"
@@ -38,7 +40,9 @@
    "src": "https://en.wikipedia.org/wiki/Dress_shirt"
   },
   "V5": {
-   "t": "Skaičius, apytiksliai lygus 3,14"
+   "t": "Skaičius, apytiksliai lygus 3,14",
+   "why": "Tai apskritimo ilgio ir skersmens santykis. Jo skaitmenys po kablelio niekada nesibaigia ir nesikartoja ta pačia tvarka.",
+   "src": "https://en.wikipedia.org/wiki/Pi"
   },
   "V6": {
    "t": "Siauras vandens srautas, kurį miške kartais gali peršokti",
@@ -54,7 +58,8 @@
    "why": "Prieveiksmis: kada? Šio žodžio šaknis ta pati kaip ir žodžio „senas“."
   },
   "H9": {
-   "t": "Moteris, vadovaujanti miesto savivaldybei"
+   "t": "Moteris, vadovaujanti miesto savivaldybei",
+   "why": "Moteriškos giminės žodis: vyras yra meras, moteris – merė."
   },
   "V9": {
    "t": "Vegetaras nevalgo ___",
@@ -88,7 +93,9 @@
    "why": "Prasmė: geriau mažiau, bet geriau."
   },
   "H14": {
-   "t": "Ilgas tvirtas rąstas ar plieninis profilis, laikantis lubas"
+   "t": "Ilgas tvirtas rąstas ar plieninis profilis, laikantis lubas",
+   "why": "Rąstas, jungiantis sienas, stulpus ar tilto grindis. Apie kvaištelėjusį žmogų sakoma, kad jam „sija galvoje palūžo“.",
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Sija"
   },
   "V15": {
    "t": "Mama švenčia gimtadienį, todėl nešu ___ gėlių"
@@ -127,7 +134,9 @@
    "src": "https://en.wikipedia.org/wiki/Sphagnum"
   },
   "V22": {
-   "t": "Tarptautinė vienetų sistema, kuriai priklauso metras (santrumpa)"
+   "t": "Tarptautinė vienetų sistema, kuriai priklauso metras (santrumpa)",
+   "why": "Santrumpa kilo iš prancūziško pavadinimo „Système international“.",
+   "src": "https://en.wikipedia.org/wiki/International_System_of_Units"
   },
   "V23": {
    "t": "„Taip“ priešingybė"

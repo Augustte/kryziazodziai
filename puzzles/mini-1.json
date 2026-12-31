@@ -38,7 +38,9 @@
    "src": "https://en.wikipedia.org/wiki/Salary"
   },
   "V5": {
-   "t": "Santrumpa sistemos, kuriai priklauso metras ir kilogramas"
+   "t": "Santrumpa sistemos, kuriai priklauso metras ir kilogramas",
+   "why": "Santrumpa kilo iš prancūziško pavadinimo „Système international“.",
+   "src": "https://en.wikipedia.org/wiki/International_System_of_Units"
   },
   "H6": {
    "t": "Jis nestovi ir nesėdi, o ___"
@@ -98,7 +100,8 @@
    "t": "Šeštoji gamos nata"
   },
   "H17": {
-   "t": "Puodelio dalis, už kurios jį laikai"
+   "t": "Puodelio dalis, už kurios jį laikai",
+   "why": "Tai puodelio, krepšio ar kito indo rankenėlė."
   },
   "H18": {
    "t": "Upės guolis arba plūgo išverstas griovelis lauke",

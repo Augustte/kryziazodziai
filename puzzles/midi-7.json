@@ -3,7 +3,8 @@
  "title": "Midi",
  "color": "sea",
  "theme": {
-  "art": "bulb", "title": "Kas tai sugalvojo?",
+  "art": "bulb",
+  "title": "Kas tai sugalvojo?",
   "text": "Nusidažė žmonių išradimai: ratas, burė ir vinis. O Danija nusidažė dėl LEGO kaladėlių.",
   "colors": {
    "H23": [
@@ -127,7 +128,8 @@
   },
   "V20": {
    "t": "Kitas erelio pavadinimas, keturių raidžių",
-   "src": "https://en.wiktionary.org/wiki/aras"
+   "src": "https://www.lietuviuzodynas.lt/zodynas/Aras",
+   "why": "Žodis turi dvi reikšmes: erelis ir žemės ploto matas, lygus 100 kvadratinių metrų."
   },
   "H21": {
    "t": "Spėk, ___ šiandien atėjo!"

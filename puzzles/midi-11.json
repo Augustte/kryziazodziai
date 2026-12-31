@@ -16,7 +16,9 @@
  ],
  "clues": {
   "H1": {
-   "t": "Dinozaurų laikai – mezozojaus ___"
+   "t": "Dinozaurų laikai – mezozojaus ___",
+   "why": "Mezozojaus era prasidėjo maždaug prieš 252 mln. metų, o baigėsi prieš 66 mln. metų, kai išnyko dinozaurai.",
+   "src": "https://australian.museum/learn/dinosaurs/mesozoic-era/"
   },
   "V1": {
    "t": "Aš ___, tu esi, jis yra"
@@ -108,7 +110,9 @@
    "why": "Šaltinuką ar striukę galima išversti taip, kad jis atsidurtų lauke."
   },
   "V17": {
-   "t": "Leidimas atvykti į svetimą šalį, klijuojamas arba spaudžiamas į pasą"
+   "t": "Leidimas atvykti į svetimą šalį, klijuojamas arba spaudžiamas į pasą",
+   "why": "Lotyniškai „charta visa“ – patikrintas dokumentas. Dar XX a. pradžioje daug kur Europoje buvo galima keliauti ir be paso.",
+   "src": "https://en.wikipedia.org/wiki/Travel_visa"
   },
   "V18": {
    "t": "Ką ___ katė? Miega"

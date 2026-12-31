@@ -1,0 +1,93 @@
+{
+ "id": "mini-13",
+ "title": "Mini Nr. 9",
+ "color": "sea",
+ "grid": [
+  "S.CHORAS",
+  "KOMA.I.R",
+  "E..LENTA",
+  "LYSĖ.KAI",
+  "ERA.DAUG",
+  "TAUTA..T",
+  "A.N.TEMA",
+  "STALAI.S"
+ ],
+ "clues": {
+  "V1": {
+   "t": "Naujagimio jame apie 270 kaulų, o suaugusiojo – 206",
+   "why": "Kaulų nedingsta: augant dalis jų suauga į vieną.",
+   "src": "https://en.wikipedia.org/wiki/Human_skeleton"
+  },
+  "H2": {
+   "t": "Dainininkų kolektyvas, kurio narių širdys dainuojant ima greitėti ir lėtėti kartu",
+   "why": "Švedijos mokslininkai tai išmatavo 2013 m. Dainuojant visi kvėpuoja kartu, o širdies ritmas prisitaiko prie kvėpavimo.",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3705176"
+  },
+  "V2": {
+   "t": "Šimtoji metro dalis (santrumpa)"
+  },
+  "V3": {
+   "t": "Didelė dengta patalpa turgui arba gamyklos cechui"
+  },
+  "V4": {
+   "t": "Vieta, kur susitinka pirkėjai ir pardavėjai, ekonomistų kalba",
+   "why": "Kai prekės trūksta, o norinčių daug, kaina joje paprastai kyla.",
+   "src": "https://en.wikipedia.org/wiki/Supply_and_demand"
+  },
+  "V5": {
+   "t": "Besisukanti laivo dalis, kuri stumia jį pirmyn",
+   "why": "Archimedo vardu pavadintas įrenginys su tokia pat detale vandenį kelia aukštyn jau daugiau nei 2000 metų.",
+   "src": "https://en.wikipedia.org/wiki/Archimedes'_screw"
+  },
+  "H6": {
+   "t": "Ir gili sąmonės netektis, ir dujų debesis aplink kometos branduolį",
+   "play": true,
+   "src": "https://en.wikipedia.org/wiki/Coma_(comet)"
+  },
+  "H7": {
+   "t": "Klasėje kabantis daiktas, kadaise gamintas iš skalūno – tamsaus akmens",
+   "why": "Žaliai emaliuotos plieninės Amerikos mokyklose paplito tik apie 1950-uosius.",
+   "src": "https://en.wikipedia.org/wiki/Blackboard"
+  },
+  "V8": {
+   "t": "Tu šiandien šventi, todėl ši dovana – ___"
+  },
+  "H9": {
+   "t": "Žemės juosta darže, kurioje eilėmis auga morkos"
+  },
+  "V10": {
+   "t": "Vilnius ___ Lietuvos sostinė"
+  },
+  "V11": {
+   "t": "Iš suomių kalbos po pasaulį pasklidęs karštos pirties pavadinimas",
+   "why": "Suomijoje pirčių yra bent 2 milijonai, o gyventojų – apie 5,5 milijono. Išeina po vieną maždaug kiekvienai šeimai.",
+   "src": "https://en.wikipedia.org/wiki/Sauna"
+  },
+  "H12": {
+   "t": "Tada, ___ ateis pavasaris, pražys obelys"
+  },
+  "H13": {
+   "t": "Mūsų ___ prasidėjo maždaug prieš 2000 metų"
+  },
+  "H14": {
+   "t": "Žodžio „mažai“ priešingybė"
+  },
+  "V14": {
+   "t": "Vasario 16-oji, pavyzdžiui"
+  },
+  "H15": {
+   "t": "Lietuviai, latviai arba estai",
+   "why": "Iš šio žodžio sudarytas ir žodis „tautosaka“: tai, ką žmonės pasakoja ir dainuoja."
+  },
+  "H16": {
+   "t": "Elektroninio laiško eilutė tarp gavėjo adreso ir teksto"
+  },
+  "V17": {
+   "t": "Šūksnis dėmesiui atkreipti: „___, palauk!“"
+  },
+  "H18": {
+   "t": "Baldai, prie kurių kavinėje sėdame ant kėdžių",
+   "why": "Vestuvėms jie sustumiami į vieną ilgą eilę."
+  }
+ }
+}

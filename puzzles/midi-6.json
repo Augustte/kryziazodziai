@@ -4,150 +4,159 @@
  "color": "brick",
  "theme": {
   "title": "Čia Lietuva",
-  "text": "Nusidažė žodžiai iš Lietuvos: trispalvė, juosta, skudučiai, ripka, litas, dvaras, linai, rugiai ir Venta. O „Antis“ pasislėpė prie paukščių.",
+  "text": "Nusidažė žodžiai iš Lietuvos: Utena, Kaunas, litas, pirtis ir daina.",
   "colors": {
-   "V6": [
-    "m"
-   ],
-   "V12": [
-    "m"
-   ],
-   "H1": [
-    "m"
-   ],
    "H8": [
     "m"
    ],
-   "H9": [
+   "H24": [
     "m"
    ],
-   "V3": [
+   "H20": [
     "m"
    ],
-   "V14": [
+   "H10": [
     "m"
    ],
-   "H15": [
-    "m"
-   ],
-   "H18": [
+   "H25": [
     "m"
    ]
   }
  },
  "grid": [
-  ".SKUDUČIAI.",
-  "T.U.V.I.N.A",
-  "RIPKA.LITAS",
-  "I.R.R.Ė.I.P",
-  "SVARAS.ŪSAI",
-  "P...S.J...R",
-  "AULA.RUGIAI",
-  "L.I.N.O.K.N",
-  "VENTA.SLOGA",
-  "Ė.A.T.T.N.S",
-  ".HIMALAJAI."
+  "SPALIS.T.P",
+  "AR.Y.UTENA",
+  "PIRTIS.TEN",
+  "NE.I.KRUŠA",
+  "Ą.M.VIELA.",
+  ".POLIS.Ė.B",
+  "LITAS.J.MI",
+  "YLA.KAUNAS",
+  "DAINA.D.TA",
+  "I.S.SAULĖS"
  ],
  "clues": {
   "H1": {
-   "t": "Lietuvių pučiamieji: vienas vamzdelis – vienas garsas",
-   "why": "Melodiją galima sugroti tik kartu: kiekvienas žmogus pučia savo vamzdelius savo laiku.",
-   "src": "https://www.vle.lt/straipsnis/skuduciai/"
+   "t": "Mėnuo, kurio vardas kilo iš linų apdirbimo",
+   "why": "Minant ir brukant linus nubyra stiebelių šukės, vadinamos spaliais. Šis darbas kaip tik tekdavo rudeniui.",
+   "src": "https://www.vle.lt/straipsnis/spalis/"
+  },
+  "V1": {
+   "t": "Pabudusi bandžiau prisiminti keistą ___",
+   "why": "Galininkas: ką? Dauguma jų pasimiršta per kelias minutes."
   },
   "V2": {
-   "t": "Dykumų gyvūno „sandėliukas“, kuriame laikomas ne vanduo, o riebalai",
-   "why": "Riebalai čia – maisto atsarga kelionei. Kai ji išeikvojama, kupra sumažėja ir nusvyra į šoną, o pailsėjus vėl atsistato.",
-   "src": "https://www.livescience.com/32366-why-do-camels-have-humps.html"
+   "t": "Susitikime ___ fontano"
   },
   "V3": {
-   "t": "Ponų sodyba su rūmais ir parku",
-   "why": "Pakruojo dvare per Kruojos upę eina arkinis tiltas-užtvanka iš tašyto dolomito. Kito tokio vėlyvojo klasicizmo statinio Lietuvoje nėra.",
-   "src": "https://pakruojo-dvaras.lt/en/apie-dvara/manor-architecture/"
+   "t": "Vakare nustojo ___, ir danguje pasirodė vaivorykštė"
   },
   "V4": {
-   "t": "Šalis, kurios ilgis – apie 4300 km, o plotis – vidutiniškai tik apie 175 km",
-   "why": "Šiaurėje yra viena sausiausių pasaulio dykumų, o pietuose – ledynai ir pingvinai.",
-   "src": "https://en.wikipedia.org/wiki/Chile"
+   "t": "Šiurkštokas žodis nenaudėliui",
+   "why": "Žodis barančiam, bet ne pats piktasis."
   },
   "V5": {
-   "t": "Paukštis, laikraščio melas ir Algirdo Kaušpėdo roko grupė",
-   "why": "Grupė 1987 m. garsėjo „Roko maršuose per Lietuvą“ ir šaipėsi iš sovietinės tvarkos.",
-   "src": "https://en.wikipedia.org/wiki/Roko_mar%C5%A1as"
+   "t": "Taip meiliai vadinama mamos sesuo",
+   "why": "Mažybinė žodžio „teta“ forma."
   },
   "V6": {
-   "t": "Vėliava, kuri 1988 m. spalio 7 d. vėl iškelta Gedimino pilies bokšte",
-   "why": "Sovietmečiu už ją grėsė kalėjimas. Dabartines spalvas 1918 m. parinko Jonas Basanavičius, Tadas Daugirdas ir Antanas Žmuidzinavičius.",
-   "src": "https://en.wikipedia.org/wiki/Flag_of_Lithuania"
+   "t": "Mergina šnekamojoje kalboje"
   },
-  "V7": {
-   "t": "Vaistas, kurio istorija prasidėjo nuo gluosnio žievės",
-   "why": "Ja skausmą malšino jau senovėje. 1897 m. „Bayer“ chemikas pagamino medžiagą, kuri mažiau erzina skrandį.",
-   "src": "https://en.wikipedia.org/wiki/Aspirin"
+  "H7": {
+   "t": "„___ dar toli?“ – vis klausia vaikai automobilyje"
   },
   "H8": {
-   "t": "Senovinio kaimo žaidimo diskas, kurį vyrai gainiojo lazdomis",
-   "why": "Iš šio žaidimo kilo sportas ritinis. Diskas seniau būdavo beržinis arba ąžuolinis, apkaustytas, o dabar – kietos gumos.",
-   "src": "https://www.vle.lt/straipsnis/ritinis/"
+   "t": "Aukštaitijos miestas, garsus alumi ir trikotažu",
+   "why": "Tai vienas seniausių Lietuvos miestų: rašytiniuose šaltiniuose paminėtas 1261 m."
   },
-  "H9": {
-   "t": "Senas pinigas, kurį Lietuvos bankas vis dar iškeičia į eurus",
-   "why": "Kursas nesikeičia: 3,4528 už eurą. Keičiama neribotą laiką ir nemokamai.",
-   "src": "https://www.lb.lt/lt/litu-keitimas-i-eurus"
+  "V9": {
+   "t": "Paštininkas ___ laiškus"
   },
   "H10": {
-   "t": "Britų pinigas ir beveik pusė kilogramo",
-   "why": "Kadaise jis ir reiškė tokio svorio sidabrą. Kaip svorio matas jis lygus maždaug 454 gramams.",
-   "src": "https://en.wikipedia.org/wiki/Pound_sterling"
+   "t": "Patalpa, kurioje garinamasi ir vanojamasi beržine vanta",
+   "why": "Karštyje kraujas suteka į odą. Po to šokama į ežerą arba sniegą."
   },
   "H11": {
-   "t": "Manoma, kad katei jie padeda nuspręsti, ar ji tilps pro plyšį",
-   "why": "Jie maždaug tokio pločio kaip kūnas. Kad katė jais matuoja plyšius, kol kas tik spėjama, bet žiurkės ūsais angos plotį tikrai įvertina.",
-   "src": "https://en.wikipedia.org/wiki/Whiskers"
+   "t": "Žodžio „čia“ priešingybė"
   },
-  "V12": {
-   "t": "Lietuviška austa dovana, kuria perrišami svečiai",
-   "why": "Puošnios juostos dovanojamos garbingiems svečiams ir jubiliatams. Seniau per vestuves jas jaunoji dalydavo piršliui, kviesliui ir giminėms.",
-   "src": "https://www.vle.lt/straipsnis/juosta/"
+  "H12": {
+   "t": "Žodžio „taip“ priešingybė"
   },
   "H13": {
-   "t": "Iškilminga universiteto salė, kurioje teikiami diplomai",
-   "why": "Senovės Graikijoje taip vadintas vidinis namo kiemas, kuriame rinkdavosi šeima.",
-   "src": "https://www.vle.lt/straipsnis/aula/"
+   "t": "Krituliai, galintys išmušti šiltnamio stiklus",
+   "why": "Ledo gabaliukai auga debesyje, kol oro srovės juos išlaiko. Didžiausias JAV rastas gabalas buvo 20 centimetrų skersmens.",
+   "src": "https://en.wikipedia.org/wiki/Hail"
   },
   "V14": {
-   "t": "Augalai, kurie rytais žydi mėlynai, o vėliau tampa drobe",
-   "why": "Nauji žiedai išsiskleidžia anksti ryte, o žiedlapiai dažniausiai nubyra jau iki vidurdienio. Iš stiebų pluošto audžiama drobė.",
-   "src": "https://archive.flaxcouncil.ca/wp-content/uploads/2015/02/FCOC-growers-guide-Chapter-4-Growth-and-Development.pdf"
+   "t": "Antroji gamos nata"
   },
-  "H15": {
-   "t": "Javai, kurie iš pradžių buvo piktžolė kviečių laukuose, o dabar iš jų kepama juoda duona",
-   "why": "Ravėtojai palikdavo tik į kviečius panašius daigus, tad piktžolė pati pamažu tapo javu.",
-   "src": "https://en.wikipedia.org/wiki/Vavilovian_mimicry"
+  "V15": {
+   "t": "Visi dėl jo jaudinasi, o jam nė ___",
+   "why": "Taip sakome, kai kam nors visai nerūpi."
+  },
+  "H16": {
+   "t": "Plonas metalinis siūlas, iš kurio pinami tvorų tinklai",
+   "why": "Ji gaminama traukiant metalo strypą pro vis mažesnes skyles.",
+   "src": "https://en.wikipedia.org/wiki/Wire"
   },
   "V16": {
-   "t": "Šventas paveikslas arba piešinėlis kompiuterio ekrane",
-   "why": "Graikiškai šis žodis tiesiog reiškia atvaizdą.",
-   "src": "https://en.wikipedia.org/wiki/Icon"
+   "t": "„___ arba nieko!“",
+   "why": "Taip sakoma, kai rizikuojama viskuo ir vidurio nėra."
+  },
+  "H17": {
+   "t": "Ir draudimo dokumentas, ir į žemę įkaltas stulpas",
+   "play": true,
+   "why": "Tai du skirtingi žodžiai, tik atsitiktinai sutapę. Ant tokių stulpų, sukaltų į dumblą, stovi visa Venecija.",
+   "src": "https://en.wikipedia.org/wiki/Venice"
   },
   "V17": {
-   "t": "Garso ženklas penklinėje",
-   "why": "Vardus „re“, „mi“, „fa“, „sol“ ir „la“ prieš tūkstantį metų sugalvojo vienuolis Gvidas iš Areco: tai lotyniško himno eilučių pradžios.",
-   "src": "https://en.wikipedia.org/wiki/Guido_of_Arezzo"
+   "t": "Padavėjas ___ kavą į puodelį"
   },
-  "H18": {
-   "t": "Lietuvoje prasidedanti upė, kurios krioklys Latvijoje – plačiausias Europoje",
-   "why": "Kuldygoje krioklio plotis siekia apie 249 metrus, o aukštis – vos porą. Pavasarį per jį šokinėja žuvys.",
-   "src": "https://en.wikipedia.org/wiki/Venta_Rapid"
+  "V18": {
+   "t": "Šeštoji gamos nata"
   },
-  "H19": {
-   "t": "Liga: gydoma praeina per savaitę, o negydoma – per septynias dienas",
-   "why": "Ją gali sukelti daugiau nei 200 virusų, todėl vienų visiems tinkančių skiepų nėra.",
-   "src": "https://en.wikipedia.org/wiki/Common_cold"
+  "V19": {
+   "t": "Atlikėjo dovana koncerto pabaigoje, kai publika nesiliauja ploti",
+   "why": "Lotyniškai „bis“ reiškia „du kartus“: taip šaukdami klausytojai prašo pakartoti.",
+   "src": "https://en.wikipedia.org/wiki/Encore"
   },
   "H20": {
-   "t": "Aukščiausi pasaulio kalnai, kurie vis dar po truputį auga",
-   "why": "Indijos plokštė tebesispaudžia į Aziją, todėl kalnai per metus kyla keliais milimetrais, o kai kur ir centimetru. Everesto viršūnės klintyje randama jūros gyvūnų liekanų.",
-   "src": "https://montana.edu/everest/facts/summit-limestone.html"
+   "t": "Lietuvos pinigas, kurį 2015 m. pakeitė euras",
+   "why": "Už vieną eurą reikėjo atiduoti 3,4528 lito.",
+   "src": "https://en.wikipedia.org/wiki/Lithuanian_litas"
+  },
+  "V20": {
+   "t": "Šuo šeimininką ___ iki pat vartų"
+  },
+  "V21": {
+   "t": "Ar ___ su broliu ateisite vakarienės?"
+  },
+  "H22": {
+   "t": "Trečioji gamos nata"
+  },
+  "V22": {
+   "t": "Liudytojas viską ___ savo akimis"
+  },
+  "H23": {
+   "t": "Aštrus įrankis, kurio, pasak patarlės, maiše nepaslėpsi"
+  },
+  "H24": {
+   "t": "Miestas, tarpukariu buvęs laikinąja sostine",
+   "why": "Tuo metu čia pastatyta tiek modernių namų, kad 2023 m. jie įtraukti į UNESCO paveldo sąrašą.",
+   "src": "https://en.wikipedia.org/wiki/Kaunas"
+  },
+  "H25": {
+   "t": "Liaudies ___ „Ant kalno mūrai“",
+   "why": "Dainų ir šokių šventės Lietuvoje, Latvijoje ir Estijoje yra UNESCO nematerialaus paveldo sąraše.",
+   "src": "https://en.wikipedia.org/wiki/Baltic_song_festivals"
+  },
+  "H26": {
+   "t": "Man reikia kitos knygos, čia ne ___"
+  },
+  "H27": {
+   "t": "___ šviesa Žemę pasiekia maždaug per aštuonias minutes",
+   "why": "Kilmininkas: ko? Taigi danguje visada matome praeitį.",
+   "src": "https://en.wikipedia.org/wiki/Sunlight"
   }
  }
 }

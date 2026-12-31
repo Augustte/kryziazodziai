@@ -24,8 +24,8 @@
    "src": "https://www.mentalfloss.com/article/51993/why-are-potato-chip-bags-always-half-empty"
   },
   "H7": {
-   "t": "Pamėklė. Vieną tokią laboratorijoje „sukūrė“ negirdimas ventiliatoriaus garsas",
-   "why": "Inžinierius Vicas Tandy akies krašteliu matė pilką figūrą, kol rado kaltininką: naują ventiliatorių. Jis padarė išvadą, kad labai žemas, ausiai negirdimas garsas gali sukelti nerimą ir regėjimus.",
+   "t": "Kitaip tariant, vaiduoklis",
+   "why": "Vieną tokią laboratorijoje „sukūrė“ ventiliatorius. Inžinierius Vicas Tandy akies krašteliu matė pilką figūrą, kol suprato, kad kaltas labai žemas, ausiai negirdimas jo garsas.",
    "src": "https://en.wikipedia.org/wiki/Vic_Tandy"
   },
   "H8": {
@@ -39,7 +39,7 @@
    "src": "https://www.smithsonianmag.com/science-nature/human-genome-recovered-5700-year-old-chewing-gum-180973801/"
   },
   "H10": {
-   "t": "Statinys, per kurį kareiviai tyčia eina ne į koją, kad jo neįsiūbuotų",
+   "t": "Statinys, per kurį kareiviai tyčia nežygiuoja koja kojon, kad jo neįsiūbuotų",
    "why": "1831 m. Anglijoje statinys įsiūbavo ir įgriuvo, kai juo koja į koją žygiavo 74 kareiviai. Visi liko gyvi, o armija po to įsakė tokiose vietose eiti ne į taktą.",
    "src": "https://en.wikipedia.org/wiki/Broughton_Suspension_Bridge"
   },
@@ -49,7 +49,7 @@
    "src": "https://cloudflare.com/learning/ssl/lava-lamp-encryption"
   },
   "H12": {
-   "t": "Skrendant lėktuvu sūrus ir saldus ___ jaučiamas silpniau",
+   "t": "Skrendant lėktuvu saldus ___ jaučiamas silpniau",
    "why": "Taip yra dėl mažesnio oro slėgio ir variklių triukšmo. Sodrus pomidorų sulčių skonis triukšme kaip tik sustiprėja, todėl lėktuvuose jas taip mėgsta.",
    "src": "https://news.cornell.edu/node/284419"
   },
@@ -59,9 +59,9 @@
    "src": "https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/"
   },
   "V2": {
-   "t": "Lipniojo ___ istorija prasidėjo nuo klijų, kurie laikė per silpnai",
-   "why": "Klijai sukurti 1968 m. Vėliau kolega jais priklijavo žymeklius giesmyne, kad atsistojus giedoti jie neiškristų, ir taip rado, kam jie tinka.",
-   "src": "https://lemelson.mit.edu/resources/art-fry-spencer-silver"
+   "t": "Butelyje į jūrą įmesto ___ niekas nerado net 131 metus",
+   "why": "1886 m. jį iš laivo „Paula“ išmetė vokiečiai, tyrę vandenyno sroves. 2018 m. butelį Australijos paplūdimyje rado moteris, rinkusi šiukšles.",
+   "src": "https://www.guinnessworldrecords.com/news/2018/3/worlds-oldest-message-in-a-bottle-confirmed-132-years-after-being-thrown-overb-517329"
   },
   "V3": {
    "t": "Kas lieka iš ilgos kalbos, kai išmeti viską, kas nesvarbu",
@@ -69,14 +69,14 @@
    "src": "https://quoteinvestigator.com/2012/04/28/shorter-letter/"
   },
   "V4": {
-   "t": "Dykumos milžinas, kurio pirmoji „ranka“ dažnai išauga tik po 50 metų",
-   "why": "Taip auga saguaras, milžinas iš vesternų. Pirmuosius aštuonerius metus jis paūgėja vos po kelis centimetrus per metus, bet gali išgyventi daugiau nei 150 metų.",
-   "src": "https://www.nps.gov/sagu/learn/nature/how-saguaros-grow.htm"
+   "t": "Dykumos augalas, kartais užaugantis aukštesnis už trijų aukštų namą",
+   "why": "Iki 12 metrų užauga saguarai, matyti vesternuose. Pirmoji „ranka“ jiems dažnai išdygsta tik po 50 metų, o gyventi jie gali daugiau nei 150 metų.",
+   "src": "https://www.nps.gov/sagu/learn/nature/saguaro-growth.htm"
   },
   "V5": {
-   "t": "Prekybos ___: pirmasis prieš 2000 metų už monetą įpildavo šventinto vandens",
-   "why": "Jį aprašė Heronas iš Aleksandrijos. Monetos svoris palenkdavo svirtį, ši atkimšdavo indą, o monetai nuslydus vanduo sustodavo.",
-   "src": "https://www.mentalfloss.com/history/worlds-first-vending-machine-dispensed-holy-water"
+   "t": "Kavos ___, kurį stebėjo pirmoji pasaulyje interneto kamera",
+   "why": "Kembridžo mokslininkai į kavos virimo aparatą nukreipė kamerą, kad savo ekrane matytų, ar ąsotis nėra tuščias. 1993 m. vaizdas atsirado internete.",
+   "src": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html"
   },
   "V9": {
    "t": "Tarakonas be galvos ___ išgyventi dar savaitę ar ilgiau",

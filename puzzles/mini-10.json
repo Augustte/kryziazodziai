@@ -19,7 +19,7 @@
    "src": "https://en.wikipedia.org/wiki/Sunlight"
   },
   "H2": {
-   "t": "Radiatoriaus gėrybė, kurios megztinis negamina, tik neleidžia jai pabėgti",
+   "t": "Radiatorius ją skleidžia, o megztinis tik neleidžia jai pabėgti",
    "why": "Tarp vilnos plaukelių įstringa oro, o jis šilumą praleidžia prastai. Todėl megztiniu apvyniotas ledas tirptų lėčiau, o ne greičiau."
   },
   "V2": {
@@ -40,7 +40,7 @@
    "src": "https://en.wikipedia.org/wiki/Carrot"
   },
   "H6": {
-   "t": "Vėjas, kuris jau nebešiurena medžius, o laužo jų šakas",
+   "t": "Vėjas, kuris ne šiurena medžius, o laužo jų šakas",
    "why": "Vėjo stiprumas skaičiuojamas Boforto balais nuo 0 iki 12. Iš pradžių juos nustatydavo ne prietaisu, o pagal tai, kiek burių dar atlaiko laivas.",
    "src": "https://en.wikipedia.org/wiki/Beaufort_scale"
   },
@@ -55,7 +55,7 @@
    "src": "https://en.wikipedia.org/wiki/Port_of_Klaip%C4%97da"
   },
   "H9": {
-   "t": "Filosofijos sritis, kuri aiškinasi, kas gera ir kas bloga",
+   "t": "Filosofijos sritis, kuri klausia, kaip elgtis yra teisinga",
    "why": "Žodis kilo iš graikiško „ethos“, reiškiančio būdą ir papročius. Ji klausia ne kaip žmonės elgiasi, o kaip turėtų elgtis."
   },
   "V10": {

@@ -302,7 +302,7 @@ function rateBox(k) {
   rated = k;
   let fb = load(fbKey(), {});
   const f = () => (fb[k.text] ??= { r: '', n: '' }), i = z.words.indexOf(k), last = i === z.words.length - 1;
-  const kinds = [['gerai', 'Geras'], ['blogai', 'Netinka']];
+  const kinds = [['gerai', 'Geras'], ['blogai', 'Netinka'], ['keista formuluotė', 'Keista formuluotė'], ['niekas taip nesako', 'Niekas taip nesako']];
   const bs = kinds.map(([r, t]) => el('button', { type: 'button', on: { click: () => { fb = load(fbKey(), {}); f().r = f().r === r ? '' : r; put(); } } }, t));
   const paint = () => {
     bs.forEach((x, n) => x.setAttribute('aria-pressed', fb[k.text]?.r === kinds[n][0]));

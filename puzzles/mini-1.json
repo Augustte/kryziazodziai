@@ -3,8 +3,8 @@
  "title": "Mini Nr. 1",
  "color": "plum",
  "grid": [
-  "VADĖ.TAS",
-  "I.U.GULI",
+  "VETO.TAS",
+  "I.R.GULI",
   "SKOLA.G.",
   "U.KARDAS",
   "RŪŠIAI.M",
@@ -14,17 +14,17 @@
  ],
  "clues": {
   "H1": {
-   "t": "Dramblių bandai vadovauja ne patinas, o patyrusi patelė – bandos ___",
-   "why": "Dažniausiai tai vyriausia patelė, o po jos bandą perima vyriausia dukra. Suaugę patinai gyvena atskirai.",
-   "src": "https://en.wikipedia.org/wiki/Elephant"
+   "t": "Prezidento teisė sustabdyti Seimo priimtą įstatymą",
+   "why": "Lotyniškai šis žodis reiškia „draudžiu“. Prezidentas tokį įstatymą grąžina Seimui svarstyti iš naujo.",
+   "src": "https://www.vle.lt/straipsnis/veto/"
   },
   "V1": {
-   "t": "Raktų ieškojai ___, o jie gulėjo kišenėje",
-   "why": "Priešingos reikšmės žodis – „niekur“."
+   "t": "Žodžio „niekur“ priešingybė",
+   "why": "Pavyzdžiui: raktų ieškojai visur, o jie gulėjo kišenėje."
   },
   "V2": {
-   "t": "„___ man ranką!“ – sakai, kai padedi kam nors atsistoti",
-   "why": "Šnekamosios kalbos žodis: taip raginame duoti tuojau pat."
+   "t": "Kas prisivalgys sūrių traškučių, tas labai ___ vandens",
+   "why": "Žodžio „trokšti“ būsimasis laikas."
   },
   "H3": {
    "t": "Ne šis, o ___"

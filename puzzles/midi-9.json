@@ -11,7 +11,7 @@
   "KAI.RATAS",
   "AŠ.JOTI.T",
   "SOL.ŽIEMA",
-  ".MAJĖ.S.S"
+  ".MANĖ.S.S"
  ],
  "clues": {
   "V1": {
@@ -20,9 +20,8 @@
    "src": "https://en.wikipedia.org/wiki/European_badger"
   },
   "V2": {
-   "t": "Tiek mėnesių laukiama kūdikio",
-   "why": "Dramblio jauniklio tenka laukti daug ilgiau, beveik dvejus metus.",
-   "src": "https://en.wikipedia.org/wiki/Elephant"
+   "t": "„___ amatai, dešimtas – badas“",
+   "why": "Taip sakoma apie žmogų, kuris imasi visko iš karto, bet nė vieno darbo neišmoksta taip gerai, kad iš jo pragyventų."
   },
   "H3": {
    "t": "Mamos arba tėčio sesuo"
@@ -71,11 +70,11 @@
    "why": "Šiuo žodžiu dar ir kviečiame užeiti ar vaišintis."
   },
   "H14": {
-   "t": "Zebras skirtas pereiti ___ gatvę"
+   "t": "Vaikai eina ___ gatvę, kai užsidega žalia šviesa"
   },
   "V14": {
    "t": "Kuprinė nuslydo nuo ___",
-   "why": "Kilmininkas žodžio „petys“. Daugiskaita – „pečiai“."
+   "why": "Žodžio „petys“ kilmininkas. Daugiskaita – „pečiai“."
   },
   "H15": {
    "t": "Dėžė, į kurią per rinkimus metamas balsas"
@@ -87,7 +86,7 @@
    "t": "Mažoji sesė jau moka apsirengti ___"
   },
   "H17": {
-   "t": "Skambink, ___ grįši namo"
+   "t": "Parašyk, ___ grįši namo"
   },
   "H18": {
    "t": "Išradimas, kurio inkai nenaudojo, nors nutiesė apie 40 000 km kelių",
@@ -98,7 +97,7 @@
    "t": "Gėlė, kurią Mažasis princas paliko savo planetoje"
   },
   "H19": {
-   "t": "„___ esu namie“, – sakai apie save"
+   "t": "– Kas suvalgė tortą? – Tikrai ne ___!"
   },
   "H20": {
    "t": "Keliauti ant žirgo nugaros"
@@ -115,7 +114,9 @@
    "src": "https://en.wikipedia.org/wiki/Season"
   },
   "H24": {
-   "t": "Majonezas šnekamojoje kalboje, sutrumpintai"
+   "t": "Atplaukęs prie Amerikos krantų, Kolumbas ___, kad pasiekė Aziją",
+   "why": "Todėl vietinius gyventojus jis pavadino indėnais. Istorikai ilgai laikėsi nuomonės, kad šia klaida Kolumbas tikėjo iki pat mirties.",
+   "src": "https://en.wikipedia.org/wiki/Christopher_Columbus"
   }
  }
 }

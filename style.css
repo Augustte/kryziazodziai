@@ -140,3 +140,4 @@ a.primary{display:block;text-align:center;text-decoration:none}
 .setting input::after{content:"";position:absolute;inset:3px auto 3px 3px;width:26px;border-radius:50%;background:#fff;transition:transform .15s}
 .setting input:checked{background:#1f8a4c}.setting input:checked::after{transform:translateX(20px)}
 dialog h3{margin:20px 0 0}
+@media (max-width:759px) and (max-height:640px){.rating .ratebox{gap:6px;padding:10px 12px}.marks{gap:6px}.marks button{min-height:38px;font-size:14px;padding:4px}}

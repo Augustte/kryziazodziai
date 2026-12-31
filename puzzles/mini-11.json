@@ -36,8 +36,8 @@
    "t": "Baldas, kuriame prabėga maždaug trečdalis gyvenimo"
   },
   "V5": {
-   "t": "Astronomas pro teleskopą ___ žvaigždes",
-   "why": "Esamasis laikas žodžio „stebėti“."
+   "t": "Gamtininkas pro žiūronus ___ paukščius",
+   "why": "Pro žiūronus paukštį matai iš arti, o jis tavęs nepastebi ir nenuskrenda."
   },
   "V6": {
    "t": "Lėktuvo įgula, o anksčiau – puošni karieta",
@@ -47,7 +47,7 @@
    "t": "Po pamokų vaikai grįžta ___"
   },
   "H8": {
-   "t": "„Man nieko nereikia, aš ___ žiūriu“, – sakai pardavėjai"
+   "t": "„Ačiū, aš ___ dairausi“, – atsakai, kai parduotuvėje pasiūlo padėti"
   },
   "V9": {
    "t": "Vanduo bėga ___ čiaupo"
@@ -57,7 +57,7 @@
   },
   "H11": {
    "t": "Anūkas jau visą savaitę ___ pas močiutę",
-   "why": "Esamasis laikas žodžio „viešėti“."
+   "why": "Žodžio „viešėti“ esamasis laikas."
   },
   "H12": {
    "t": "Jausmas, nuo kurio rausta skruostai"
@@ -80,7 +80,7 @@
   },
   "H16": {
    "t": "Įtariamojo įrodymas, kad nusikaltimo metu buvo kitur",
-   "why": "Lotyniškai šis žodis ir reiškia „kitur“.",
+   "why": "Lotyniškai šis žodis ir reiškia „kitur“. Lietuviškai jis nekaitomas: ir turi alibi, ir neturi alibi.",
    "src": "https://en.wikipedia.org/wiki/Alibi"
   },
   "V17": {

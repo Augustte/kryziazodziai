@@ -1,0 +1,66 @@
+{
+ "id": "midi-14",
+ "title": "Midi Nr. 6",
+ "color": "brick",
+ "grid": [
+  "ARGENTINA",
+  "M.I.O.Š.M",
+  "NUMIRĖLIU",
+  "E.N.V.A.N",
+  "SPAGEČIAI",
+  "T.S.G.K.C",
+  "IŠTAISYTI",
+  "J.U.J.S.J",
+  "ANIMACIJA"
+ ],
+ "clues": {
+  "H1": {
+   "t": "Pietų Amerikos šalis, pavadinta sidabro vardu",
+   "why": "Lotyniškai sidabras – „argentum“. Europiečiai tikėjosi čia rasti sidabro kalnų, bet jų nerado.",
+   "src": "https://en.wikipedia.org/wiki/Argentina"
+  },
+  "V1": {
+   "t": "Bausmės panaikinimas arba sutrumpinimas daugeliui nuteistųjų iš karto",
+   "why": "Graikiškai šis žodis reiškė užmiršimą. Iš tos pačios šaknies kilo ir „amnezija“ – atminties praradimas.",
+   "src": "https://www.etymonline.com/word/amnesty"
+  },
+  "V2": {
+   "t": "Plaukikui reikia baseino, o ___ – žiedų ir lygiagrečių",
+   "why": "Iki 2006 m. gimnastų pratimai buvo vertinami daugiausia 10 balų. Dabar viršutinės ribos nėra.",
+   "src": "https://en.wikipedia.org/wiki/Gymnastics"
+  },
+  "V3": {
+   "t": "Šalis, kurios karaliaus gvardijoje generolo laipsnį turi pingvinas",
+   "why": "Seras Nilsas Olavas gyvena Edinburgo zoologijos sode.",
+   "src": "https://en.wikipedia.org/wiki/Nils_Olav"
+  },
+  "V4": {
+   "t": "Gerai pasimokyk, ir egzaminą tikrai ___",
+   "why": "Bendratis – „išlaikyti“. Taip sakome ir apie egzaminą, ir apie pusiausvyrą, ir apie šeimą."
+  },
+  "V5": {
+   "t": "Kario diržai, dėklai ir krepšiai ginklams bei šaudmenims nešioti",
+   "why": "Lietuvos kariuomenėje dabar sakoma „ekipuotė“. Panašus angliškas žodis „ammunition“ reiškia ką kita – šaudmenis.",
+   "src": "https://www.vle.lt/straipsnis/amunicija/"
+  },
+  "H6": {
+   "t": "Užpuolus rudajam lokiui, patariama gulėti ant pilvo ir apsimesti ___",
+   "why": "Gulėti reikia tol, kol lokys pasitrauks. Su juoduoju lokiu elgiamasi kitaip: reikia trauktis į saugią vietą arba gintis.",
+   "src": "https://www.nps.gov/subjects/bears/safety.htm"
+  },
+  "H7": {
+   "t": "Ilgi makaronai: 1957 metais BBC juokais parodė, kaip šveicarai juos skina nuo medžių",
+   "why": "Daug žiūrovų patikėjo ir klausė, kaip tokį medį užsiauginti.",
+   "src": "https://en.wikipedia.org/wiki/Spaghetti-tree_hoax"
+  },
+  "H8": {
+   "t": "Klaidą rašinyje mokytoja prašo ___",
+   "why": "Taisyti galima ir laikrodį, ir savo elgesį, o „atitaisyti“ dažniau sakoma apie padarytą žalą."
+  },
+  "H9": {
+   "t": "Kino rūšis, kurioje vienai sekundei gali prireikti 24 piešinių",
+   "why": "Dažnai piešiama taupiau: tas pats piešinys rodomas du kadrus iš eilės, tad užtenka dvylikos.",
+   "src": "https://en.wikipedia.org/wiki/Animation"
+  }
+ }
+}
